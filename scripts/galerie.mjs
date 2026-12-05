@@ -14,7 +14,7 @@ const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data hiking app) node-fetch';
 const MAX = Number(process.env.GALERIE_MAX ?? 6);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
-const VERSION_GALERIE = 2; // à augmenter quand les règles de choix changent : les galeries sont refaites
+const VERSION_GALERIE = 3; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let refus = 0;
 
@@ -133,7 +133,7 @@ for (const [i, r] of randos.entries()) {
   // (souvent prise au départ). Une seule photo autour du parking.
   const pp = r.photo?.coord;
   const trop = (c) =>
-    choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.3 || Math.abs(x.p - c.p) * total / 1000 < 0.3) ||
+    choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.3 || Math.abs(x.p - c.p) * total < 0.3) ||
     (pp && km(pp, [c.lat, c.lon]) < 0.4) ||
     (c.p < 0.05 && choisies.some((x) => x.p < 0.05));
   for (let k = 0; k < MAX; k++) {

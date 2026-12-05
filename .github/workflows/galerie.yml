@@ -38,13 +38,21 @@ jobs:
         run: node scripts/galerie.mjs "${{ inputs.zone }}"
       - name: Enregistrer
         run: |
+          cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
           git config user.name "Airseg"
           git config user.email "98907123+Airseg@users.noreply.github.com"
-          node scripts/version.mjs "${{ inputs.zone }}"
-          git add -A data
-          git diff --cached --quiet && exit 0
-          git commit -m "Galerie : ${{ inputs.zone }} (passage ${{ inputs.passe }})"
-          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 10)); done
+          for i in 1 2 3 4 5; do
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Galerie : ${{ inputs.zone }} (passage ${{ inputs.passe }})"
+            git push && exit 0
+            sleep $((i * 15))
+            # Un autre workflow a poussé entre-temps : on repart de sa version et on y recopie les galeries.
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/fusion.mjs "${{ inputs.zone }}" galerie /tmp/copie.json
+          done
+          exit 1
       - name: Passage suivant
         if: steps.galerie.outputs.incomplet == 'oui' && inputs.passe < 6
         env:

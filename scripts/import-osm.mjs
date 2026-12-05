@@ -220,12 +220,22 @@ function dureeHeures(km, up, down) {
 }
 
 const NIVEAUX = ['balade', 'facile', 'moyen', 'difficile', 'expert'];
+// Difficulté du terrain (échelle T1 à T6 des sentiers OSM, passage le plus dur du parcours).
+// T6 = expert ; T5 = au moins difficile, expert si l'effort est déjà difficile ; T4 = au moins difficile ; T3 = au moins moyen.
+function avecTerrain(niv, sac) {
+  const i = NIVEAUX.indexOf(niv);
+  if (sac >= 6) return 'expert';
+  if (sac >= 5) return i >= 3 ? 'expert' : 'difficile';
+  if (sac >= 4) return i < 3 ? 'difficile' : niv;
+  if (sac >= 3) return i < 2 ? 'moyen' : niv;
+  return niv;
+}
 function niveau(heures, up, km) {
   let n;
   if (heures <= 1.5 && up <= 200) n = 0;
   else if (heures <= 3 && up <= 500) n = 1;
   else if (heures <= 5.5 && up <= 1000) n = 2;
-  else if (heures <= 8 && up <= 1600) n = 3;
+  else if (heures <= 9.5 && up <= 1800) n = 3; // au-delà : très longue journée = expert
   else n = 4;
   if (km > 0 && up / km > 180 && n < 4) n += 1; // très raide
   return NIVEAUX[n];
@@ -297,7 +307,8 @@ async function chargerSentiers(bbox) {
         if (vusWays.has(w.id) || !w.geometry || !w.nodes) continue;
         vusWays.add(w.id);
         const t = w.tags ?? {};
-        const poids = (POIDS[t.highway] ?? 1.5) * (SAC[t.sac_scale] >= 5 ? 1.5 : 1);
+        // On évite les passages techniques quand un sentier plus simple existe (T4 ×2, T5 ×4, T6 ×8).
+        const poids = (POIDS[t.highway] ?? 1.5) * ({ 4: 2, 5: 4, 6: 8 }[SAC[t.sac_scale]] ?? 1);
         const sac = SAC[t.sac_scale] ?? 0;
         let prev = -1, prevP = null;
         for (let k = 0; k < w.nodes.length; k++) {
@@ -711,14 +722,6 @@ async function main() {
     const kmTot = kmAller * 2;
     const up = dn.up + dn.down;
     const heures = dureeHeures(kmTot, up, up);
-    let niv = niveau(heures, up, kmTot);
-    // Difficulté du terrain (échelle T1 à T6 des sentiers OSM, passage le plus dur du parcours).
-    // T6 = expert ; T5 = au moins difficile, expert si l'effort est déjà difficile ; T4 = au moins difficile ; T3 = au moins moyen.
-    const effort = niv;
-    if (chemin.sac >= 6) niv = 'expert';
-    else if (chemin.sac >= 5) niv = NIVEAUX.indexOf(niv) >= 3 ? 'expert' : 'difficile';
-    else if (chemin.sac >= 4 && NIVEAUX.indexOf(niv) < 3) niv = 'difficile';
-    else if (chemin.sac >= 3 && NIVEAUX.indexOf(niv) < 2) niv = 'moyen';
 
     const altCible = c.genre === 'sommet' ? Number(c.e.tags.ele) || dn.max : dn.max;
     let bivouacPossible = (c.genre === 'lac' || c.genre === 'refuge' || c.genre === 'plateau') && altCible >= 1400 && kmAller >= 2.5;
@@ -732,6 +735,9 @@ async function main() {
     }
     const nomAire = aire ? aire.tags?.name ?? (aire.tags?.camp_site === 'basic' || /bivouac/i.test(aire.tags?.description ?? '') ? 'aire de bivouac' : 'aire de camping') : null;
     const type = bivouacPossible ? 'bivouac' : 'journee';
+    // Effort : sur une journée, ou par jour pour un bivouac (aller le 1er jour, retour le 2e).
+    const effort = type === 'bivouac' ? niveau(heures / 2, up / 2, kmTot / 2) : niveau(heures, up, kmTot);
+    const niv = avecTerrain(effort, chemin.sac);
 
     const proche = (g, r) => ech.some((p) => g.proches(p, r).length > 0);
     const envies = new Set();

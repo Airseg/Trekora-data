@@ -93,6 +93,11 @@ jobs:
         timeout-minutes: 50
         continue-on-error: true
         run: node scripts/profil.mjs "${{ steps.zone.outputs.id }}"
+      - name: Refuges et cabanes
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 15
+        continue-on-error: true
+        run: node scripts/refuges.mjs "${{ steps.zone.outputs.id }}"
       - name: Animaux en chemin
         if: steps.etat.outputs.suite == 'non'
         timeout-minutes: 30

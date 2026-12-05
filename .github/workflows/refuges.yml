@@ -1,0 +1,46 @@
+name: Refuges et cabanes (refuges.info)
+
+# Refuges, cabanes et gîtes près du tracé, avec places, eau, poêle… (données CC BY-SA, © contributeurs de Refuges.info).
+# Si un autre workflow a modifié la zone pendant ce temps, on repart de sa version et on y recopie les refuges.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refuges-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  refuges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DOSSIER: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refuges
+        run: node scripts/refuges.mjs "${{ inputs.zone }}" && cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Refuges : ${{ inputs.zone }}"
+            git push && exit 0
+            sleep $((i * 15))
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/fusion.mjs "${{ inputs.zone }}" refuges /tmp/copie.json
+          done
+          exit 1

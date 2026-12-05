@@ -11,9 +11,9 @@ on:
 permissions:
   contents: write
 
-# Même file que les photos : jamais deux scripts qui modifient le même fichier en même temps
+# Une file par zone (partagée avec les photos) : jamais deux scripts sur le même fichier en même temps
 concurrency:
-  group: photos
+  group: donnees-${{ inputs.zone }}
   cancel-in-progress: false
 
 jobs:

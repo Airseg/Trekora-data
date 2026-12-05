@@ -83,6 +83,11 @@ jobs:
         timeout-minutes: 30
         continue-on-error: true
         run: node scripts/monuments.mjs "${{ steps.zone.outputs.id }}"
+      - name: Étapes du chemin
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 30
+        continue-on-error: true
+        run: node scripts/etapes.mjs "${{ steps.zone.outputs.id }}"
       - name: Animaux en chemin
         if: steps.etat.outputs.suite == 'non'
         timeout-minutes: 30

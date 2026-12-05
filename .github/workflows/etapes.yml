@@ -1,0 +1,44 @@
+name: Étapes le long des randos
+
+# Cols, sommets, lacs, cascades, refuges, villages, points d'eau… placés au km où on les atteint.
+# Si un autre workflow a modifié la zone pendant ce temps, on repart de la dernière version et on recommence.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etapes-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  etapes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DOSSIER: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Étapes et enregistrement
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/etapes.mjs "${{ inputs.zone }}"
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Étapes : ${{ inputs.zone }}"
+            git push && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

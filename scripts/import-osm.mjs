@@ -232,6 +232,13 @@ function avecTerrain(niv, sac) {
   if (sac >= 3) return i < 2 ? 'moyen' : niv;
   return niv;
 }
+// Treks : la durée totale compte aussi (même règle que l'app, niveauDuree dans src/data/randos.ts).
+function niveauTrek(niv, jours, up) {
+  const plus = (b) => (NIVEAUX.indexOf(b) > NIVEAUX.indexOf(niv) ? b : niv);
+  if (jours >= 5) return plus(up >= 2500 ? 'expert' : 'difficile');
+  if (jours >= 3) return plus(up >= 2500 ? 'difficile' : 'moyen');
+  return niv;
+}
 function niveau(heures, up, km) {
   let n;
   if (heures <= 1.5 && up <= 200) n = 0;
@@ -602,7 +609,7 @@ async function main() {
 
     const heures = dureeHeures(kmTot, dn.up, dn.down);
     const jours = type === 'trek' ? Math.max(2, Math.round(kmTot / 16)) : undefined;
-    const niv = type === 'trek' ? niveau(heures / jours, dn.up / jours, kmTot / jours) : niveau(heures, dn.up, kmTot);
+    const niv = type === 'trek' ? niveauTrek(niveau(heures / jours, dn.up / jours, kmTot / jours), jours, dn.up) : niveau(heures, dn.up, kmTot);
 
     const proche = (g, r) => ech.some((p) => g.proches(p, r).length > 0);
     const envies = [];

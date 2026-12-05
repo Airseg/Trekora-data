@@ -1,0 +1,40 @@
+name: Photos des randos (Wikimedia Commons)
+
+# Ajoute les vraies photos aux randos d'une zone déjà importée (ou les complète si un passage
+# précédent a été interrompu). Les randos qui ont déjà une photo sont gardées telles quelles.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. haute-savoie-2)
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photos
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DOSSIER: data
+      PHOTOS_MAX_MIN: '50'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vraies photos
+        run: node scripts/photos-commons.mjs "${{ inputs.zone }}"
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "Photos : ${{ inputs.zone }}"
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 10)); done

@@ -1,0 +1,157 @@
+// Galerie de chaque rando : jusqu'à 6 photos libres prises LE LONG du tracé (Wikimedia Commons),
+// réparties du départ à l'arrivée, pour voir à quoi ressemble le chemin (lacs, cascades, vues, chalets…).
+// Usage : node scripts/galerie.mjs <zone>
+// Ajoute r.galerie = [{ url, auteur, licence, page, p }] (p = position sur le tracé, 0 = départ, 1 = arrivée).
+// Reprise : les randos qui ont déjà un champ galerie (même vide) sont gardées. Écrit « INCOMPLET » si le temps manque.
+
+import { appendFileSync } from 'node:fs';
+import { readFile, writeFile } from 'node:fs/promises';
+
+const zone = process.argv[2] ?? 'grenoble';
+const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
+const API = 'https://commons.wikimedia.org/w/api.php';
+const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data hiking app) node-fetch';
+const MAX = Number(process.env.GALERIE_MAX ?? 6);
+const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let refus = 0;
+
+const MAUVAIS = /\b(map|carte|plan|logo|blason|coat|panneau|sign|signpost|diagram|sch[ée]ma|profil|topo|gpx|cadastre|int[ée]rieur|interior|vitrail|stained|plaque|portrait|affiche|poster|bus|train|gare|voiture|car|parking|autoroute|route nationale|selfie|insect|macro)\b|\.(svg|png|gif|tif)$/i;
+// Ce que les randonneurs aiment voir : petit bonus.
+const BEAU = /(lac|lake|cascade|waterfall|chute|gorge|sommet|summit|pic|peak|col|crete|ridge|vue|view|panorama|glacier|refuge|chalet|alpage|for[eê]t|forest|sentier|trail|path|randonn|hiking|belv[eé]d[eè]re|aiguille|mont)/;
+
+const sansAccent = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const texte = (html) => (html ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.cos((a[0] * Math.PI) / 180));
+
+async function chercher(lat, lon, rayon) {
+  const params = new URLSearchParams({
+    action: 'query', format: 'json', generator: 'geosearch',
+    ggscoord: `${lat}|${lon}`, ggsradius: String(rayon), ggsnamespace: '6', ggslimit: '40',
+    prop: 'imageinfo|coordinates', iiprop: 'url|size|mime|extmetadata|timestamp', iiurlwidth: '1000',
+    iiextmetadatafilter: 'Artist|LicenseShortName|DateTimeOriginal', maxlag: '5',
+  });
+  for (let essai = 0; essai < 6; essai++) {
+    try {
+      const res = await fetch(`${API}?${params}`, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
+      if (res.ok) {
+        refus = 0;
+        return Object.values((await res.json()).query?.pages ?? {});
+      }
+      console.warn(`Commons HTTP ${res.status}`);
+      if (res.status === 429 || res.status === 503) {
+        refus++;
+        await sleep(Math.min(Number(res.headers.get('retry-after')) || 30 * (essai + 1), 120) * 1000);
+        continue;
+      }
+    } catch (e) {
+      console.warn(`Commons : ${e.message}`);
+    }
+    await sleep(3000 * (essai + 1));
+  }
+  return null;
+}
+
+// Points régulièrement espacés le long du tracé (en distance), avec leur position 0..1.
+function jalons(trace, n) {
+  const cumul = [0];
+  for (let i = 1; i < trace.length; i++) cumul.push(cumul[i - 1] + km(trace[i - 1], trace[i]));
+  const total = cumul.at(-1) || 1;
+  const out = [];
+  for (let k = 0; k < n; k++) {
+    const cible = (total * (k + 0.5)) / n;
+    let i = cumul.findIndex((c) => c >= cible);
+    if (i < 0) i = trace.length - 1;
+    out.push({ pt: trace[i], p: cumul[i] / total });
+  }
+  return { out, cumul, total };
+}
+
+const randos = JSON.parse(await readFile(fichier, 'utf8'));
+const utilisees = new Map(); // url -> nb de randos qui l'ont déjà (varier entre randos voisines)
+for (const r of randos) for (const ph of r.galerie ?? []) utilisees.set(ph.url, (utilisees.get(ph.url) ?? 0) + 1);
+
+let faites = 0, avecPhotos = 0, restantes = 0;
+for (const [i, r] of randos.entries()) {
+  if (r.galerie) continue;
+  if (Date.now() > FIN || refus >= 12) { restantes++; continue; }
+  const trace = r.trace;
+  if (!trace?.length) { r.galerie = []; continue; }
+  const { out: pts, cumul, total } = jalons(trace, total_km(trace) > 12 ? 5 : total_km(trace) > 5 ? 4 : 3);
+  const rayon = 700;
+  const vus = new Map();
+  let echec = false;
+  for (const { pt } of pts) {
+    const pages = await chercher(pt[0], pt[1], rayon);
+    if (pages === null) { echec = true; break; }
+    for (const pg of pages) vus.set(pg.pageid, pg);
+    await sleep(400);
+  }
+  if (echec) { restantes++; continue; }
+
+  // Garde les vraies photos de paysage/sentier proches du tracé.
+  const cands = [];
+  for (const pg of vus.values()) {
+    const ii = pg.imageinfo?.[0];
+    const c = pg.coordinates?.[0];
+    if (!ii || !c || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title)) continue;
+    if (Math.max(ii.width, ii.height) < 1000) continue;
+    const url = ii.thumburl ?? ii.url;
+    if (url === r.photo?.url) continue; // déjà la photo principale
+    // Point du tracé le plus proche (sur un tracé allégé : 1 point sur 3 suffit)
+    let best = Infinity, bi = 0;
+    for (let j = 0; j < trace.length; j += 3) {
+      const d = km([c.lat, c.lon], trace[j]);
+      if (d < best) { best = d; bi = j; }
+    }
+    if (best > 0.45) continue; // vue depuis le chemin, pas à des kilomètres
+    const titre = sansAccent(pg.title);
+    const meta = ii.extmetadata ?? {};
+    let s = 2 - best * 3 + (BEAU.test(titre) ? 1 : 0) + (ii.width >= ii.height ? 0.3 : 0);
+    s -= (utilisees.get(url) ?? 0) * 0.8;
+    cands.push({
+      s, p: Math.round((cumul[bi] / total) * 100) / 100, lat: c.lat, lon: c.lon,
+      auteurBrut: texte(meta.Artist?.value),
+      photo: {
+        url,
+        auteur: texte(meta.Artist?.value).slice(0, 60) || undefined,
+        licence: meta.LicenseShortName?.value,
+        page: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(pg.title)}`,
+      },
+    });
+  }
+  // Une photo par portion du chemin d'abord, puis les meilleures restantes ; pas deux photos quasi identiques.
+  cands.sort((a, b) => b.s - a.s);
+  const choisies = [];
+  const trop = (c) => choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.12 && x.auteurBrut === c.auteurBrut);
+  for (let k = 0; k < MAX; k++) {
+    const c = cands.find((x) => !choisies.includes(x) && Math.min(MAX - 1, Math.floor(x.p * MAX)) === k && !trop(x));
+    if (c) choisies.push(c);
+  }
+  for (const c of cands) {
+    if (choisies.length >= MAX) break;
+    if (!choisies.includes(c) && !trop(c)) choisies.push(c);
+  }
+  choisies.sort((a, b) => a.p - b.p);
+  r.galerie = choisies.map((c) => ({ ...c.photo, p: c.p }));
+  for (const c of choisies) utilisees.set(c.photo.url, (utilisees.get(c.photo.url) ?? 0) + 1);
+  faites++;
+  if (r.galerie.length) avecPhotos++;
+  if (faites % 50 === 0) {
+    console.log(`${i + 1}/${randos.length} randos vues, ${avecPhotos}/${faites} avec une galerie`);
+    await writeFile(fichier, JSON.stringify(randos));
+  }
+}
+
+function total_km(t) {
+  let s = 0;
+  for (let i = 1; i < t.length; i++) s += km(t[i - 1], t[i]);
+  return s;
+}
+
+await writeFile(fichier, JSON.stringify(randos));
+const nb = randos.filter((r) => r.galerie?.length).length;
+const photos = randos.reduce((s, r) => s + (r.galerie?.length ?? 0), 0);
+console.log(`Fini pour ce passage : ${faites} randos traitées. Zone : ${nb}/${randos.length} randos avec une galerie, ${photos} photos.`);
+if (restantes) console.log(`INCOMPLET : ${restantes} randos restent pour le prochain passage.`);
+if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `incomplet=${restantes ? 'oui' : 'non'}\n`);

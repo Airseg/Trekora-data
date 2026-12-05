@@ -1,0 +1,52 @@
+name: Galerie de photos le long du tracé
+
+# Jusqu'à 6 photos libres (Wikimedia Commons) prises le long du chemin de chaque rando d'une zone.
+# Un passage dure au plus ~50 min ; s'il reste des randos, le workflow se relance seul (6 passages au plus).
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. haute-savoie-2)
+        required: true
+      passe:
+        description: Numéro du passage (laisser 1)
+        required: false
+        default: '1'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: donnees-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  galerie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      DOSSIER: data
+      GALERIE_MAX_MIN: '50'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Photos le long du tracé
+        id: galerie
+        run: node scripts/galerie.mjs "${{ inputs.zone }}"
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          node scripts/version.mjs "${{ inputs.zone }}"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "Galerie : ${{ inputs.zone }} (passage ${{ inputs.passe }})"
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 10)); done
+      - name: Passage suivant
+        if: steps.galerie.outputs.incomplet == 'oui' && inputs.passe < 6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run galerie.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"

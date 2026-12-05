@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Trekora – Position partagée</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  html, body { margin: 0; height: 100%; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: #faf8f4; color: #1d2320; }
+  #carte { position: absolute; inset: 0; }
+  .panneau { position: absolute; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 1000; background: #fff; border-radius: 20px; padding: 16px 18px; box-shadow: 0 6px 24px rgba(0,0,0,.18); max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 1.15rem; margin: 0 0 4px; }
+  .sous { color: #5c615e; font-size: .92rem; margin: 0 0 10px; }
+  .etat { display: inline-block; font-weight: 700; font-size: .85rem; padding: 4px 10px; border-radius: 999px; background: #e7f2ea; color: #2f5d46; }
+  .etat.vieux { background: #fdecd9; color: #a24a12; }
+  .etat.fini { background: #ececec; color: #444; }
+  .liens { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .liens a { flex: 1; min-width: 140px; text-align: center; text-decoration: none; font-weight: 700; font-size: .92rem; padding: 11px 12px; border-radius: 14px; background: #1d2320; color: #fff; }
+  .liens a.sos { background: #c2331f; }
+  .petit { font-size: .8rem; color: #6b6f6c; margin: 10px 0 0; line-height: 1.4; }
+  .marque { position: absolute; top: calc(12px + env(safe-area-inset-top)); left: 12px; z-index: 1000; background: #2f4a3a; color: #f6efe2; font-weight: 800; letter-spacing: .04em; padding: 7px 12px; border-radius: 999px; font-size: .85rem; }
+</style>
+</head>
+<body>
+<div id="carte"></div>
+<div class="marque">TREKORA</div>
+<div class="panneau" id="panneau">
+  <h1 id="titre">Chargement…</h1>
+  <p class="sous" id="sous"></p>
+  <span class="etat" id="etat" hidden></span>
+  <div class="liens" id="liens" hidden>
+    <a id="itineraire" href="#" target="_blank" rel="noopener">Ouvrir dans Plans</a>
+    <a class="sos" href="tel:112">Secours : 112</a>
+  </div>
+  <p class="petit">Position envoyée environ une fois par minute quand le téléphone capte. En montagne, le réseau peut manquer : une position ancienne ne veut pas forcément dire qu’il y a un problème. En cas d’inquiétude réelle, appelle le 112.</p>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+  // Clés PUBLIQUES de l'app (lecture limitée par la fonction position_partagee : il faut la clé du lien)
+  const URL_SB = 'https://otlqycxlavmlmrxihsit.supabase.co';
+  const CLE_PUBLIQUE = 'sb_publishable_6vonnkzuLVCro6FgmWTtfw_NPfzG1Y4';
+  const k = new URLSearchParams(location.search).get('k') || '';
+  const $ = (id) => document.getElementById(id);
+  const carte = L.map('carte', { zoomControl: false, attributionControl: true }).setView([45.5, 6], 7);
+  L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 16, attribution: '© OpenStreetMap, SRTM · OpenTopoMap (CC-BY-SA)' }).addTo(carte);
+  let point = null, premier = true;
+
+  function depuis(iso) {
+    const min = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (min < 1) return 'à l’instant';
+    if (min < 60) return `il y a ${min} min`;
+    const h = Math.floor(min / 60);
+    return `il y a ${h} h ${String(min % 60).padStart(2, '0')}`;
+  }
+
+  async function charger() {
+    if (!/^[A-Za-z0-9]{16,64}$/.test(k)) { $('titre').textContent = 'Lien incomplet'; $('sous').textContent = 'Vérifie que tu as copié le lien en entier.'; return; }
+    try {
+      const r = await fetch(`${URL_SB}/rest/v1/rpc/position_partagee`, { method: 'POST', headers: { apikey: CLE_PUBLIQUE, 'Content-Type': 'application/json' }, body: JSON.stringify({ k }) });
+      const liste = await r.json();
+      const p = Array.isArray(liste) ? liste[0] : null;
+      if (!p) { $('titre').textContent = 'Partage terminé ou expiré'; $('sous').textContent = 'Ce lien n’est plus actif (il dure 24 h au maximum).'; $('etat').hidden = true; $('liens').hidden = true; return; }
+      $('titre').textContent = `${p.prenom || 'Ton proche'} est en rando`;
+      $('sous').textContent = p.rando ? `« ${p.rando} »` : '';
+      const etat = $('etat');
+      etat.hidden = false;
+      if (p.fini) { etat.className = 'etat fini'; etat.textContent = 'Rando terminée ✓'; }
+      else if (!p.maj) { etat.className = 'etat vieux'; etat.textContent = 'En attente de la première position…'; }
+      else {
+        const vieux = Date.now() - new Date(p.maj).getTime() > 20 * 60000;
+        etat.className = vieux ? 'etat vieux' : 'etat';
+        etat.textContent = `Dernière position ${depuis(p.maj)}${p.alt != null ? ` · ${p.alt} m d’altitude` : ''}`;
+      }
+      if (p.lat != null && p.lon != null) {
+        const ll = [p.lat, p.lon];
+        if (!point) point = L.circleMarker(ll, { radius: 10, color: '#fff', weight: 3, fillColor: '#f28c28', fillOpacity: 1 }).addTo(carte);
+        else point.setLatLng(ll);
+        if (premier) { carte.setView(ll, 14); premier = false; }
+        $('itineraire').href = /iPhone|iPad|Mac/.test(navigator.userAgent) ? `https://maps.apple.com/?q=${p.lat},${p.lon}` : `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+        $('liens').hidden = false;
+      }
+    } catch (e) {
+      $('etat').hidden = false; $('etat').className = 'etat vieux'; $('etat').textContent = 'Connexion impossible, nouvel essai dans 30 s…';
+    }
+  }
+  charger();
+  setInterval(charger, 30000);
+</script>
+</body>
+</html>

@@ -712,8 +712,11 @@ async function main() {
     const up = dn.up + dn.down;
     const heures = dureeHeures(kmTot, up, up);
     let niv = niveau(heures, up, kmTot);
-    // Difficulté du terrain (échelle CAS des sentiers OSM).
-    if (chemin.sac >= 5) niv = 'expert';
+    // Difficulté du terrain (échelle T1 à T6 des sentiers OSM, passage le plus dur du parcours).
+    // T6 = expert ; T5 = au moins difficile, expert si l'effort est déjà difficile ; T4 = au moins difficile ; T3 = au moins moyen.
+    const effort = niv;
+    if (chemin.sac >= 6) niv = 'expert';
+    else if (chemin.sac >= 5) niv = NIVEAUX.indexOf(niv) >= 3 ? 'expert' : 'difficile';
     else if (chemin.sac >= 4 && NIVEAUX.indexOf(niv) < 3) niv = 'difficile';
     else if (chemin.sac >= 3 && NIVEAUX.indexOf(niv) < 2) niv = 'moyen';
 
@@ -761,6 +764,8 @@ async function main() {
       region: region.nom,
       type,
       niveau: niv,
+      ...(chemin.sac ? { terrain: chemin.sac } : {}),
+      ...(effort !== niv ? { effort } : {}),
       km,
       dPlus: up,
       dMoins: up,

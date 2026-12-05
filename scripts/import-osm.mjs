@@ -55,7 +55,9 @@ async function overpass(query) {
 }
 
 async function overpassReseau(query) {
-  for (let essai = 0; essai < 12; essai++) {
+  // Les serveurs Overpass publics saturent parfois (« at capacity ») : on patiente longtemps
+  // (jusqu'à ~1 h 15 en tout, en tournant entre les serveurs) plutôt que d'abandonner la zone.
+  for (let essai = 0; essai < 30; essai++) {
     const url = OVERPASS[essai % OVERPASS.length];
     try {
       const res = await fetch(url, {
@@ -69,7 +71,7 @@ async function overpassReseau(query) {
     } catch (e) {
       console.warn(`Overpass ${url} : ${e.message}`);
     }
-    await sleep(10000 * Math.min(essai + 1, 6));
+    await sleep(Math.min(15000 * (essai + 1), 180000) + Math.random() * 10000);
   }
   throw new Error('Overpass indisponible');
 }

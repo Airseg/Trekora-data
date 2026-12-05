@@ -10,3 +10,22 @@ export function photoDouteuse(titre = '', auteur = '', categories = []) {
   if (/nasa|space center|esa\b|earth science|remote sensing|astronaut/i.test(auteur)) return true;
   return categories.some((c) => CATEGORIES.test(String(c?.title ?? c)));
 }
+
+// Ce que Romane ne veut pas dans une galerie : gros plans (fleurs, insectes, champignons, animaux), objets
+// (piolet, matériel, nourriture), gens, panneaux, intérieurs. On veut des PAYSAGES vus du chemin.
+const PAS_PAYSAGE_TITRE = /\b(fleur|flower|flor|blume|orchid|orchis|gentian|gentiane|edelweiss|rhododendron|lys|lily|campanul|primula|primev|saxifrag|anemone|an[ée]mone|silene|trolle|pulsatill|arnica|sedum|lichen|mousse|moss|fern|foug[èe]re|champignon|mushroom|fungi|fungus|bolet|insect|insecte|papillon|butterfly|moth|bee|abeille|beetle|col[ée]opt|araign|spider|libellule|dragonfly|chenille|caterpillar|oiseau|bird|lizard|l[ée]zard|serpent|snake|vip[èe]re|grenouille|frog|crapaud|piolet|ice ?axe|crampon|sac [àa] dos|backpack|chaussure|boot|tente|tent|repas|food|sandwich|selfie|portrait|famille|family|groupe|group|people|personnes|randonneurs posant|chien|dog|cheval|horse|vache|cow|mouton|sheep|ch[èe]vre|goat|int[ée]rieur|interior|plaque|panneau|sign|balisage|borne|statue|tombe|grave|graffiti|macro|close[- ]?up|gros plan|d[ée]tail|detail|feuille|leaf|leaves|bark|[ée]corce|cone|graine|seed|baie|berry)\b/i;
+const PAS_PAYSAGE_CAT = /(Flora of|Flowers|Plants|Plantae|Fungi|Mushrooms|Lichens|Mosses|Insects|Lepidoptera|Butterflies|Hymenoptera|Coleoptera|Araneae|Birds|Aves|Mammals|Reptiles|Amphibians|Animals|Taxon|Macro photographs|Close-up|Ice axes|Mountaineering equipment|Food|People|Portraits|Selfies|Dogs|Horses|Cattle|Sheep|Goats|Signs|Information boards|Signposts|Statues|Graves|Interiors|Leaves|Bark|Cones|Seeds|Fruits)/i;
+const LIEU = /\b(lac|lake|mont|col|pic|pointe|t[êe]te|aiguille|dent|roc|rocher|vall[ée]e|valley|glacier|refuge|chalet|cascade|gorges?|combe|cr[êe]te|plateau|alpage|sommet|massif|parc|r[ée]serve)\b/i;
+
+/** Vrai si la photo n'est pas un paysage (gros plan, objet, personnes, panneau…). */
+export function pasUnPaysage(titre = '', categories = []) {
+  const t = decodeURIComponent(String(titre)).replace(/[_-]/g, ' ');
+  if (PAS_PAYSAGE_TITRE.test(t)) return true;
+  for (const c of categories) {
+    const nom = String(c?.title ?? c).replace(/^Category:/, '');
+    if (PAS_PAYSAGE_CAT.test(nom)) return true;
+    // Catégorie d'espèce (nom latin « Genre espèce ») : photo de plante ou d'animal
+    if (/^[A-Z][a-z]+ [a-z]{3,}( [a-z]+)?$/.test(nom) && !LIEU.test(nom)) return true;
+  }
+  return false;
+}

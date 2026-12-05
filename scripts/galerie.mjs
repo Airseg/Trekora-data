@@ -6,7 +6,7 @@
 
 import { appendFileSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
-import { photoDouteuse } from './filtre-photos.mjs';
+import { pasUnPaysage, photoDouteuse } from './filtre-photos.mjs';
 
 const zone = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
@@ -14,6 +14,7 @@ const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data hiking app) node-fetch';
 const MAX = Number(process.env.GALERIE_MAX ?? 6);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
+const VERSION_GALERIE = 2; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let refus = 0;
 
@@ -76,10 +77,10 @@ for (const r of randos) for (const ph of r.galerie ?? []) utilisees.set(ph.url, 
 
 let faites = 0, avecPhotos = 0, restantes = 0;
 for (const [i, r] of randos.entries()) {
-  if (r.galerie) continue;
+  if (r.galerie && r.galerieV === VERSION_GALERIE) continue;
   if (Date.now() > FIN || refus >= 12) { restantes++; continue; }
   const trace = r.trace;
-  if (!trace?.length) { r.galerie = []; continue; }
+  if (!trace?.length) { r.galerie = []; r.galerieV = VERSION_GALERIE; continue; }
   const { out: pts, cumul, total } = jalons(trace, total_km(trace) > 12 ? 5 : total_km(trace) > 5 ? 4 : 3);
   const rayon = 700;
   const vus = new Map();
@@ -99,6 +100,8 @@ for (const [i, r] of randos.entries()) {
     const c = pg.coordinates?.[0];
     if (!ii || !c || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (Math.max(ii.width, ii.height) < 1000) continue;
+    if (pasUnPaysage(pg.title, pg.categories)) continue; // fleurs, objets, gens… : on veut des paysages
+    if (ii.height > ii.width * 1.05) continue; // les paysages sont en format horizontal
     const url = ii.thumburl ?? ii.url;
     if (url === r.photo?.url) continue; // déjà la photo principale
     // Point du tracé le plus proche (sur un tracé allégé : 1 point sur 3 suffit)
@@ -110,7 +113,7 @@ for (const [i, r] of randos.entries()) {
     if (best > 0.45) continue; // vue depuis le chemin, pas à des kilomètres
     const titre = sansAccent(pg.title);
     const meta = ii.extmetadata ?? {};
-    let s = 2 - best * 3 + (BEAU.test(titre) ? 1 : 0) + (ii.width >= ii.height ? 0.3 : 0);
+    let s = 2 - best * 3 + (BEAU.test(titre) ? 1.5 : 0);
     s -= (utilisees.get(url) ?? 0) * 0.8;
     cands.push({
       s, p: Math.round((cumul[bi] / total) * 100) / 100, lat: c.lat, lon: c.lon,
@@ -126,7 +129,13 @@ for (const [i, r] of randos.entries()) {
   // Une photo par portion du chemin d'abord, puis les meilleures restantes ; pas deux photos quasi identiques.
   cands.sort((a, b) => b.s - a.s);
   const choisies = [];
-  const trop = (c) => choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.12 && x.auteurBrut === c.auteurBrut);
+  // Pas deux photos du même endroit : au moins 300 m entre deux photos, et 400 m de la photo principale
+  // (souvent prise au départ). Une seule photo autour du parking.
+  const pp = r.photo?.coord;
+  const trop = (c) =>
+    choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.3 || Math.abs(x.p - c.p) * total / 1000 < 0.3) ||
+    (pp && km(pp, [c.lat, c.lon]) < 0.4) ||
+    (c.p < 0.05 && choisies.some((x) => x.p < 0.05));
   for (let k = 0; k < MAX; k++) {
     const c = cands.find((x) => !choisies.includes(x) && Math.min(MAX - 1, Math.floor(x.p * MAX)) === k && !trop(x));
     if (c) choisies.push(c);
@@ -137,6 +146,7 @@ for (const [i, r] of randos.entries()) {
   }
   choisies.sort((a, b) => a.p - b.p);
   r.galerie = choisies.map((c) => ({ ...c.photo, p: c.p }));
+  r.galerieV = VERSION_GALERIE;
   for (const c of choisies) utilisees.set(c.photo.url, (utilisees.get(c.photo.url) ?? 0) + 1);
   faites++;
   if (r.galerie.length) avecPhotos++;

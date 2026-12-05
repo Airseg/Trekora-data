@@ -4,7 +4,7 @@
 // Modifie assets/data/randos-<region>.json (champ photo).
 
 import { readFile, writeFile } from 'node:fs/promises';
-import { photoDouteuse } from './filtre-photos.mjs';
+import { pasUnPaysage, photoDouteuse } from './filtre-photos.mjs';
 
 const region = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'assets/data'}/randos-${region}.json`;
@@ -89,6 +89,7 @@ for (const [i, r] of randos.entries()) {
     const ii = pg.imageinfo?.[0];
     if (!ii || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (ii.width < 1000 || ii.width < ii.height * 1.15) continue; // paysage, assez grande
+    if (pasUnPaysage(pg.title, pg.categories)) continue; // pas de gros plans, objets, gens
     const titre = sansAccent(pg.title);
     let s = cles.filter((m) => titre.includes(m)).length * 3;
     const c = pg.coordinates?.[0];
@@ -104,6 +105,7 @@ for (const [i, r] of randos.entries()) {
       auteur: texte(meta.Artist?.value).slice(0, 60) || undefined,
       licence: meta.LicenseShortName?.value,
       page: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(pg.title)}`,
+      coord: pg.coordinates?.[0] ? [Math.round(pg.coordinates[0].lat * 1e5) / 1e5, Math.round(pg.coordinates[0].lon * 1e5) / 1e5] : undefined,
     };
     utilisees.set(ii.url, (utilisees.get(ii.url) ?? 0) + 1);
     trouvees++;

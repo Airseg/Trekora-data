@@ -58,6 +58,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             node scripts/fusion.mjs "${{ inputs.zone }}" galerie /tmp/copie.json
             node scripts/fusion.mjs "${{ inputs.zone }}" photo /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" galerieV /tmp/copie.json
           done
           exit 1
       - name: Passage suivant

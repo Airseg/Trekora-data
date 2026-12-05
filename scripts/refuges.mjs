@@ -60,7 +60,7 @@ for (const f of feats) {
   const typeId = Number(pr.type?.id ?? 0);
   const genre = typeId === 10 || /gard[ée]/.test(typeTxt) && !/non gard/.test(typeTxt) ? 'garde' : typeId === 9 || /g[iî]te/.test(typeTxt) ? 'gite' : 'cabane';
   const ic = pr.info_comp ?? {};
-  const etat = String(val(pr.etat) ?? '').toLowerCase();
+  const etat = `${pr.etat?.id ?? ''} ${val(pr.etat) ?? ''}`.toLowerCase();
   pois.push({
     id: pr.id ?? f.id,
     nom: String(val(pr.nom) ?? 'Refuge').trim(),
@@ -74,7 +74,8 @@ for (const f of feats) {
     couvertures: info(ic, 'couverture'),
     latrines: info(ic, 'latrine'),
     bois: info(ic, 'bois'),
-    ferme: /ferm|d[ée]trui|ruine/.test(etat) || undefined,
+    murManquant: info(ic, 'manque_un_mur', 'manque un mur'),
+    ferme: /ferm|d[ée]trui|ruine|detruit/.test(etat) || undefined,
     lien: pr.lien ?? `https://www.refuges.info/point/${pr.id ?? f.id}`,
   });
 }

@@ -56,7 +56,7 @@ function distSegment(p, a, b) {
 
 
 // Étapes du chemin : cols, sommets, lacs, cascades, refuges, villages, points d'eau, points de vue (+ monuments
-// déjà trouvés), placées au km où on les atteint. r.etapes = [{ t, nom?, km, alt? }] triées par km.
+// déjà trouvés), placées au km où on les atteint. r.etapes = [{ t, nom?, km, alt?, p: [lat, lon] }] triées par km.
 const els = await overpass(`[out:json][timeout:900];(
   node["natural"="saddle"]["name"](${BB});
   node["mountain_pass"="yes"]["name"](${BB});
@@ -119,6 +119,8 @@ const autour = (p) => {
   return out;
 };
 
+// Point du tracé où l'on est quand on atteint l'étape (pour la placer sur la carte)
+const arrondi = (q) => [Math.round(q[0] * 1e5) / 1e5, Math.round(q[1] * 1e5) / 1e5];
 const PRIORITE = ['col', 'sommet', 'lac', 'refuge', 'cascade', 'glacier', 'monument', 'cabane', 'village', 'eau', 'vue'];
 const MAX = 14;
 const randos = JSON.parse(await readFile(fichier, 'utf8'));
@@ -138,7 +140,7 @@ for (const r of randos) {
       if (trouves.has(poi.id)) continue;
       if (distSegment(pt, t[i], t[i + 1]) <= PORTEE[poi.t]) {
         const km = Math.round(((cumul[i] / 1000) * echelle) * 10) / 10;
-        trouves.set(poi.id, { t: poi.t, nom: poi.nom, km, alt: poi.alt });
+        trouves.set(poi.id, { t: poi.t, nom: poi.nom, km, alt: poi.alt, p: arrondi(t[i]) });
       }
     }
   }
@@ -148,7 +150,7 @@ for (const r of randos) {
       const d = distSegment(m.p, t[i], t[i + 1]);
       if (d < best) { best = d; bi = i; }
     }
-    trouves.set(`m:${m.nom}`, { t: 'monument', nom: m.nom, km: Math.round(((cumul[bi] / 1000) * echelle) * 10) / 10 });
+    trouves.set(`m:${m.nom}`, { t: 'monument', nom: m.nom, km: Math.round(((cumul[bi] / 1000) * echelle) * 10) / 10, p: arrondi(t[bi]) });
   }
   // Pas deux étapes du même genre à moins de 300 m (fontaines, points de vue…) ; les sans-nom passent après.
   let liste = [...trouves.values()].sort((a, b) => a.km - b.km);

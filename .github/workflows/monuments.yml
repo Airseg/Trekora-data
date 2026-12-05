@@ -1,4 +1,4 @@
-name: Monuments en chemin
+name: Monuments et animaux en chemin
 
 # Ajoute aux randos d'une zone déjà importée les monuments à voir en chemin (forts, châteaux, ruines…).
 on:
@@ -29,6 +29,9 @@ jobs:
           node-version: 22
       - name: Monuments
         run: node scripts/monuments.mjs "${{ inputs.zone }}"
+      - name: Animaux
+        continue-on-error: true
+        run: node scripts/animaux.mjs "${{ inputs.zone }}"
       - name: Enregistrer
         run: |
           git config user.name "Airseg"

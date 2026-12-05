@@ -1,0 +1,113 @@
+name: Import des randos de France
+
+# Toute la France est découpée en zones (regions.json, montagne d'abord). Chaque « voie » importe
+# ses zones l'une après l'autre, par tranches d'environ 1 h qui s'enchaînent toutes seules.
+# Pour démarrer : lancer ce workflow une fois par voie (0, 1…) avec zone = auto.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone à importer (auto = la suivante de la voie)
+        default: auto
+        required: true
+      voie:
+        description: Numéro de la voie (0 ou 1)
+        default: '0'
+        required: true
+      voies:
+        description: Nombre de voies en parallèle
+        default: '2'
+        required: true
+      tranche:
+        description: Numéro de la tranche (laisser 1)
+        default: '1'
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: voie-${{ inputs.voie }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      TRANCHE: ${{ inputs.tranche || '1' }}
+      TRANCHES_MAX: '12'
+      DOSSIER: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Choisir la zone
+        id: zone
+        run: |
+          Z="${{ inputs.zone }}"
+          if [ "$Z" = "auto" ]; then Z=$(node scripts/prochaine.mjs "${{ inputs.voie }}" "${{ inputs.voies }}"); fi
+          echo "id=$Z" >> "$GITHUB_OUTPUT"
+          echo "Zone : ${Z:-aucune, tout est importé pour cette voie}"
+      - name: Récupérer les téléchargements OSM
+        if: steps.zone.outputs.id != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache-osm
+          key: osm-${{ steps.zone.outputs.id }}--${{ github.run_id }}
+          restore-keys: osm-${{ steps.zone.outputs.id }}--
+      - name: Import (tranche ${{ inputs.tranche || '1' }})
+        if: steps.zone.outputs.id != ''
+        timeout-minutes: 240
+        env:
+          DUREE_MAX_MIN: '60'
+        run: node --max-old-space-size=6000 scripts/import-osm.mjs "${{ steps.zone.outputs.id }}"
+      - name: Import terminé ?
+        id: etat
+        if: steps.zone.outputs.id != ''
+        run: |
+          if [ -f "data/import-${{ steps.zone.outputs.id }}-reprise.json" ] && [ "$TRANCHE" -lt "$TRANCHES_MAX" ]; then
+            echo "suite=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "suite=non" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Accès et règles chiens
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 50
+        continue-on-error: true
+        run: node scripts/enrichir-acces.mjs "${{ steps.zone.outputs.id }}"
+      - name: Vraies photos (Wikimedia Commons)
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 30
+        continue-on-error: true
+        run: node scripts/photos-commons.mjs "${{ steps.zone.outputs.id }}"
+      - name: Enregistrer
+        if: steps.zone.outputs.id != ''
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "Randos : ${{ steps.zone.outputs.id }} (tranche $TRANCHE)"
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 10)); done
+      # Même si l'import a planté, on garde ce qui a été téléchargé : la relance ira vite.
+      - name: Garder les téléchargements OSM
+        if: always() && steps.zone.outputs.id != '' && hashFiles('.cache-osm/*.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .cache-osm
+          key: osm-${{ steps.zone.outputs.id }}--${{ github.run_id }}
+      - name: Lancer la suite
+        if: steps.zone.outputs.id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ steps.etat.outputs.suite }}" = "oui" ]; then
+            gh workflow run import-france.yml --ref "${{ github.ref_name }}" -f zone="${{ steps.zone.outputs.id }}" \
+              -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}" -f tranche="$((TRANCHE + 1))"
+          else
+            gh workflow run import-france.yml --ref "${{ github.ref_name }}" -f zone=auto \
+              -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}" -f tranche=1
+          fi

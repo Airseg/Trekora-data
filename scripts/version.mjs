@@ -23,6 +23,7 @@ for (const zone of zones) {
     v: createHash('sha1').update(texte).digest('hex').slice(0, 12),
     n: liste.length,
     photos: liste.filter((r) => r.photo).length,
+    galeries: liste.filter((r) => r.galerie?.length).length,
   };
   writeFileSync(`${DOSSIER}/versions/${zone}.json`, JSON.stringify(v) + '\n');
   console.log(zone, v);

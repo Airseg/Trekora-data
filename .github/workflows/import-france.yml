@@ -119,6 +119,8 @@ jobs:
             gh workflow run import-france.yml --ref "${{ github.ref_name }}" -f zone="${{ steps.zone.outputs.id }}" \
               -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}" -f tranche="$((TRANCHE + 1))"
           else
+            # Zone terminée : sa galerie de photos se fait à part (plus long), sans bloquer la voie.
+            gh workflow run galerie.yml --ref "${{ github.ref_name }}" -f zone="${{ steps.zone.outputs.id }}" || true
             gh workflow run import-france.yml --ref "${{ github.ref_name }}" -f zone=auto \
               -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}" -f tranche=1
           fi

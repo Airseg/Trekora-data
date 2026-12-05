@@ -4,6 +4,7 @@
 // Modifie assets/data/randos-<region>.json (champ photo).
 
 import { readFile, writeFile } from 'node:fs/promises';
+import { photoDouteuse } from './filtre-photos.mjs';
 
 const region = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'assets/data'}/randos-${region}.json`;
@@ -31,7 +32,9 @@ async function chercher(lat, lon, rayon) {
     ggsradius: String(rayon),
     ggsnamespace: '6',
     ggslimit: '30',
-    prop: 'imageinfo|coordinates',
+    prop: 'imageinfo|coordinates|categories',
+    cllimit: 'max',
+    clshow: '!hidden',
     iiprop: 'url|size|mime|extmetadata',
     iiurlwidth: '1000',
     iiextmetadatafilter: 'Artist|LicenseShortName',
@@ -84,7 +87,7 @@ for (const [i, r] of randos.entries()) {
   let score = -Infinity;
   for (const pg of pages) {
     const ii = pg.imageinfo?.[0];
-    if (!ii || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title)) continue;
+    if (!ii || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (ii.width < 1000 || ii.width < ii.height * 1.15) continue; // paysage, assez grande
     const titre = sansAccent(pg.title);
     let s = cles.filter((m) => titre.includes(m)).length * 3;

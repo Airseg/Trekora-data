@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Retirer les photos douteuses (espace, aérien, cartes…)
+        run: node scripts/nettoyer-photos.mjs "${{ inputs.zone }}"
       - name: Vraies photos
         run: node scripts/photos-commons.mjs "${{ inputs.zone }}"
       - name: Enregistrer

@@ -6,6 +6,7 @@
 
 import { appendFileSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
+import { photoDouteuse } from './filtre-photos.mjs';
 
 const zone = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
@@ -28,7 +29,9 @@ async function chercher(lat, lon, rayon) {
   const params = new URLSearchParams({
     action: 'query', format: 'json', generator: 'geosearch',
     ggscoord: `${lat}|${lon}`, ggsradius: String(rayon), ggsnamespace: '6', ggslimit: '40',
-    prop: 'imageinfo|coordinates', iiprop: 'url|size|mime|extmetadata|timestamp', iiurlwidth: '1000',
+    prop: 'imageinfo|coordinates|categories',
+    cllimit: 'max',
+    clshow: '!hidden', iiprop: 'url|size|mime|extmetadata|timestamp', iiurlwidth: '1000',
     iiextmetadatafilter: 'Artist|LicenseShortName|DateTimeOriginal', maxlag: '5',
   });
   for (let essai = 0; essai < 6; essai++) {
@@ -94,7 +97,7 @@ for (const [i, r] of randos.entries()) {
   for (const pg of vus.values()) {
     const ii = pg.imageinfo?.[0];
     const c = pg.coordinates?.[0];
-    if (!ii || !c || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title)) continue;
+    if (!ii || !c || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (Math.max(ii.width, ii.height) < 1000) continue;
     const url = ii.thumburl ?? ii.url;
     if (url === r.photo?.url) continue; // déjà la photo principale

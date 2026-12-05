@@ -33,6 +33,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Retirer les photos douteuses (espace, aérien, cartes…)
+        run: node scripts/nettoyer-photos.mjs "${{ inputs.zone }}"
+      - name: Photo principale manquante
+        env:
+          PHOTOS_MAX_MIN: '10'
+        run: node scripts/photos-commons.mjs "${{ inputs.zone }}"
       - name: Photos le long du tracé
         id: galerie
         run: node scripts/galerie.mjs "${{ inputs.zone }}"
@@ -51,6 +57,7 @@ jobs:
             # Un autre workflow a poussé entre-temps : on repart de sa version et on y recopie les galeries.
             git fetch -q origin main && git reset -q --hard origin/main
             node scripts/fusion.mjs "${{ inputs.zone }}" galerie /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" photo /tmp/copie.json
           done
           exit 1
       - name: Passage suivant

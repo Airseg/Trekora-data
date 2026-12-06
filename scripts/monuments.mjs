@@ -14,7 +14,8 @@ const [s, o, n, e] = region.bbox;
 const BB = `${s - 0.05},${o - 0.05},${n + 0.05},${e + 0.05}`;
 
 const UA = 'Trekora-import/0.1 (+https://github.com/Airseg/Trekora-data)';
-const OVERPASS = [
+// OVERPASS_URL : serveur Overpass local (extraits Geofabrik, voir import-france.yml), sinon serveurs publics
+const OVERPASS = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.private.coffee/api/interpreter',
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',

@@ -79,7 +79,8 @@ for (const [id, nom] of Object.entries(ESPECES)) {
 }
 
 // ---------- Troupeaux : pâturages et fermes d'alpage (OpenStreetMap) ----------
-const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
+// OVERPASS_URL : serveur Overpass local (extraits Geofabrik, voir import-france.yml), sinon serveurs publics
+const OVERPASS = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
 async function overpass(q) {
   for (let essai = 0; essai < 15; essai++) {
     const url = OVERPASS[essai % OVERPASS.length];

@@ -8,7 +8,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 const regionId = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'assets/data'}/randos-${regionId}.json`;
 const UA = 'Trekora-import/0.1 (open data hiking app)';
-const OVERPASS = [
+// OVERPASS_URL : serveur Overpass local (extraits Geofabrik, voir import-france.yml), sinon serveurs publics
+const OVERPASS = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.private.coffee/api/interpreter',
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',

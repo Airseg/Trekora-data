@@ -25,7 +25,8 @@ const region = REGIONS[regionId];
 if (!region) throw new Error(`Région inconnue : ${regionId}`);
 const BB = region.bbox.join(',');
 const UA = 'Trekora-import/0.1 (open data hiking app)';
-const OVERPASS = [
+// OVERPASS_URL : serveur Overpass local (extraits Geofabrik, voir import-france.yml), sinon serveurs publics
+const OVERPASS = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.private.coffee/api/interpreter',
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',

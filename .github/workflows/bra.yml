@@ -34,7 +34,7 @@ jobs:
           for i in 1 2 3 4 5; do
             git add data/bra.json 2>/dev/null || exit 0
             git diff --cached --quiet && exit 0
-            git commit -q -m "Bulletins avalanche du $(date -u +%d/%m %Hh)"
+            git commit -q -m "Bulletins avalanche du $(date -u '+%d/%m %Hh')"
             git push && exit 0
             sleep $((i * 15))
             cp data/bra.json /tmp/bra.json

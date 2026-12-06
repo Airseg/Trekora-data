@@ -432,11 +432,19 @@ async function chargerZonesProtegees() {
     for (const e of els) {
       const t = e.tags ?? {};
       const nom = t.name ?? 'zone protégée';
-      const morceaux =
+      // Extrait local : une zone coupée au bord peut avoir des points manquants (null) ou des morceaux vides
+      const pts = (geo) => (geo ?? []).filter((g) => g && g.lat != null).map((g) => [g.lat, g.lon]);
+      const morceaux = (
         e.type === 'way'
-          ? [e.geometry.map((g) => [g.lat, g.lon])]
-          : (e.members ?? []).filter((m) => m.type === 'way' && m.role !== 'inner' && m.geometry).map((m) => m.geometry.map((g) => [g.lat, g.lon]));
-      const rings = anneaux(morceaux);
+          ? [pts(e.geometry)]
+          : (e.members ?? []).filter((m) => m.type === 'way' && m.role !== 'inner').map((m) => pts(m.geometry))
+      ).filter((m) => m.length >= 2);
+      let rings = [];
+      try {
+        rings = anneaux(morceaux);
+      } catch {
+        continue;
+      }
       if (!rings.length) continue;
       const strict = t.protect_class === '1' || t.protect_class === '1a' || /intégrale/i.test(nom);
       const reserve = t.leisure === 'nature_reserve' || /réserve naturelle/i.test(nom);

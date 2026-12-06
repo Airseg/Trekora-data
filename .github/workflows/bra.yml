@@ -1,0 +1,44 @@
+name: Bulletins avalanche (BRA)
+
+# Deux fois par jour en saison (les BRA paraissent vers 16 h, heure de Paris). Hors saison, le script ne change rien.
+on:
+  schedule:
+    - cron: '45 15 * 11-12,1-6 *'
+    - cron: '30 7 * 11-12,1-6 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bra
+  cancel-in-progress: false
+
+jobs:
+  bra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lire les bulletins
+        env:
+          METEOFRANCE_BRA_KEY: ${{ secrets.METEOFRANCE_BRA_KEY }}
+        run: node scripts/bra.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git add data/bra.json 2>/dev/null || exit 0
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Bulletins avalanche du $(date -u +%d/%m %Hh)"
+            git push && exit 0
+            sleep $((i * 15))
+            cp data/bra.json /tmp/bra.json
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/bra.json data/bra.json
+          done
+          exit 1

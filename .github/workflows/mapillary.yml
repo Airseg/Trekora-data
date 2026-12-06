@@ -1,0 +1,62 @@
+name: Photos Mapillary le long du tracé
+
+# Jusqu'à 4 photos Mapillary (CC BY-SA 4.0) prises sur le chemin de chaque rando d'une zone.
+# Un passage dure au plus ~50 min ; s'il reste des randos, le workflow se relance seul (6 passages au plus).
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+      passe:
+        description: Numéro du passage (laisser 1)
+        required: false
+        default: '1'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: donnees-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  mapillary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      DOSSIER: data
+      MAPILLARY_MAX_MIN: '50'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Photos Mapillary
+        id: mapillary
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+        run: node scripts/mapillary.mjs "${{ inputs.zone }}"
+      - name: Enregistrer
+        run: |
+          cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Mapillary : ${{ inputs.zone }} (passage ${{ inputs.passe }})"
+            git push && exit 0
+            sleep $((i * 15))
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/fusion.mjs "${{ inputs.zone }}" mapillary /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" mapillaryV /tmp/copie.json
+          done
+          exit 1
+      - name: Passage suivant
+        if: steps.mapillary.outputs.incomplet == 'oui' && inputs.passe < 6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run mapillary.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"

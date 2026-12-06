@@ -1,0 +1,40 @@
+name: Milieux, vues et ruisseaux
+
+# Où on marche (forêt, alpage…), ce qu'on voit (montagnes, lac, glacier) et les ruisseaux, pour une zone déjà importée.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. haute-savoie-2)
+        required: true
+
+permissions:
+  contents: write
+
+# Une file par zone (partagée avec les photos) : jamais deux scripts sur le même fichier en même temps
+concurrency:
+  group: donnees-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  milieux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      DOSSIER: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Milieux, vues et ruisseaux
+        run: node scripts/milieux.mjs "${{ inputs.zone }}"
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          node scripts/version.mjs "${{ inputs.zone }}"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "Milieux et vues : ${{ inputs.zone }}"
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep $((i * 10)); done

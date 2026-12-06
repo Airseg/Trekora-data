@@ -7,8 +7,8 @@ import { writeFileSync } from 'node:fs';
 const CLE = process.env.METEOFRANCE_BRA_KEY;
 const BASE = process.env.BRA_BASE ?? 'https://public-api.meteofrance.fr/public/DPBRA/v1';
 if (!CLE) {
-  console.error('Secret METEOFRANCE_BRA_KEY absent.');
-  process.exit(1);
+  console.log('Secret METEOFRANCE_BRA_KEY pas encore posé : rien à faire.');
+  process.exit(0);
 }
 const entetes = { apikey: CLE, accept: '*/*' };
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));

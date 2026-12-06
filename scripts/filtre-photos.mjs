@@ -17,10 +17,14 @@ const PAS_PAYSAGE_TITRE = /\b(fleur|flower|flor|blume|orchid|orchis|gentian|gent
 const PAS_PAYSAGE_CAT = /(Flora of|Flowers|Plants|Plantae|Fungi|Mushrooms|Lichens|Mosses|Insects|Lepidoptera|Butterflies|Hymenoptera|Coleoptera|Araneae|Birds|Aves|Mammals|Reptiles|Amphibians|Animals|Taxon|Macro photographs|Close-up|Ice axes|Mountaineering equipment|Food|People|Portraits|Selfies|Dogs|Horses|Cattle|Sheep|Goats|Signs|Information boards|Signposts|Statues|Graves|Interiors|Leaves|Bark|Cones|Seeds|Fruits)/i;
 const LIEU = /\b(lac|lake|mont|col|pic|pointe|t[êe]te|aiguille|dent|roc|rocher|vall[ée]e|valley|glacier|refuge|chalet|cascade|gorges?|combe|cr[êe]te|plateau|alpage|sommet|massif|parc|r[ée]serve)\b/i;
 
+// Nom latin d'espèce en tête du titre (photo d'une plante ou d'un animal précis, souvent en gros plan)
+const NOM_LATIN = /^(?!(?:Partial|Panorama|Vista|View|Vue|Sunset|Sunrise|Lake|Lago|Lac|Mont|Monte|Col|Pic|Pointe)\b)[A-Z][a-z]{2,} (?!panorama|vista|veduta|aurora|area|zona|types|views)(?:[Ss]pp?\.?|[a-z]{3,}(?:a|ae|i|um|us|is|es|ex|ix|ens|ans))\.? (?:at|in|near|on|au|à|dans|sur|from|\(|\d)/;
+
 /** Vrai si la photo n'est pas un paysage (gros plan, objet, personnes, panneau…). */
 export function pasUnPaysage(titre = '', categories = []) {
   const t = decodeURIComponent(String(titre)).replace(/[_-]/g, ' ');
   if (PAS_PAYSAGE_TITRE.test(t)) return true;
+  if (NOM_LATIN.test(t.replace(/^File:/, ''))) return true; // « Stachys sylvatica at Lac des Plagnes », « Rumex sp. at… »
   for (const c of categories) {
     const nom = String(c?.title ?? c).replace(/^Category:/, '');
     if (PAS_PAYSAGE_CAT.test(nom)) return true;

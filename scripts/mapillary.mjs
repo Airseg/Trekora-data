@@ -17,7 +17,7 @@ if (!TOKEN) {
 const API = 'https://graph.mapillary.com/images';
 const MAX = Number(process.env.MAPILLARY_MAX ?? 4);
 const FIN = Date.now() + Number(process.env.MAPILLARY_MAX_MIN ?? 50) * 60000;
-const VERSION = 1; // à augmenter quand les règles de choix changent
+const VERSION = 2; // à augmenter quand les règles de choix changent (2 : plus de photos prises en voiture ou à vélo)
 const DIST_MAX = 0.025; // km : la photo doit être prise sur le sentier même (pas depuis une route voisine)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.cos((a[0] * Math.PI) / 180));
@@ -25,7 +25,7 @@ let refus = 0;
 
 async function images(bbox) {
   const params = new URLSearchParams({
-    fields: 'id,computed_geometry,geometry,captured_at,creator,is_pano,camera_type,width,height,quality_score',
+    fields: 'id,computed_geometry,geometry,captured_at,creator,is_pano,camera_type,width,height,quality_score,sequence',
     bbox: bbox.map((x) => x.toFixed(6)).join(','),
     limit: '200',
   });
@@ -49,6 +49,43 @@ async function images(bbox) {
     await sleep(4000 * (essai + 1));
   }
   return null;
+}
+
+// Vitesse de prise de vue d'une séquence (km/h, médiane entre images voisines) : au-delà de ~12 km/h,
+// les photos ont été prises depuis une voiture ou un vélo (Romane : pas de photos prises en voiture).
+const VITESSE_MAX = 12;
+const vitesses = new Map();
+function vitesseDe(points) {
+  const pts = points
+    .map((im) => ({ t: im.captured_at, g: (im.computed_geometry ?? im.geometry)?.coordinates }))
+    .filter((x) => x.t && x.g)
+    .sort((a, b) => a.t - b.t);
+  const v = [];
+  for (let k = 1; k < pts.length; k++) {
+    const dt = (pts[k].t - pts[k - 1].t) / 3600000;
+    if (dt <= 0.5 / 3600 || dt > 60 / 3600) continue; // entre 0,5 s et 1 min d'écart
+    v.push(km([pts[k].g[1], pts[k].g[0]], [pts[k - 1].g[1], pts[k - 1].g[0]]) / dt);
+  }
+  if (v.length < 2) return null;
+  v.sort((a, b) => a - b);
+  return v[Math.floor(v.length / 2)];
+}
+async function vitesseSequence(seq, vus) {
+  if (!seq) return null;
+  if (vitesses.has(seq)) return vitesses.get(seq);
+  let pts = [...vus.values()].filter((im) => im.sequence === seq);
+  if (pts.length < 4) {
+    // Pas assez d'images sur le tracé : on lit le début de la séquence
+    const params = new URLSearchParams({ fields: 'id,captured_at,geometry,computed_geometry', sequence_ids: seq, limit: '60' });
+    try {
+      const res = await fetch(`${API}?${params}`, { headers: { Authorization: `OAuth ${TOKEN}` } });
+      if (res.ok) pts = (await res.json()).data ?? pts;
+    } catch {}
+    await sleep(80);
+  }
+  const v = vitesseDe(pts);
+  vitesses.set(seq, v);
+  return v;
 }
 
 // Découpe le tracé en morceaux d'environ 800 m d'étendue (petites boîtes : l'API limite la surface).
@@ -113,6 +150,13 @@ for (const [i, r] of randos.entries()) {
   // Une par portion du chemin, au moins 400 m d'écart entre deux photos et avec les photos Commons déjà là.
   const dejaP = [r.photo ? 0 : null, ...(r.galerie ?? []).map((x) => x.p)].filter((x) => x != null);
   cands.sort((a, b) => b.s - a.s);
+  // Écarter les séquences prises en roulant (on vérifie les meilleures candidates seulement)
+  const enRoulant = new Set();
+  for (const x of cands.slice(0, 30)) {
+    const v = await vitesseSequence(x.im.sequence, vus);
+    if (v == null || v > VITESSE_MAX) enRoulant.add(x); // vitesse inconnue : prudence, on écarte
+  }
+  for (let k = cands.length - 1; k >= 0; k--) if (enRoulant.has(cands[k]) || k >= 30) cands.splice(k, 1);
   const choisies = [];
   const trop = (x) =>
     choisies.some((y) => Math.abs(y.p - x.p) * total < 0.4 || km(y.c, x.c) < 0.3) ||

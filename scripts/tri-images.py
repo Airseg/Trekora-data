@@ -24,7 +24,7 @@ ESSAI = os.environ.get("ESSAI") == "1"
 TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
 FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if os.environ.get("ESSAI") == "1" else "60")) * 60
-SEUIL = float(os.environ.get("TRI_SEUIL", "0.5"))  # part « hors rando » au-delà de laquelle on écarte
+SEUIL = float(os.environ.get("TRI_SEUIL", "0.6"))  # part « hors rando » au-delà de laquelle on écarte
 UA = {"User-Agent": "Trekora-data (github.com/Airseg/Trekora-data)"}
 
 # Ce qu'on veut voir : des paysages et des sentiers vus en marchant.
@@ -45,6 +45,10 @@ BONS = [
     "a small mountain hut in the wilderness",
     "old stone ruins in the countryside",
     "hills and countryside landscape",
+    "a snowy mountain view in winter",
+    "a sea of clouds above mountains",
+    "a mountain hut in winter",
+    "a hiker walking on a trail seen from far away",
 ]
 # Ce que Romane ne veut pas (5 et 7 déc.).
 MAUVAIS = [

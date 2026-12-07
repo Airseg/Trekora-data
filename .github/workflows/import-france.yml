@@ -67,6 +67,7 @@ jobs:
       - name: Serveur Overpass local (extraits Geofabrik)
         if: steps.zone.outputs.id != '' && (inputs.source || 'geofabrik') == 'geofabrik'
         timeout-minutes: 75
+        continue-on-error: true # en cas d'échec : repli sur les serveurs Overpass publics
         run: |
           set -e
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
@@ -77,7 +78,7 @@ jobs:
           i=0
           for u in $(grep -v '^BBOX ' /tmp/geofabrik.txt); do
             i=$((i+1))
-            curl -sSfL --retry 3 -A "Trekora-data (github.com/Airseg/Trekora-data)" -o /tmp/osm/region.osm.pbf "$u"
+            curl -sSfL --retry 8 --retry-delay 60 --retry-all-errors -A "Trekora-data (github.com/Airseg/Trekora-data)" -o /tmp/osm/region.osm.pbf "$u"
             osmium extract -b "$BBOX" -s smart --overwrite -o "/tmp/osm/part$i.osm.pbf" /tmp/osm/region.osm.pbf
             rm /tmp/osm/region.osm.pbf
           done

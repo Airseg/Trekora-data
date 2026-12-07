@@ -13,9 +13,19 @@ if (!r) {
 const MARGE = 0.1; // degrés : les randos qui dépassent un peu de la zone restent entières
 const [sud, ouest, nord, est] = [r.bbox[0] - MARGE, r.bbox[1] - MARGE, r.bbox[2] + MARGE, r.bbox[3] + MARGE];
 
-const res = await fetch('https://download.geofabrik.de/index-v1.json', { headers: { 'User-Agent': 'Trekora-data (github.com/Airseg/Trekora-data)' } });
-if (!res.ok) throw new Error(`Index Geofabrik : HTTP ${res.status}`);
-const index = await res.json();
+// Geofabrik peut être injoignable un moment (vu le 7 déc.) : on réessaie pendant ~25 min
+let index = null;
+for (let essai = 1; !index; essai++) {
+  try {
+    const res = await fetch('https://download.geofabrik.de/index-v1.json', { headers: { 'User-Agent': 'Trekora-data (github.com/Airseg/Trekora-data)' } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    index = await res.json();
+  } catch (e) {
+    if (essai >= 10) throw new Error(`Index Geofabrik injoignable : ${e.message}`);
+    console.error(`Index Geofabrik (essai ${essai}) : ${e.message}, nouvel essai dans ${essai} min`);
+    await new Promise((r) => setTimeout(r, essai * 30000));
+  }
+}
 
 // France par régions + pays voisins (petits pays entiers, grands pays par régions)
 const PARENTS = new Set(['france', 'italy', 'spain', 'germany']);

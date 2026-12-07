@@ -12,9 +12,10 @@ const zone = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
 const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data hiking app) node-fetch';
-const MAX = Number(process.env.GALERIE_MAX ?? 6);
+// 14 candidates : le tri par analyse d'image (tri-images.py) en écarte une partie et garde les 10 meilleures
+const MAX = Number(process.env.GALERIE_MAX ?? 14);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
-const VERSION_GALERIE = 3; // à augmenter quand les règles de choix changent : les galeries sont refaites
+const VERSION_GALERIE = 4; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let refus = 0;
 

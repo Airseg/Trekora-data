@@ -23,6 +23,7 @@ CACHE = f"{DOSSIER}/tri/{ZONE}.json"
 ESSAI = os.environ.get("ESSAI") == "1"
 TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
+FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if os.environ.get("ESSAI") == "1" else "60")) * 60
 SEUIL = float(os.environ.get("TRI_SEUIL", "0.5"))  # part « hors rando » au-delà de laquelle on écarte
 UA = {"User-Agent": "Trekora-data (github.com/Airseg/Trekora-data)"}
 
@@ -87,7 +88,7 @@ def vignette_commons(url):
     base = url.split("?")[0]
     if "/thumb/" in base and "px-" in base:
         tete, fin = base.rsplit("/", 1)
-        return f"{tete}/336px-{fin.split('px-', 1)[1]}"
+        return f"{tete}/330px-{fin.split('px-', 1)[1]}"  # taille standard (les autres sont freinées)
     return base
 
 
@@ -117,9 +118,9 @@ def vignettes_mapillary(ids):
 def charger(url):
     for essai in range(4):
         try:
-            r = requests.get(url, headers=UA, timeout=40)
+            r = requests.get(url, headers=UA, timeout=20)
             if r.status_code == 429:
-                time.sleep(int(r.headers.get("Retry-After", "5")) + essai * 5)
+                time.sleep(min(30, int(r.headers.get("Retry-After", "5") or 5)) + essai * 5)
                 continue
             if r.ok:
                 return Image.open(io.BytesIO(r.content)).convert("RGB")
@@ -159,6 +160,7 @@ if ids_mly:
 a_juger = {k: u for k, u in a_juger.items() if u}
 print(f"{ZONE} : {len(titres)} photos, {len(a_juger)} à analyser ({len(titres) - len(a_juger)} déjà jugées ou sans vignette)")
 
+incomplet = False
 if a_juger:
     modele = CLIPModel.from_pretrained("openai/clip-vit-base-patch32").eval()
     proc = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
@@ -170,8 +172,12 @@ if a_juger:
     nb = len(BONS)
     cles = list(a_juger)
     debut = time.time()
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(6) as pool:
         for i in range(0, len(cles), 32):
+            if time.time() > FIN:
+                incomplet = True
+                print(f"Temps écoulé : {len(cles) - i} photos restent pour le passage suivant")
+                break
             lot = cles[i : i + 32]
             images = list(pool.map(lambda k: charger(a_juger[k]), lot))
             ok = [(k, im) for k, im in zip(lot, images) if im is not None]
@@ -228,3 +234,6 @@ os.makedirs(os.path.dirname(CACHE), exist_ok=True)
 json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(randos, open(FICHIER, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(f"Retirées : {principales} principales, {galerie} de galerie, {mly} Mapillary")
+if os.environ.get("GITHUB_OUTPUT"):
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write(f"incomplet={'oui' if incomplet else 'non'}\n")

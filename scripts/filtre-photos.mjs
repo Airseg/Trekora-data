@@ -3,10 +3,24 @@
 const MOTS = /\b(iss\d*|sts\d*|nasa|esa|view of (earth|france|switzerland|italy|the alps)|earth from|satellite|sentinel[- ]?\d?|landsat|copernicus|astronaut|orbit(al)?|from space|space station|aerial|a[ée]rien(ne)?|drone|dji|carte postale|postcard|lithograph|gravure|engraving|painting|tableau|peinture|mus[ée]e|museum|exhibition|exposition|int[ée]rieur|interior|portrait|selfie|logo|blason|coat of arms|map|carte|plan|panneau|sign|plaque|diagram|sch[ée]ma|profil|topo|gpx|cadastre|bus|train|gare|voiture|car|parking|autoroute|vitrail|stained)\b/i;
 const CATEGORIES = /(ISS|International Space Station|Space Shuttle|Photographs taken from|Images from space|Satellite|Sentinel|Landsat|Aerial photograph|Aerial views|Drone|Maps? of|Postcards|Paintings|Museum|Interiors|Portraits|People of|Logos|Coats of arms|Signs|Information boards|Vehicles|Automobiles|Trains|Buses|Stained glass)/i;
 
+// Rien à voir avec une rando (Romane, 7 déc. : match de basket, charrette, photos prises de la route) :
+// sport, véhicules, routes, bâtiments de village, fêtes…
+const HORS_RANDO = /\b(basket(ball)?|pallacanestro|baloncesto|football|foot|rugby|tennis|handball|volley(ball)?|p[ée]tanque|match|tournoi|tournament|stade|stadium|stadio|gymnase|omnisports?|complexe sportif|terrain de sport|wintersport|bobsleigh|jeux olympiques|olympic|playboating|kayak|canoë|canoe|rafting|motor ?boat|bateau|charrette|carriole|chariot|cart|wagon|attelage|cal[èe]che|tracteur|tractor|camion|truck|autocars?|car postal|bus|v[ée]lo|cycliste?s?|cyclists?|cycling|bike|vtt|moto(s|cyclette)?|motorcycle|rallye|rally|course|race|marathon|voiture|automobile|parking|aire de service|service area|motorway|autoroute|station[- ]service|route de|route du|route des|route vers|depuis la route|from (the )?road|road to|country road|rue|ruelle|street|place de la mairie|mairie|town hall|[ée]cole|school|coll[èe]ge|biblioth[èe]que|bo[iî]te [àa] livres|salle des f[êe]tes|f[êe]te|festival|concert|march[ée] de|market|restaurant|h[ôo]tel|magasin|shop|boutique|lavoir|cimeti[èe]re|cemetery|monument aux morts|war memorial|travaux|chantier|construction|usine|factory)\b/i;
+const HORS_RANDO_CAT = /(Basketball|Football|Rugby|Tennis|Sports? (venues|events|fields|teams)|Stadiums|Cycling|Bicycles|Motorcycles|Carts|Wagons|Horse-drawn vehicles|Tractors|Trucks|Buses|Cars in|Automobiles|Roads in|Streets in|Town halls|Mairies|Schools|Libraries|Book boxes|Festivals|Markets|Restaurants|Hotels|Shops|Cemeteries|War memorials|Construction)/i;
+const ROUTE_RANDO = /\b(hiking|footpath|sentier|trail|GR ?\d+|chemin)\b/i;
+
+/** Vrai si la photo n'a rien à voir avec une rando (sport, véhicule, route, village…). */
+export function horsRando(titre = '', categories = []) {
+  const t = decodeURIComponent(String(titre)).replace(/^File:/, '').replace(/[_-]/g, ' ');
+  if (HORS_RANDO.test(t) && !(/\b(route|road|rue)\b/i.test(t) && ROUTE_RANDO.test(t) && !/\b(cycl|v[ée]lo|voiture|bus)/i.test(t))) return true;
+  return categories.some((c) => HORS_RANDO_CAT.test(String(c?.title ?? c)));
+}
+
 /** Vrai si la photo doit être écartée. titre = nom du fichier, auteur = texte, categories = noms de catégories Commons. */
 export function photoDouteuse(titre = '', auteur = '', categories = []) {
   const t = decodeURIComponent(String(titre)).replace(/[_-]/g, ' ');
   if (MOTS.test(t) || /\.(svg|png|gif|tiff?)$/i.test(t)) return true;
+  if (horsRando(titre, categories)) return true;
   if (/nasa|space center|esa\b|earth science|remote sensing|astronaut/i.test(auteur)) return true;
   return categories.some((c) => CATEGORIES.test(String(c?.title ?? c)));
 }
@@ -24,6 +38,7 @@ const NOM_LATIN = /^(?!(?:Partial|Panorama|Vista|View|Vue|Sunset|Sunrise|Lake|La
 export function pasUnPaysage(titre = '', categories = []) {
   const t = decodeURIComponent(String(titre)).replace(/[_-]/g, ' ');
   if (PAS_PAYSAGE_TITRE.test(t)) return true;
+  if (horsRando(titre, categories)) return true;
   if (NOM_LATIN.test(t.replace(/^File:/, ''))) return true; // « Stachys sylvatica at Lac des Plagnes », « Rumex sp. at… »
   for (const c of categories) {
     const nom = String(c?.title ?? c).replace(/^Category:/, '');

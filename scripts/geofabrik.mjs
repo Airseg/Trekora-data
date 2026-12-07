@@ -21,10 +21,29 @@ for (let essai = 1; !index; essai++) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     index = await res.json();
   } catch (e) {
-    if (essai >= 10) throw new Error(`Index Geofabrik injoignable : ${e.message}`);
+    if (essai >= 4) break; // Geofabrik injoignable : on passe au miroir openstreetmap.fr (régions françaises)
     console.error(`Index Geofabrik (essai ${essai}) : ${e.message}, nouvel essai dans ${essai} min`);
     await new Promise((r) => setTimeout(r, essai * 30000));
   }
+}
+
+// Secours (7 déc. : Geofabrik injoignable depuis GitHub) : extraits régionaux d'openstreetmap.fr.
+// Boîtes approximatives des 13 régions [ouest, sud, est, nord]. Les pays voisins ne sont pas couverts.
+if (!index) {
+  const REGIONS = {
+    auvergne_rhone_alpes: [2.06, 44.11, 7.19, 46.81], bourgogne_franche_comte: [2.85, 46.15, 7.14, 48.4],
+    bretagne: [-5.15, 47.27, -1.01, 48.9], centre_val_de_loire: [0.05, 46.35, 3.13, 48.94], corse: [8.53, 41.33, 9.56, 43.03],
+    grand_est: [3.38, 47.42, 8.24, 50.17], hauts_de_france: [1.37, 48.83, 4.26, 51.09], ile_de_france: [1.44, 48.12, 3.56, 49.24],
+    normandie: [-1.95, 48.18, 1.8, 50.07], nouvelle_aquitaine: [-1.79, 42.77, 2.61, 47.18], occitanie: [-0.33, 42.33, 4.85, 45.05],
+    pays_de_la_loire: [-2.56, 46.27, 0.92, 48.57], provence_alpes_cote_d_azur: [4.23, 42.98, 7.72, 45.13],
+  };
+  const urls = Object.entries(REGIONS)
+    .filter(([, [o, s, e, n]]) => o < est && e > ouest && s < nord && n > sud)
+    .map(([id]) => `https://download.openstreetmap.fr/extracts/europe/france/${id}-latest.osm.pbf`);
+  console.error('Index Geofabrik injoignable : extraits openstreetmap.fr utilisés');
+  console.log(urls.join('\n'));
+  console.log(`BBOX ${ouest},${sud},${est},${nord}`);
+  process.exit(0);
 }
 
 // France par régions + pays voisins (petits pays entiers, grands pays par régions)

@@ -9,6 +9,10 @@ on:
       zone:
         description: Zone (ex. grenoble)
         required: true
+      passe:
+        description: Numéro du passage (laisser 1)
+        required: false
+        default: '1'
       essai:
         description: '1 = seulement afficher les photos écartées, sans rien modifier'
         required: false
@@ -16,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: donnees-${{ inputs.zone }}
@@ -51,7 +56,8 @@ jobs:
       - name: Analyser les photos
         env:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
-        run: python scripts/tri-images.py "${{ inputs.zone }}"
+        id: tri
+        run: python -u scripts/tri-images.py "${{ inputs.zone }}"
       - name: Enregistrer
         if: inputs.essai != '1'
         run: |
@@ -73,3 +79,8 @@ jobs:
             node scripts/fusion.mjs "${{ inputs.zone }}" mapillary /tmp/copie.json
           done
           exit 1
+      - name: Passage suivant
+        if: steps.tri.outputs.incomplet == 'oui' && inputs.essai != '1' && inputs.passe < 6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run tri.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"

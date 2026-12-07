@@ -1,0 +1,75 @@
+name: Tri des photos par analyse d'image
+
+# Regarde chaque photo d'une zone (modèle CLIP) et retire celles qu'on ne verra pas en marchant :
+# stations de ski, gens, voitures, routes, maisons, bâtiments, avions, intérieurs…
+# Lancé automatiquement après les photos Mapillary d'une zone.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+      essai:
+        description: '1 = seulement afficher les photos écartées, sans rien modifier'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: donnees-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  tri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOSSIER: data
+      ESSAI: ${{ inputs.essai }}
+      HF_HOME: /tmp/hf
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Modèle d'analyse en cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/hf
+            ~/.cache/pip
+          key: clip-vit-b32-v1
+      - name: Installer
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers<5" pillow requests
+      - name: Analyser les photos
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+        run: python scripts/tri-images.py "${{ inputs.zone }}"
+      - name: Enregistrer
+        if: inputs.essai != '1'
+        run: |
+          cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
+          cp "data/tri/${{ inputs.zone }}.json" /tmp/tri.json
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Tri des photos : ${{ inputs.zone }}"
+            git push && exit 0
+            sleep $((i * 15))
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p data/tri && cp /tmp/tri.json "data/tri/${{ inputs.zone }}.json"
+            node scripts/fusion.mjs "${{ inputs.zone }}" photo /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" galerie /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" mapillary /tmp/copie.json
+          done
+          exit 1

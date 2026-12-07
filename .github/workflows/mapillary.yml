@@ -60,3 +60,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run mapillary.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"
+      - name: Ensuite, tri des photos par analyse d'image
+        if: steps.mapillary.outputs.incomplet == 'non'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run tri.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" || true

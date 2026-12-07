@@ -15,9 +15,9 @@ if (!TOKEN) {
   process.exit(1);
 }
 const API = 'https://graph.mapillary.com/images';
-const MAX = Number(process.env.MAPILLARY_MAX ?? 4);
+const MAX = Number(process.env.MAPILLARY_MAX ?? 6);
 const FIN = Date.now() + Number(process.env.MAPILLARY_MAX_MIN ?? 50) * 60000;
-const VERSION = 2; // à augmenter quand les règles de choix changent (2 : plus de photos prises en voiture ou à vélo)
+const VERSION = 3; // à augmenter quand les règles de choix changent (2 : plus de photos prises en voiture ou à vélo)
 const DIST_MAX = 0.025; // km : la photo doit être prise sur le sentier même (pas depuis une route voisine)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.cos((a[0] * Math.PI) / 180));

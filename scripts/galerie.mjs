@@ -13,9 +13,9 @@ const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
 const API = 'https://commons.wikimedia.org/w/api.php';
 const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data hiking app) node-fetch';
 // 14 candidates : le tri par analyse d'image (tri-images.py) en écarte une partie et garde les 10 meilleures
-const MAX = Number(process.env.GALERIE_MAX ?? 14);
+const MAX = Number(process.env.GALERIE_MAX ?? 16);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
-const VERSION_GALERIE = 4; // à augmenter quand les règles de choix changent : les galeries sont refaites
+const VERSION_GALERIE = 5; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let refus = 0;
 
@@ -30,7 +30,7 @@ const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.
 async function chercher(lat, lon, rayon) {
   const params = new URLSearchParams({
     action: 'query', format: 'json', generator: 'geosearch',
-    ggscoord: `${lat}|${lon}`, ggsradius: String(rayon), ggsnamespace: '6', ggslimit: '40',
+    ggscoord: `${lat}|${lon}`, ggsradius: String(rayon), ggsnamespace: '6', ggslimit: '80',
     prop: 'imageinfo|coordinates|categories',
     cllimit: 'max',
     clshow: '!hidden', iiprop: 'url|size|mime|extmetadata|timestamp', iiurlwidth: '1000',
@@ -82,8 +82,9 @@ for (const [i, r] of randos.entries()) {
   if (Date.now() > FIN || refus >= 12) { restantes++; continue; }
   const trace = r.trace;
   if (!trace?.length) { r.galerie = []; r.galerieV = VERSION_GALERIE; continue; }
-  const { out: pts, cumul, total } = jalons(trace, total_km(trace) > 12 ? 5 : total_km(trace) > 5 ? 4 : 3);
-  const rayon = 700;
+  // Un point de recherche tous les ~1,5 km (3 à 15) : avant, 3 à 5 points seulement laissaient des trous sur les longues randos
+  const { out: pts, cumul, total } = jalons(trace, Math.min(15, Math.max(3, Math.ceil(total_km(trace) / 1.5))));
+  const rayon = 1000;
   const vus = new Map();
   let echec = false;
   for (const { pt } of pts) {
@@ -111,7 +112,7 @@ for (const [i, r] of randos.entries()) {
       const d = km([c.lat, c.lon], trace[j]);
       if (d < best) { best = d; bi = j; }
     }
-    if (best > 0.45) continue; // vue depuis le chemin, pas à des kilomètres
+    if (best > 0.8) continue; // vue depuis le chemin, pas à des kilomètres
     const titre = sansAccent(pg.title);
     const meta = ii.extmetadata ?? {};
     let s = 2 - best * 3 + (BEAU.test(titre) ? 1.5 : 0);
@@ -130,12 +131,12 @@ for (const [i, r] of randos.entries()) {
   // Une photo par portion du chemin d'abord, puis les meilleures restantes ; pas deux photos quasi identiques.
   cands.sort((a, b) => b.s - a.s);
   const choisies = [];
-  // Pas deux photos du même endroit : au moins 300 m entre deux photos, et 400 m de la photo principale
+  // Pas deux photos du même endroit : au moins 150 m entre deux photos, et 200 m de la photo principale
   // (souvent prise au départ). Une seule photo autour du parking.
   const pp = r.photo?.coord;
   const trop = (c) =>
-    choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.3 || Math.abs(x.p - c.p) * total < 0.3) ||
-    (pp && km(pp, [c.lat, c.lon]) < 0.4) ||
+    choisies.some((x) => km([x.lat, x.lon], [c.lat, c.lon]) < 0.15 || Math.abs(x.p - c.p) * total < 0.15) ||
+    (pp && km(pp, [c.lat, c.lon]) < 0.2) ||
     (c.p < 0.05 && choisies.some((x) => x.p < 0.05));
   for (let k = 0; k < MAX; k++) {
     const c = cands.find((x) => !choisies.includes(x) && Math.min(MAX - 1, Math.floor(x.p * MAX)) === k && !trop(x));

@@ -15,10 +15,10 @@ if (!TOKEN) {
   process.exit(1);
 }
 const API = 'https://graph.mapillary.com/images';
-const MAX = Number(process.env.MAPILLARY_MAX ?? 6);
+const MAX = Number(process.env.MAPILLARY_MAX ?? 10);
 const FIN = Date.now() + Number(process.env.MAPILLARY_MAX_MIN ?? 50) * 60000;
-const VERSION = 3; // à augmenter quand les règles de choix changent (2 : plus de photos prises en voiture ou à vélo)
-const DIST_MAX = 0.025; // km : la photo doit être prise sur le sentier même (pas depuis une route voisine)
+const VERSION = 4; // à augmenter quand les règles de choix changent (2 : plus de photos prises en voiture ou à vélo)
+const DIST_MAX = 0.05; // km : la photo doit être prise sur le sentier même (pas depuis une route voisine)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.cos((a[0] * Math.PI) / 180));
 let refus = 0;
@@ -96,7 +96,7 @@ function morceaux(trace) {
     if (i === trace.length || km(trace[debut], trace[i]) > 0.8) {
       const seg = trace.slice(debut, Math.min(i + 1, trace.length));
       const lats = seg.map((p) => p[0]), lons = seg.map((p) => p[1]);
-      const m = 0.0004; // ~40 m de marge
+      const m = 0.0006; // ~60 m de marge
       out.push([Math.min(...lons) - m, Math.min(...lats) - m, Math.max(...lons) + m, Math.max(...lats) + m]);
       debut = i;
     }
@@ -152,15 +152,15 @@ for (const [i, r] of randos.entries()) {
   cands.sort((a, b) => b.s - a.s);
   // Écarter les séquences prises en roulant (on vérifie les meilleures candidates seulement)
   const enRoulant = new Set();
-  for (const x of cands.slice(0, 30)) {
+  for (const x of cands.slice(0, 50)) {
     const v = await vitesseSequence(x.im.sequence, vus);
     if (v == null || v > VITESSE_MAX) enRoulant.add(x); // vitesse inconnue : prudence, on écarte
   }
-  for (let k = cands.length - 1; k >= 0; k--) if (enRoulant.has(cands[k]) || k >= 30) cands.splice(k, 1);
+  for (let k = cands.length - 1; k >= 0; k--) if (enRoulant.has(cands[k]) || k >= 50) cands.splice(k, 1);
   const choisies = [];
   const trop = (x) =>
-    choisies.some((y) => Math.abs(y.p - x.p) * total < 0.4 || km(y.c, x.c) < 0.3) ||
-    dejaP.some((p) => Math.abs(p - x.p) * total < 0.4) ||
+    choisies.some((y) => Math.abs(y.p - x.p) * total < 0.2 || km(y.c, x.c) < 0.15) ||
+    dejaP.some((p) => Math.abs(p - x.p) * total < 0.15) ||
     x.p < 0.03; // pas le parking
   for (let k = 0; k < MAX; k++) {
     const x = cands.find((z) => !choisies.includes(z) && Math.min(MAX - 1, Math.floor(z.p * MAX)) === k && !trop(z));

@@ -78,9 +78,22 @@ jobs:
           i=0
           for u in $(grep -v '^BBOX ' /tmp/geofabrik.txt); do
             i=$((i+1))
-            curl -sSfL --retry 8 --retry-delay 60 --retry-all-errors -A "Trekora-data (github.com/Airseg/Trekora-data)" -o /tmp/osm/region.osm.pbf "$u"
-            osmium extract -b "$BBOX" -s smart --overwrite -o "/tmp/osm/part$i.osm.pbf" /tmp/osm/region.osm.pbf
-            rm /tmp/osm/region.osm.pbf
+            # « a|b » : essayer a puis b ; « x+y » : télécharger x et y. Un extrait introuvable ne bloque pas tout.
+            ok=0
+            for choix in $(echo "$u" | tr '|' ' '); do
+              n=0; reussi=1
+              for v in $(echo "$choix" | tr '+' ' '); do
+                n=$((n+1))
+                if curl -sSfL --retry 6 --retry-delay 60 --retry-connrefused -A "Trekora-data (github.com/Airseg/Trekora-data)" -o /tmp/osm/region.osm.pbf "$v"; then
+                  osmium extract -b "$BBOX" -s smart --overwrite -o "/tmp/osm/part$i-$n.osm.pbf" /tmp/osm/region.osm.pbf
+                  rm /tmp/osm/region.osm.pbf
+                else
+                  echo "Introuvable : $v"; reussi=0
+                fi
+              done
+              [ "$reussi" = 1 ] && { ok=1; break; }
+            done
+            [ "$ok" = 1 ] || echo "::warning::Aucun extrait pour : $u"
           done
           osmium merge --overwrite -o /tmp/osm/zone.osm.pbf /tmp/osm/part*.osm.pbf
           osmium fileinfo -e /tmp/osm/zone.osm.pbf | grep -E "Number of (nodes|ways|relations)" || true

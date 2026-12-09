@@ -37,9 +37,22 @@ if (!index) {
     normandie: [-1.95, 48.18, 1.8, 50.07], nouvelle_aquitaine: [-1.79, 42.77, 2.61, 47.18], occitanie: [-0.33, 42.33, 4.85, 45.05],
     pays_de_la_loire: [-2.56, 46.27, 0.92, 48.57], provence_alpes_cote_d_azur: [4.23, 42.98, 7.72, 45.13],
   };
+  const ANCIENNES = {
+    auvergne_rhone_alpes: ['auvergne', 'rhone_alpes'], bourgogne_franche_comte: ['bourgogne', 'franche_comte'],
+    grand_est: ['alsace', 'lorraine', 'champagne_ardenne'], hauts_de_france: ['nord_pas_de_calais', 'picardie'],
+    normandie: ['basse_normandie', 'haute_normandie'], nouvelle_aquitaine: ['aquitaine', 'limousin', 'poitou_charentes'],
+    occitanie: ['languedoc_roussillon', 'midi_pyrenees'], provence_alpes_cote_d_azur: ['provence_alpes_cote_d_azur'],
+  };
   const urls = Object.entries(REGIONS)
     .filter(([, [o, s, e, n]]) => o < est && e > ouest && s < nord && n > sud)
-    .map(([id]) => `https://download.openstreetmap.fr/extracts/europe/france/${id}-latest.osm.pbf`);
+    .map(([id]) => {
+      // Plusieurs noms possibles sur le miroir (« | » = essayer dans l'ordre, « + » = télécharger tous) :
+      // nom actuel, avec tirets, puis anciennes régions d'avant 2016.
+      const url = (n) => `https://download.openstreetmap.fr/extracts/europe/france/${n}-latest.osm.pbf`;
+      const alt = [id, id.replace(/_/g, '-')].map(url);
+      if (ANCIENNES[id]) alt.push(ANCIENNES[id].map(url).join('+'));
+      return alt.join('|');
+    });
   console.error('Index Geofabrik injoignable : extraits openstreetmap.fr utilisés');
   console.log(urls.join('\n'));
   console.log(`BBOX ${ouest},${sud},${est},${nord}`);

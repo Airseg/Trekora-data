@@ -1,0 +1,98 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-8417693",
+   "nom": "Circuit de la Bonne Entente (2)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 203,
+   "depart": [
+    49.92484,
+    1.53989
+   ]
+  },
+  {
+   "id": "osm-8179582",
+   "nom": "Circuit De Lamotte (14)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11,
+   "altMax": 111,
+   "terrain": 1,
+   "depart": [
+    50.07183,
+    1.46006
+   ]
+  },
+  {
+   "id": "osm-8417690",
+   "nom": "Circuit du Mont Madame (4)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12,
+   "altMax": 196,
+   "depart": [
+    49.95381,
+    1.57172
+   ]
+  },
+  {
+   "id": "osm-8448743",
+   "nom": "La Couture (3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.8,
+   "altMax": 211,
+   "depart": [
+    49.74967,
+    1.75021
+   ]
+  },
+  {
+   "id": "osm-8152880",
+   "nom": "Le Bois de la Faude (29)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.6,
+   "altMax": 126,
+   "depart": [
+    49.92995,
+    1.82376
+   ]
+  },
+  {
+   "id": "osm-8291322",
+   "nom": "Les Crocs (19)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.1,
+   "altMax": 20,
+   "depart": [
+    50.25659,
+    1.59156
+   ]
+  },
+  {
+   "id": "osm-8397016",
+   "nom": "Mont Jolibois (1)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 103,
+   "depart": [
+    50.01875,
+    1.30354
+   ]
+  }
+ ]
+}

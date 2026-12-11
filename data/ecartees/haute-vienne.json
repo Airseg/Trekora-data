@@ -1,0 +1,175 @@
+{
+ "regles": 1,
+ "total": 13,
+ "randos": [
+  {
+   "id": "osm-190553",
+   "nom": "Balade Autour de Chaumeil",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.2,
+   "altMax": 889,
+   "depart": [
+    45.47715,
+    1.86162
+   ]
+  },
+  {
+   "id": "osm-16123639",
+   "nom": "Boucle de la Grange",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.1,
+   "altMax": 323,
+   "depart": [
+    45.49333,
+    1.06139
+   ]
+  },
+  {
+   "id": "osm-16154398",
+   "nom": "Boucle des Châteaux (6)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 426,
+   "depart": [
+    45.91432,
+    1.4498
+   ]
+  },
+  {
+   "id": "osm-16170986",
+   "nom": "Boucle des Moulins",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.3,
+   "altMax": 341,
+   "depart": [
+    45.49333,
+    1.06139
+   ]
+  },
+  {
+   "id": "osm-13534886",
+   "nom": "Boucle du Loup",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 48.6,
+   "altMax": 686,
+   "depart": [
+    46.13053,
+    1.86968
+   ]
+  },
+  {
+   "id": "osm-16151121",
+   "nom": "Circuit de Sainte-Geneviève (SP1)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 570,
+   "depart": [
+    45.80739,
+    1.72148
+   ]
+  },
+  {
+   "id": "osm-18841920",
+   "nom": "Circuit des Aurieres - Boucle Nord (L1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.6,
+   "altMax": 409,
+   "depart": [
+    46.09267,
+    1.47629
+   ]
+  },
+  {
+   "id": "osm-18903670",
+   "nom": "Circuit des Loges 4 : Le Fieux (CL4)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.4,
+   "altMax": 615,
+   "depart": [
+    46.0425,
+    1.54862
+   ]
+  },
+  {
+   "id": "osm-19262175",
+   "nom": "Circuit Le Tour du Mont Gargan",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 18.1,
+   "altMax": 727,
+   "depart": [
+    45.59951,
+    1.61118
+   ]
+  },
+  {
+   "id": "osm-16151118",
+   "nom": "La Boucle d'Augne (A1)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 18.9,
+   "altMax": 586,
+   "depart": [
+    45.78188,
+    1.68915
+   ]
+  },
+  {
+   "id": "osm-9938172",
+   "nom": "Sentier de l'Aubépine",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.8,
+   "altMax": 289,
+   "depart": [
+    45.77139,
+    0.95765
+   ]
+  },
+  {
+   "id": "osm-17519485",
+   "nom": "Variante - Circuit des gorges de la Vienne (E2)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.4,
+   "altMax": 443,
+   "depart": [
+    45.75366,
+    1.69952
+   ]
+  },
+  {
+   "id": "osm-17519506",
+   "nom": "Variante - Grand circuit des gorges de la Vienne (E1)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5,
+   "altMax": 545,
+   "depart": [
+    45.75763,
+    1.70142
+   ]
+  }
+ ]
+}

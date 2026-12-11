@@ -1,0 +1,20 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-2830241",
+   "nom": "Sentier des Douaniers du Cap Corse (SDCC)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 23.2,
+   "altMax": 216,
+   "terrain": 1,
+   "depart": [
+    42.96681,
+    9.35123
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "regles": 1,
+ "total": 4,
+ "randos": [
+  {
+   "id": "osm-2784881",
+   "nom": "4 (PR 4)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.2,
+   "altMax": 203,
+   "depart": [
+    43.60825,
+    0.05371
+   ]
+  },
+  {
+   "id": "osm-8305946",
+   "nom": "De Mézin à Villeneuve-de-Mézin, sur la route de Compostelle 16.6 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.7,
+   "altMax": 157,
+   "depart": [
+    44.05456,
+    0.25654
+   ]
+  },
+  {
+   "id": "osm-4651333",
+   "nom": "PR7 :Circuit des coteaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 21.6,
+   "altMax": 240,
+   "depart": [
+    43.52432,
+    0.16095
+   ]
+  },
+  {
+   "id": "osm-17366708",
+   "nom": "Sentier VTT Montégut",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.1,
+   "altMax": 244,
+   "depart": [
+    43.65738,
+    0.6474
+   ]
+  }
+ ]
+}

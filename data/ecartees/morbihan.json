@@ -1,0 +1,125 @@
+{
+ "regles": 1,
+ "total": 9,
+ "randos": [
+  {
+   "id": "osm-5306012",
+   "nom": "Boucle du Coudray",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.3,
+   "altMax": 58,
+   "depart": [
+    47.55843,
+    -1.83983
+   ]
+  },
+  {
+   "id": "osm-16271408",
+   "nom": "Circuit des 3 rivières",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 19.8,
+   "altMax": 61,
+   "depart": [
+    47.58837,
+    -2.45922
+   ]
+  },
+  {
+   "id": "osm-10016118",
+   "nom": "Circuit du Cheval Blanc (PR 3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.7,
+   "altMax": 91,
+   "depart": [
+    48.22575,
+    -1.79621
+   ]
+  },
+  {
+   "id": "dest-way-529374374",
+   "nom": "Étang du Vobulo depuis Augan",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.4,
+   "altMax": 109,
+   "depart": [
+    47.92017,
+    -2.28056
+   ]
+  },
+  {
+   "id": "dest-way-131750358",
+   "nom": "L'Étang du Fourneau depuis La Cassiere",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 101,
+   "depart": [
+    47.89147,
+    -1.75874
+   ]
+  },
+  {
+   "id": "osm-15028291",
+   "nom": "Les 5 rottes variante",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.1,
+   "altMax": 84,
+   "depart": [
+    48.17949,
+    -1.73994
+   ]
+  },
+  {
+   "id": "osm-10959366",
+   "nom": "Les étangs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.1,
+   "altMax": 25,
+   "depart": [
+    48.08732,
+    -1.75396
+   ]
+  },
+  {
+   "id": "osm-13054273",
+   "nom": "Les trois ponts (GC7)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 27.7,
+   "altMax": 100,
+   "terrain": 1,
+   "depart": [
+    47.98519,
+    -1.74275
+   ]
+  },
+  {
+   "id": "dest-way-529374376",
+   "nom": "Vieil Étang",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.3,
+   "altMax": 159,
+   "depart": [
+    47.94302,
+    -2.16485
+   ]
+  }
+ ]
+}

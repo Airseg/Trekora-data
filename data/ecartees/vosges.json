@@ -1,0 +1,1196 @@
+{
+ "regles": 1,
+ "total": 88,
+ "randos": [
+  {
+   "id": "osm-14050452",
+   "nom": "A la recherche du chaudron de Diable",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 607,
+   "depart": [
+    47.95019,
+    7.15453
+   ]
+  },
+  {
+   "id": "osm-13287343",
+   "nom": "Boucle Sud",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 173.7,
+   "altMax": 989,
+   "terrain": 2,
+   "depart": [
+    48.19135,
+    6.83116
+   ]
+  },
+  {
+   "id": "osm-14692253",
+   "nom": "Circuit Chamont",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.1,
+   "altMax": 702,
+   "depart": [
+    48.15764,
+    7.19243
+   ]
+  },
+  {
+   "id": "osm-8449577",
+   "nom": "Circuit Croix de l’Ermite",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.7,
+   "altMax": 1063,
+   "depart": [
+    47.917,
+    6.86767
+   ]
+  },
+  {
+   "id": "osm-14429509",
+   "nom": "Circuit de Braun",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 771,
+   "depart": [
+    47.9001,
+    7.02002
+   ]
+  },
+  {
+   "id": "osm-14762088",
+   "nom": "Circuit de Faurupt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 957,
+   "depart": [
+    48.18342,
+    7.11868
+   ]
+  },
+  {
+   "id": "osm-8238224",
+   "nom": "Circuit de Grouvelin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 1083,
+   "terrain": 2,
+   "depart": [
+    48.05358,
+    6.93028
+   ]
+  },
+  {
+   "id": "osm-13882633",
+   "nom": "Circuit de l’Oberfeld",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.7,
+   "altMax": 663,
+   "depart": [
+    47.8604,
+    7.07087
+   ]
+  },
+  {
+   "id": "osm-14584636",
+   "nom": "Circuit de la chapelle Sainte-Croix",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.8,
+   "altMax": 478,
+   "depart": [
+    48.05474,
+    7.19546
+   ]
+  },
+  {
+   "id": "osm-11776010",
+   "nom": "Circuit de la Mémoire",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 287,
+   "depart": [
+    47.75658,
+    7.22166
+   ]
+  },
+  {
+   "id": "osm-12611328",
+   "nom": "Circuit de la mémoire d'Ammertzwiller",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.2,
+   "altMax": 347,
+   "depart": [
+    47.7055,
+    7.13188
+   ]
+  },
+  {
+   "id": "osm-14327042",
+   "nom": "Circuit de la Roche du Page",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 823,
+   "terrain": 1,
+   "depart": [
+    48.08422,
+    6.90999
+   ]
+  },
+  {
+   "id": "osm-14905593",
+   "nom": "Circuit de la Roche du Sphinx",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.8,
+   "altMax": 784,
+   "depart": [
+    48.18249,
+    6.95787
+   ]
+  },
+  {
+   "id": "osm-14382616",
+   "nom": "Circuit de la Tête des Faux",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 1220,
+   "terrain": 1,
+   "depart": [
+    48.14727,
+    7.10802
+   ]
+  },
+  {
+   "id": "osm-14632276",
+   "nom": "Circuit de la Tête du Champ Carré",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 25.1,
+   "altMax": 723,
+   "terrain": 1,
+   "depart": [
+    48.01274,
+    6.59225
+   ]
+  },
+  {
+   "id": "osm-14552078",
+   "nom": "Circuit de Turckheim",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 494,
+   "terrain": 1,
+   "depart": [
+    48.09204,
+    7.24851
+   ]
+  },
+  {
+   "id": "osm-19317748",
+   "nom": "Circuit découverte des croix (16)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.3,
+   "altMax": 421,
+   "depart": [
+    47.92982,
+    6.50136
+   ]
+  },
+  {
+   "id": "osm-14280629",
+   "nom": "Circuit des Alisiers",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 985,
+   "depart": [
+    48.00143,
+    6.83411
+   ]
+  },
+  {
+   "id": "osm-15909886",
+   "nom": "Circuit des Balcons",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.9,
+   "altMax": 1019,
+   "terrain": 1,
+   "depart": [
+    47.88546,
+    7.07574
+   ]
+  },
+  {
+   "id": "osm-14056242",
+   "nom": "Circuit des carrières de Guebwiller",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 508,
+   "depart": [
+    47.91988,
+    7.21565
+   ]
+  },
+  {
+   "id": "osm-10066052",
+   "nom": "Circuit des Croix de chemin — première partie",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 815,
+   "depart": [
+    48.05005,
+    6.73536
+   ]
+  },
+  {
+   "id": "osm-21387260",
+   "nom": "Circuit des Dix",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.7,
+   "altMax": 458,
+   "depart": [
+    48.17391,
+    6.45649
+   ]
+  },
+  {
+   "id": "osm-9448873",
+   "nom": "Circuit des Géants",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 991,
+   "terrain": 1,
+   "depart": [
+    47.86375,
+    6.87235
+   ]
+  },
+  {
+   "id": "osm-14624420",
+   "nom": "Circuit des Noirs Étangs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 770,
+   "depart": [
+    47.87028,
+    6.72583
+   ]
+  },
+  {
+   "id": "osm-15504653",
+   "nom": "Circuit du Baerenkopf",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.9,
+   "altMax": 1074,
+   "terrain": 3,
+   "depart": [
+    47.76979,
+    6.92394
+   ]
+  },
+  {
+   "id": "osm-13345088",
+   "nom": "Circuit du Bollenberg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 339,
+   "depart": [
+    47.93955,
+    7.24731
+   ]
+  },
+  {
+   "id": "osm-14636063",
+   "nom": "Circuit du col de Longeroye",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 815,
+   "depart": [
+    47.98743,
+    6.69448
+   ]
+  },
+  {
+   "id": "osm-14396906",
+   "nom": "Circuit du col du Herrenwasen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.3,
+   "altMax": 774,
+   "depart": [
+    48.13157,
+    7.21748
+   ]
+  },
+  {
+   "id": "osm-8482766",
+   "nom": "Circuit du droit",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.8,
+   "altMax": 703,
+   "terrain": 1,
+   "depart": [
+    48.04641,
+    6.69455
+   ]
+  },
+  {
+   "id": "osm-14632986",
+   "nom": "Circuit du fort du Parmont",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 2.1,
+   "altMax": 585,
+   "terrain": 1,
+   "depart": [
+    48.01286,
+    6.57316
+   ]
+  },
+  {
+   "id": "osm-8475159",
+   "nom": "Circuit du Gazon du Faing",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 1302,
+   "terrain": 1,
+   "depart": [
+    48.10862,
+    7.07667
+   ]
+  },
+  {
+   "id": "osm-14157959",
+   "nom": "Circuit du Grand Neuweiher",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 915,
+   "depart": [
+    47.83666,
+    6.90518
+   ]
+  },
+  {
+   "id": "osm-8760365",
+   "nom": "Circuit du Hohneck",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 14.8,
+   "altMax": 1362,
+   "terrain": 2,
+   "depart": [
+    48.04291,
+    7.00092
+   ]
+  },
+  {
+   "id": "osm-14632922",
+   "nom": "Circuit du Parmont",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 3.2,
+   "altMax": 578,
+   "terrain": 1,
+   "depart": [
+    48.01768,
+    6.57231
+   ]
+  },
+  {
+   "id": "osm-14718217",
+   "nom": "Circuit du Rehberg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 1124,
+   "depart": [
+    48.18971,
+    7.15575
+   ]
+  },
+  {
+   "id": "osm-13884632",
+   "nom": "Circuit du rocher de l’Ostein",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 908,
+   "terrain": 2,
+   "depart": [
+    47.85132,
+    7.10595
+   ]
+  },
+  {
+   "id": "osm-14482544",
+   "nom": "Circuit du Rocher du Pfaffenrod",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.1,
+   "altMax": 658,
+   "terrain": 1,
+   "depart": [
+    48.09983,
+    7.2376
+   ]
+  },
+  {
+   "id": "osm-13935490",
+   "nom": "Circuit du Wolfsfelsen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 939,
+   "terrain": 2,
+   "depart": [
+    47.9604,
+    6.94727
+   ]
+  },
+  {
+   "id": "osm-14050561",
+   "nom": "Circuit entre grès et granit",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.3,
+   "altMax": 548,
+   "terrain": 2,
+   "depart": [
+    47.94339,
+    7.17698
+   ]
+  },
+  {
+   "id": "osm-14382637",
+   "nom": "Circuit étang du Devin",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 12.7,
+   "altMax": 1214,
+   "terrain": 2,
+   "depart": [
+    48.14878,
+    7.10739
+   ]
+  },
+  {
+   "id": "osm-14563442",
+   "nom": "Circuit Fontaine Briant",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.2,
+   "altMax": 846,
+   "terrain": 1,
+   "depart": [
+    48.07556,
+    7.20834
+   ]
+  },
+  {
+   "id": "osm-17848926",
+   "nom": "Circuit Historique 1914-1918 Gaschney-Reichakerkopf n°1",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 767,
+   "depart": [
+    48.03853,
+    7.08738
+   ]
+  },
+  {
+   "id": "osm-17848999",
+   "nom": "Circuit Historique 1914-1918 Gaschney-Reichakerkopf n°2",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 769,
+   "depart": [
+    48.03853,
+    7.08738
+   ]
+  },
+  {
+   "id": "osm-18082296",
+   "nom": "Circuit Historique 1914-1918 Mittlach-Metzeral",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 739,
+   "terrain": 2,
+   "depart": [
+    48.01193,
+    7.03822
+   ]
+  },
+  {
+   "id": "osm-17871549",
+   "nom": "Circuit Historique principale",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 1045,
+   "terrain": 3,
+   "depart": [
+    48.07942,
+    7.12978
+   ]
+  },
+  {
+   "id": "osm-8468250",
+   "nom": "Circuit Laleu Colline",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 763,
+   "depart": [
+    48.14133,
+    6.72729
+   ]
+  },
+  {
+   "id": "osm-13337932",
+   "nom": "Circuit Le Blaufels",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 809,
+   "terrain": 1,
+   "depart": [
+    47.83437,
+    7.03062
+   ]
+  },
+  {
+   "id": "osm-14622355",
+   "nom": "Circuit les 3 Chalets",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 880,
+   "depart": [
+    47.92136,
+    6.71234
+   ]
+  },
+  {
+   "id": "osm-14588505",
+   "nom": "Circuit Vorhofkopf",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 712,
+   "depart": [
+    48.13237,
+    7.21677
+   ]
+  },
+  {
+   "id": "osm-10808443",
+   "nom": "Circulaire de Saint-Arnould",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 781,
+   "depart": [
+    48.02999,
+    6.63741
+   ]
+  },
+  {
+   "id": "osm-10808445",
+   "nom": "Circulaire des Carrières",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 767,
+   "depart": [
+    48.03211,
+    6.64824
+   ]
+  },
+  {
+   "id": "osm-19527685",
+   "nom": "Circulaire des Moines",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 729,
+   "depart": [
+    48.02424,
+    6.63343
+   ]
+  },
+  {
+   "id": "dest-way-31854147",
+   "nom": "Étang de l'Autruche depuis Rond Bois Planches Torchen",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 2.3,
+   "altMax": 383,
+   "depart": [
+    47.68591,
+    6.91599
+   ]
+  },
+  {
+   "id": "dest-way-33428196",
+   "nom": "Étang Rudolphe depuis Au Clair Bois",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 2.3,
+   "altMax": 424,
+   "depart": [
+    47.66954,
+    6.88279
+   ]
+  },
+  {
+   "id": "osm-19956268",
+   "nom": "Guménil (PR n°3)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.1,
+   "altMax": 460,
+   "depart": [
+    48.07023,
+    6.49928
+   ]
+  },
+  {
+   "id": "osm-15992422",
+   "nom": "La Boucle Châtenaise",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.6,
+   "altMax": 399,
+   "depart": [
+    47.55694,
+    6.84907
+   ]
+  },
+  {
+   "id": "osm-19734592",
+   "nom": "La Petite Finlande",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.5,
+   "altMax": 643,
+   "depart": [
+    47.8382,
+    6.66696
+   ]
+  },
+  {
+   "id": "osm-9349891",
+   "nom": "La Tête du Bouffrot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 493,
+   "depart": [
+    48.12943,
+    6.40424
+   ]
+  },
+  {
+   "id": "osm-19751298",
+   "nom": "Le Bois d'Arfin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 599,
+   "depart": [
+    47.83521,
+    6.64427
+   ]
+  },
+  {
+   "id": "osm-17356071",
+   "nom": "Le Chemin de Pierres et Cultures",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 391,
+   "depart": [
+    47.56472,
+    6.99407
+   ]
+  },
+  {
+   "id": "osm-13947445",
+   "nom": "Le tour du Huselberg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.7,
+   "altMax": 713,
+   "depart": [
+    47.88768,
+    6.99003
+   ]
+  },
+  {
+   "id": "osm-17732396",
+   "nom": "Ligne de Front 1914/1918",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 89,
+   "altMax": 1272,
+   "terrain": 3,
+   "depart": [
+    48.24582,
+    7.18274
+   ]
+  },
+  {
+   "id": "osm-17168718",
+   "nom": "Randonnée des Forts (GRP RF)",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 83.4,
+   "altMax": 650,
+   "terrain": 2,
+   "depart": [
+    47.72866,
+    6.8149
+   ]
+  },
+  {
+   "id": "osm-4016259",
+   "nom": "Raon-aux-Bois - Variantes Circuit 3 (V3)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.1,
+   "altMax": 524,
+   "depart": [
+    48.05071,
+    6.48972
+   ]
+  },
+  {
+   "id": "osm-4768534",
+   "nom": "Sentier \"Raon-Aux-Bois\"",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 622,
+   "depart": [
+    48.0691,
+    6.54438
+   ]
+  },
+  {
+   "id": "osm-2913666",
+   "nom": "Sentier de l'Ill",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 55.3,
+   "altMax": 641,
+   "depart": [
+    47.45677,
+    7.26761
+   ]
+  },
+  {
+   "id": "osm-19949648",
+   "nom": "Sentier de la Knapphütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 518,
+   "depart": [
+    47.77393,
+    7.04105
+   ]
+  },
+  {
+   "id": "osm-8262852",
+   "nom": "Sentier des Ducs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 43.7,
+   "altMax": 770,
+   "terrain": 2,
+   "depart": [
+    48.24981,
+    7.35042
+   ]
+  },
+  {
+   "id": "osm-15737178",
+   "nom": "Sentier des Poètes Alsaciens",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.8,
+   "altMax": 534,
+   "terrain": 1,
+   "depart": [
+    47.87482,
+    7.01084
+   ]
+  },
+  {
+   "id": "osm-4772456",
+   "nom": "Sentier du Tour du Lac",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.7,
+   "altMax": 669,
+   "terrain": 3,
+   "depart": [
+    48.06734,
+    6.84704
+   ]
+  },
+  {
+   "id": "osm-18661204",
+   "nom": "Sentier historique du maquis de la Piquante Pierre (N°2)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.5,
+   "altMax": 1042,
+   "depart": [
+    48.0054,
+    6.81334
+   ]
+  },
+  {
+   "id": "osm-13947730",
+   "nom": "Sentier M",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 602,
+   "terrain": 1,
+   "depart": [
+    47.86484,
+    7.00694
+   ]
+  },
+  {
+   "id": "osm-10066838",
+   "nom": "Sentier touristique du Solem",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 841,
+   "terrain": 2,
+   "depart": [
+    48.00708,
+    6.71107
+   ]
+  },
+  {
+   "id": "osm-17223458",
+   "nom": "Sur le chemin des Moines de Cluny",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 384,
+   "depart": [
+    47.56327,
+    6.96829
+   ]
+  },
+  {
+   "id": "osm-10065974",
+   "nom": "Tour de Grande Basse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.4,
+   "altMax": 1087,
+   "terrain": 4,
+   "depart": [
+    48.05022,
+    6.94036
+   ]
+  },
+  {
+   "id": "osm-13626638",
+   "nom": "Tour de la Vologne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 147.4,
+   "altMax": 1321,
+   "terrain": 3,
+   "depart": [
+    48.2091,
+    6.72218
+   ]
+  },
+  {
+   "id": "osm-15737414",
+   "nom": "Tour de Mitzach",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 602,
+   "terrain": 1,
+   "depart": [
+    47.86202,
+    7.00454
+   ]
+  },
+  {
+   "id": "osm-14211059",
+   "nom": "Tour de Xoulces",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.8,
+   "altMax": 634,
+   "depart": [
+    47.96633,
+    6.84673
+   ]
+  },
+  {
+   "id": "osm-14134251",
+   "nom": "Tour du Ballon d’Alsace",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 1211,
+   "terrain": 2,
+   "depart": [
+    47.83348,
+    6.83869
+   ]
+  },
+  {
+   "id": "osm-15539562",
+   "nom": "Tour du Frênoy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.8,
+   "altMax": 916,
+   "terrain": 3,
+   "depart": [
+    47.73639,
+    6.86168
+   ]
+  },
+  {
+   "id": "osm-12791288",
+   "nom": "Tour du Haut des Xettes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.8,
+   "altMax": 934,
+   "terrain": 1,
+   "depart": [
+    48.08459,
+    6.85563
+   ]
+  },
+  {
+   "id": "osm-9659805",
+   "nom": "Tour du Haut du Roc",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 992,
+   "terrain": 2,
+   "depart": [
+    47.97656,
+    6.77924
+   ]
+  },
+  {
+   "id": "osm-13408023",
+   "nom": "Tour du Lac",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 1079,
+   "depart": [
+    48.03377,
+    6.98024
+   ]
+  },
+  {
+   "id": "osm-8475173",
+   "nom": "Tour du Lac Noir",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 1288,
+   "terrain": 2,
+   "depart": [
+    48.10935,
+    7.08155
+   ]
+  },
+  {
+   "id": "osm-13949721",
+   "nom": "Tour du Vallon de Malmerspach",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 756,
+   "terrain": 1,
+   "depart": [
+    47.86484,
+    7.01941
+   ]
+  },
+  {
+   "id": "osm-14337032",
+   "nom": "Variante GR 532 par Klintzkopf",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 1328,
+   "terrain": 2,
+   "depart": [
+    47.94758,
+    7.04557
+   ]
+  },
+  {
+   "id": "osm-19446503",
+   "nom": "Variante par Weibel",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 712,
+   "depart": [
+    48.13153,
+    7.22748
+   ]
+  },
+  {
+   "id": "osm-16855008",
+   "nom": "Voyage aux Pays de Thann",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 21.9,
+   "altMax": 849,
+   "depart": [
+    47.80148,
+    7.07227
+   ]
+  }
+ ]
+}

@@ -62,6 +62,7 @@ jobs:
         if: inputs.apprendre == '1'
         env:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+          NEGATIFS: '2500'
         run: |
           python -u scripts/apprendre-tri.py
           git config user.name "Airseg"

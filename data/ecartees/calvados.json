@@ -1,0 +1,85 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-8125391",
+   "nom": "Au Cœur d'un Marais Alcalin (C10)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 31,
+   "depart": [
+    49.11561,
+    -0.20965
+   ]
+  },
+  {
+   "id": "osm-8145067",
+   "nom": "Aux Portes du Pays d'Auge",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16,
+   "altMax": 167,
+   "depart": [
+    49.0194,
+    0.04707
+   ]
+  },
+  {
+   "id": "osm-15552219",
+   "nom": "Entre Cingal et Vallée de l'Orne (26)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13,
+   "altMax": 136,
+   "depart": [
+    49.04779,
+    -0.39422
+   ]
+  },
+  {
+   "id": "osm-8444383",
+   "nom": "Moulin de Pray et Pont de Brie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 140,
+   "terrain": 1,
+   "depart": [
+    49.03315,
+    -0.46603
+   ]
+  },
+  {
+   "id": "osm-6022737",
+   "nom": "Panorama sur l'Oudon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.9,
+   "altMax": 198,
+   "depart": [
+    48.96765,
+    0.0748
+   ]
+  },
+  {
+   "id": "osm-2116022",
+   "nom": "Vallée de la Dives",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.2,
+   "altMax": 11,
+   "depart": [
+    49.29666,
+    -0.08913
+   ]
+  }
+ ]
+}

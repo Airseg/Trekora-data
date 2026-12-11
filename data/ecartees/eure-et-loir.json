@@ -1,0 +1,20 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-14021836",
+   "nom": "Vallées et Collines (C 3)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 133,
+   "depart": [
+    48.75455,
+    1.41785
+   ]
+  }
+ ]
+}

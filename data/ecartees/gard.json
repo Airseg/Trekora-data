@@ -1,0 +1,143 @@
+{
+ "regles": 1,
+ "total": 10,
+ "randos": [
+  {
+   "id": "osm-9519090",
+   "nom": "Crête de Taillade et rocher du Causse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19.7,
+   "altMax": 419,
+   "terrain": 1,
+   "depart": [
+    43.84118,
+    3.86971
+   ]
+  },
+  {
+   "id": "osm-7981150",
+   "nom": "Grains de Méjean",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2,
+   "depart": [
+    43.54351,
+    3.90578
+   ]
+  },
+  {
+   "id": "osm-10749514",
+   "nom": "L'ermitage de Collias (PR 40)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.9,
+   "altMax": 211,
+   "depart": [
+    43.95385,
+    4.47911
+   ]
+  },
+  {
+   "id": "osm-20377837",
+   "nom": "L’OASIS DES GARRIGUES",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.8,
+   "altMax": 150,
+   "terrain": 2,
+   "depart": [
+    43.64372,
+    3.79781
+   ]
+  },
+  {
+   "id": "osm-6453268",
+   "nom": "Les Capitelles (Carto-guides Espaces Naturels Gardois)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.1,
+   "altMax": 115,
+   "depart": [
+    43.79251,
+    4.30525
+   ]
+  },
+  {
+   "id": "osm-9859312",
+   "nom": "Les chênes de Coutach (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.5,
+   "altMax": 467,
+   "depart": [
+    43.89843,
+    3.97697
+   ]
+  },
+  {
+   "id": "osm-21231989",
+   "nom": "Les dolmens de la grande Pallières",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 442,
+   "terrain": 2,
+   "depart": [
+    44.04855,
+    3.95244
+   ]
+  },
+  {
+   "id": "osm-5126945",
+   "nom": "Les mégalithes de Lauret",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 18.8,
+   "altMax": 408,
+   "terrain": 3,
+   "depart": [
+    43.8342,
+    3.87979
+   ]
+  },
+  {
+   "id": "osm-13716434",
+   "nom": "Les Rouquis",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 653,
+   "terrain": 1,
+   "depart": [
+    44.03361,
+    3.65599
+   ]
+  },
+  {
+   "id": "osm-18645375",
+   "nom": "Vire des Chèvres",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 164,
+   "terrain": 3,
+   "depart": [
+    43.94626,
+    4.46339
+   ]
+  }
+ ]
+}

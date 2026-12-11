@@ -1,0 +1,71 @@
+{
+ "regles": 1,
+ "total": 5,
+ "randos": [
+  {
+   "id": "osm-14065077",
+   "nom": "Circuit des Granges Aubaoises",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 162,
+   "depart": [
+    48.26062,
+    4.3669
+   ]
+  },
+  {
+   "id": "osm-12608346",
+   "nom": "Duesmois Nord",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 18.9,
+   "altMax": 402,
+   "depart": [
+    47.67292,
+    4.53724
+   ]
+  },
+  {
+   "id": "osm-12608301",
+   "nom": "Duesmois Sud",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.1,
+   "altMax": 404,
+   "depart": [
+    47.63301,
+    4.55385
+   ]
+  },
+  {
+   "id": "osm-12818967",
+   "nom": "Tour de L'Avallonnais (TAV)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 91.7,
+   "altMax": 349,
+   "depart": [
+    47.56161,
+    3.63293
+   ]
+  },
+  {
+   "id": "osm-19436407",
+   "nom": "Tour des Méandres de l'Yonne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 41,
+   "altMax": 208,
+   "depart": [
+    47.56161,
+    3.63293
+   ]
+  }
+ ]
+}

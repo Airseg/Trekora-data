@@ -1,0 +1,60 @@
+{
+ "regles": 1,
+ "total": 4,
+ "randos": [
+  {
+   "id": "osm-17998535",
+   "nom": "Le Camp du Drap d'Or",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.1,
+   "altMax": 85,
+   "depart": [
+    50.84373,
+    1.89888
+   ]
+  },
+  {
+   "id": "osm-11133488",
+   "nom": "Sentier de l'Eekhout Veld (PR3)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.1,
+   "altMax": 30,
+   "depart": [
+    50.87216,
+    2.31059
+   ]
+  },
+  {
+   "id": "osm-11653772",
+   "nom": "Tour de l'Audomarois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 120.7,
+   "altMax": 185,
+   "depart": [
+    50.7972,
+    2.08511
+   ]
+  },
+  {
+   "id": "osm-11671013",
+   "nom": "Tour du Calaisis (Tour du Calaisis)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 49.8,
+   "altMax": 100,
+   "terrain": 1,
+   "depart": [
+    50.96167,
+    1.82889
+   ]
+  }
+ ]
+}

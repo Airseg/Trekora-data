@@ -1,0 +1,45 @@
+{
+ "regles": 1,
+ "total": 3,
+ "randos": [
+  {
+   "id": "osm-17610677",
+   "nom": "Boucle locale de Noaillan - chemin de randonnée (itinéraire incomplète)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.3,
+   "altMax": 75,
+   "depart": [
+    44.45995,
+    -0.36745
+   ]
+  },
+  {
+   "id": "osm-9334337",
+   "nom": "Le Vin Soleil : boucle locale",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.5,
+   "altMax": 62,
+   "depart": [
+    44.54765,
+    -0.3592
+   ]
+  },
+  {
+   "id": "osm-12385673",
+   "nom": "Parcours pédestre des lagunes de Nabias",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 83,
+   "depart": [
+    44.06167,
+    -0.30223
+   ]
+  }
+ ]
+}

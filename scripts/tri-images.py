@@ -26,7 +26,7 @@ ESSAI = os.environ.get("ESSAI") == "1"
 TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
 FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if ESSAI else "75")) * 60
-VERSION = 2
+VERSION = 3  # 3 : photos panoramiques écartées
 ICI = os.path.dirname(os.path.abspath(__file__))
 
 REFUS = set(json.load(open(f"{DOSSIER}/photos-refusees.json", encoding="utf-8"))["photos"])
@@ -63,6 +63,8 @@ def verdict(x):
     """Raison du refus, ou "" si la photo est gardée."""
     if x.get("r", 0) >= MODELE.get("seuil", 2):
         return "ressemble aux photos refusées"
+    if x.get("a", 1) > 1.9 or x.get("a", 1) < 0.9:
+        return "panorama ou format vertical"
     if x["m"] >= REGLES["m"]:
         return x["q"]
     if x["c"] < REGLES["c"]:
@@ -121,7 +123,7 @@ if a_juger:
                 continue
             for (k, _), x in zip(ok, juge.mesurer([im for _, im in ok])):
                 x["r"] = score_modele(x)
-                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncr"}}
+                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncra"}}
             if (i // 32) % 10 == 0:
                 print(f"  {min(i + 32, len(cles))}/{len(cles)} analysées ({int(time.time() - debut)} s)")
 

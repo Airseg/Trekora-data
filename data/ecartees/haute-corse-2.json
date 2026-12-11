@@ -1,0 +1,269 @@
+{
+ "regles": 1,
+ "total": 19,
+ "randos": [
+  {
+   "id": "osm-13756357",
+   "nom": "Balade littorale de la pointe de la Revellata (BL)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.9,
+   "altMax": 119,
+   "terrain": 1,
+   "depart": [
+    42.57674,
+    8.72139
+   ]
+  },
+  {
+   "id": "osm-21188723",
+   "nom": "Boucle de la Vallée du Reginu (R14)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 28,
+   "altMax": 302,
+   "terrain": 2,
+   "depart": [
+    42.63403,
+    8.93965
+   ]
+  },
+  {
+   "id": "osm-21187582",
+   "nom": "Boucle Fiuminale Cala d'Alivu (R9)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.7,
+   "altMax": 220,
+   "depart": [
+    42.61743,
+    8.96251
+   ]
+  },
+  {
+   "id": "dest-node-1358329118",
+   "nom": "Capo alla Vacciola depuis Bergerie de Grotelle",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.6,
+   "altMax": 2271,
+   "terrain": 5,
+   "depart": [
+    42.22914,
+    9.03088
+   ]
+  },
+  {
+   "id": "dest-node-6311529485",
+   "nom": "Capo di a Muccicosa depuis Corscia",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.6,
+   "altMax": 1960,
+   "terrain": 5,
+   "depart": [
+    42.35527,
+    9.04221
+   ]
+  },
+  {
+   "id": "dest-node-440388604",
+   "nom": "Capo di Lino depuis Corscia",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 20.7,
+   "altMax": 1958,
+   "terrain": 5,
+   "depart": [
+    42.35527,
+    9.04221
+   ]
+  },
+  {
+   "id": "dest-node-4951630200",
+   "nom": "Capo Tafonatu",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.4,
+   "altMax": 2335,
+   "terrain": 5,
+   "depart": [
+    42.33437,
+    8.91914
+   ]
+  },
+  {
+   "id": "osm-17836169",
+   "nom": "Capu Rossu Variante (BL)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 108,
+   "terrain": 2,
+   "depart": [
+    42.23416,
+    8.5641
+   ]
+  },
+  {
+   "id": "osm-21183365",
+   "nom": "Giru L'Île-Rousse - Sta Reparata - Monticello (R6)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.2,
+   "altMax": 326,
+   "terrain": 1,
+   "depart": [
+    42.63403,
+    8.93965
+   ]
+  },
+  {
+   "id": "osm-21188176",
+   "nom": "Giru Occiglioni-Palmentu (R12)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.1,
+   "altMax": 313,
+   "terrain": 1,
+   "depart": [
+    42.61298,
+    8.92357
+   ]
+  },
+  {
+   "id": "osm-2831208",
+   "nom": "Mare à Mare Nord Principal",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 82.9,
+   "altMax": 1592,
+   "terrain": 2,
+   "depart": [
+    42.30706,
+    9.14957
+   ]
+  },
+  {
+   "id": "osm-157818",
+   "nom": "Mare è Monti Nord Principal",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 121.7,
+   "altMax": 1223,
+   "terrain": 2,
+   "depart": [
+    42.50815,
+    8.85485
+   ]
+  },
+  {
+   "id": "osm-13733800",
+   "nom": "Mare è Monti Nord Variante",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 854,
+   "terrain": 2,
+   "depart": [
+    42.37349,
+    8.64032
+   ]
+  },
+  {
+   "id": "dest-node-292076149",
+   "nom": "Paglia Orba",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.2,
+   "altMax": 2525,
+   "terrain": 5,
+   "depart": [
+    42.33437,
+    8.91914
+   ]
+  },
+  {
+   "id": "osm-8765634",
+   "nom": "Reparata-Ile Rousse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 326,
+   "depart": [
+    42.60615,
+    8.9363
+   ]
+  },
+  {
+   "id": "osm-10037197",
+   "nom": "Sentier de la Transhumance",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 74.8,
+   "altMax": 1837,
+   "terrain": 2,
+   "depart": [
+    42.37409,
+    9.08013
+   ]
+  },
+  {
+   "id": "osm-13730899",
+   "nom": "Strada Antica Di Petra è di Legnu (SA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 29.5,
+   "altMax": 998,
+   "terrain": 3,
+   "depart": [
+    42.23822,
+    8.63698
+   ]
+  },
+  {
+   "id": "osm-13672114",
+   "nom": "Variante d'excursion alpine (VA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 901,
+   "terrain": 2,
+   "depart": [
+    42.37519,
+    8.74709
+   ]
+  },
+  {
+   "id": "osm-17835976",
+   "nom": "Variante Liaison Aîton-Refuge de Puscaghia",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 1481,
+   "depart": [
+    42.29666,
+    8.82843
+   ]
+  }
+ ]
+}

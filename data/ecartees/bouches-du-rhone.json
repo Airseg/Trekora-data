@@ -1,0 +1,190 @@
+{
+ "regles": 1,
+ "total": 14,
+ "randos": [
+  {
+   "id": "osm-9853891",
+   "nom": "Boucle \"Notre-Dame-du-Rouet et la plaine du Bon Jean\"",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.2,
+   "altMax": 164,
+   "depart": [
+    43.35634,
+    5.17222
+   ]
+  },
+  {
+   "id": "osm-9882161",
+   "nom": "Boucle de Figuerolles",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6,
+   "altMax": 73,
+   "depart": [
+    43.43547,
+    5.04234
+   ]
+  },
+  {
+   "id": "osm-15979531",
+   "nom": "Chartreuse boucle 1 (1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 30,
+   "depart": [
+    43.96726,
+    4.79773
+   ]
+  },
+  {
+   "id": "osm-18995281",
+   "nom": "Fontaine de Doudonne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.8,
+   "altMax": 341,
+   "depart": [
+    43.63471,
+    5.32237
+   ]
+  },
+  {
+   "id": "osm-21389216",
+   "nom": "La boucle de l'étang des Aulnes",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 18.6,
+   "altMax": 20,
+   "depart": [
+    43.60066,
+    4.79043
+   ]
+  },
+  {
+   "id": "osm-9532474",
+   "nom": "La petite Camargue",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 16,
+   "depart": [
+    43.52346,
+    5.04934
+   ]
+  },
+  {
+   "id": "osm-9906998",
+   "nom": "La Presqu’ile - Le sentier du littoral",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 5.3,
+   "altMax": 14,
+   "depart": [
+    43.40623,
+    4.98618
+   ]
+  },
+  {
+   "id": "osm-9903858",
+   "nom": "La randonnée des amis",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.1,
+   "altMax": 11,
+   "depart": [
+    43.49583,
+    5.15413
+   ]
+  },
+  {
+   "id": "osm-9904563",
+   "nom": "Le balcon du Caderaou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.4,
+   "altMax": 123,
+   "depart": [
+    43.45017,
+    5.05507
+   ]
+  },
+  {
+   "id": "osm-9899688",
+   "nom": "Les Tours Gros",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 91,
+   "depart": [
+    43.4541,
+    4.99563
+   ]
+  },
+  {
+   "id": "osm-9917091",
+   "nom": "Mouriès - Les Caisses de Jean-Jean",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.1,
+   "altMax": 130,
+   "depart": [
+    43.69168,
+    4.86994
+   ]
+  },
+  {
+   "id": "osm-9910873",
+   "nom": "Mouriès Aureille - Au coeur d'une oliveraie",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.9,
+   "altMax": 155,
+   "depart": [
+    43.69168,
+    4.86994
+   ]
+  },
+  {
+   "id": "osm-17241288",
+   "nom": "Poudrerie",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.6,
+   "altMax": 33,
+   "depart": [
+    43.56143,
+    5.02272
+   ]
+  },
+  {
+   "id": "osm-14192082",
+   "nom": "Sentier Homme Nature",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.1,
+   "altMax": 2,
+   "depart": [
+    43.53774,
+    4.75603
+   ]
+  }
+ ]
+}

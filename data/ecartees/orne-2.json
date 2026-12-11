@@ -1,0 +1,72 @@
+{
+ "regles": 1,
+ "total": 5,
+ "randos": [
+  {
+   "id": "osm-3807708",
+   "nom": "Aux portes d'Alençon - Rochers du Vignage",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.1,
+   "altMax": 410,
+   "depart": [
+    48.50687,
+    0.01061
+   ]
+  },
+  {
+   "id": "osm-4035450",
+   "nom": "La Boucle du Pin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 236,
+   "depart": [
+    48.73977,
+    0.14654
+   ]
+  },
+  {
+   "id": "osm-3807712",
+   "nom": "La Comtesse de Ségur - Aube",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 267,
+   "depart": [
+    48.72487,
+    0.54901
+   ]
+  },
+  {
+   "id": "osm-4035515",
+   "nom": "Le Belvédère de Mont-Ormel",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 9,
+   "altMax": 263,
+   "depart": [
+    48.8363,
+    0.14293
+   ]
+  },
+  {
+   "id": "osm-21427360",
+   "nom": "Les Quatre Vents (30)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.2,
+   "altMax": 295,
+   "depart": [
+    48.79091,
+    0.46255
+   ]
+  }
+ ]
+}

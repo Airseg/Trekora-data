@@ -1,0 +1,687 @@
+{
+ "regles": 1,
+ "total": 48,
+ "randos": [
+  {
+   "id": "osm-19918225",
+   "nom": "Au Fil de la Bourne",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 33.5,
+   "altMax": 1063,
+   "terrain": 2,
+   "depart": [
+    45.06015,
+    5.2462
+   ]
+  },
+  {
+   "id": "dest-node-6440930464",
+   "nom": "Belvédère de Ghy Chérie depuis La Monta",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 5.1,
+   "altMax": 1054,
+   "terrain": 5,
+   "depart": [
+    45.23391,
+    5.69234
+   ]
+  },
+  {
+   "id": "dest-node-5060525661",
+   "nom": "Bonnet de l'Évêque depuis Laraïs",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14,
+   "altMax": 2680,
+   "terrain": 5,
+   "depart": [
+    44.77038,
+    5.79912
+   ]
+  },
+  {
+   "id": "dest-way-1040918353",
+   "nom": "Cabane de la petite Vaudaine depuis Miribel",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.3,
+   "altMax": 1786,
+   "terrain": 5,
+   "depart": [
+    45.11403,
+    5.95699
+   ]
+  },
+  {
+   "id": "dest-way-181035979",
+   "nom": "Cabane de la Vivolle depuis Bois des Adversets",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 10.9,
+   "altMax": 2415,
+   "terrain": 6,
+   "depart": [
+    44.98487,
+    5.97745
+   ]
+  },
+  {
+   "id": "dest-node-4375846488",
+   "nom": "Cascade de Sarenne depuis L'Armentier le Haut",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4.7,
+   "altMax": 1182,
+   "terrain": 5,
+   "depart": [
+    45.05517,
+    6.05347
+   ]
+  },
+  {
+   "id": "dest-node-4344164304",
+   "nom": "Cime de la Recoude depuis Col Saint-Georges",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.1,
+   "altMax": 3011,
+   "terrain": 5,
+   "depart": [
+    45.07189,
+    6.205
+   ]
+  },
+  {
+   "id": "osm-19425714",
+   "nom": "Col de Gouiran - Col de la Valette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2663,
+   "terrain": 3,
+   "depart": [
+    44.77356,
+    6.30534
+   ]
+  },
+  {
+   "id": "osm-13549497",
+   "nom": "Col de l'Aup (04)",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.3,
+   "altMax": 1679,
+   "terrain": 5,
+   "depart": [
+    44.73531,
+    5.89526
+   ]
+  },
+  {
+   "id": "dest-node-3141457546",
+   "nom": "Col du Pouta depuis Prapoutel",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.8,
+   "altMax": 2374,
+   "terrain": 5,
+   "depart": [
+    45.24772,
+    5.99437
+   ]
+  },
+  {
+   "id": "dest-node-5983762787",
+   "nom": "Crête des rochers de l'église depuis Namière",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.2,
+   "altMax": 1626,
+   "terrain": 5,
+   "depart": [
+    45.27325,
+    5.67906
+   ]
+  },
+  {
+   "id": "osm-4874107",
+   "nom": "D'Ezy au tunnel du Mortier",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.7,
+   "altMax": 1541,
+   "terrain": 4,
+   "depart": [
+    45.25274,
+    5.59709
+   ]
+  },
+  {
+   "id": "dest-node-11646994046",
+   "nom": "Dent du Pra depuis Prapoutel",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.7,
+   "altMax": 2625,
+   "terrain": 5,
+   "depart": [
+    45.24772,
+    5.99437
+   ]
+  },
+  {
+   "id": "dest-node-9941966005",
+   "nom": "Dents du Loup depuis Parking du Pré Molard",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.4,
+   "altMax": 2375,
+   "terrain": 5,
+   "depart": [
+    45.19396,
+    5.93093
+   ]
+  },
+  {
+   "id": "dest-node-4417751194",
+   "nom": "Dôme de Vouteret depuis Voie-Parking",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.1,
+   "altMax": 2708,
+   "terrain": 5,
+   "depart": [
+    45.27149,
+    6.05542
+   ]
+  },
+  {
+   "id": "osm-12076708",
+   "nom": "Eldorado ! Le Pas de la Cavale par Champoléon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 2737,
+   "terrain": 2,
+   "depart": [
+    44.76447,
+    6.32884
+   ]
+  },
+  {
+   "id": "dest-node-580981368",
+   "nom": "Grand Pic de Belledonne depuis Pré du Nant",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 14.4,
+   "altMax": 2978,
+   "terrain": 6,
+   "depart": [
+    45.20471,
+    5.94517
+   ]
+  },
+  {
+   "id": "dest-node-26863023",
+   "nom": "Grande Tête de l'Obiou depuis Les Baumes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.9,
+   "altMax": 2789,
+   "terrain": 5,
+   "depart": [
+    44.78445,
+    5.87531
+   ]
+  },
+  {
+   "id": "osm-8220056",
+   "nom": "Grande Traverse de Meylan",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.7,
+   "altMax": 252,
+   "depart": [
+    45.20463,
+    5.75446
+   ]
+  },
+  {
+   "id": "dest-node-457465696",
+   "nom": "La Petite Moucherolle depuis Clos de la Balme",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.4,
+   "altMax": 2156,
+   "terrain": 5,
+   "depart": [
+    45.02051,
+    5.53151
+   ]
+  },
+  {
+   "id": "osm-19533722",
+   "nom": "Le glacier Lombard depuis le lac du Goléon (CA18)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 3114,
+   "terrain": 3,
+   "depart": [
+    45.08127,
+    6.35648
+   ]
+  },
+  {
+   "id": "dest-node-26863529",
+   "nom": "Le Néron depuis La Monta",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 6.4,
+   "altMax": 1298,
+   "terrain": 5,
+   "depart": [
+    45.23391,
+    5.69234
+   ]
+  },
+  {
+   "id": "dest-node-1914863807",
+   "nom": "Le Neyrard depuis Bois des Adversets",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 13.6,
+   "altMax": 2796,
+   "terrain": 6,
+   "depart": [
+    44.98487,
+    5.97745
+   ]
+  },
+  {
+   "id": "dest-node-9935979395",
+   "nom": "Le Petit Obiou depuis Les Baumes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.2,
+   "altMax": 2460,
+   "terrain": 5,
+   "depart": [
+    44.78445,
+    5.87531
+   ]
+  },
+  {
+   "id": "dest-node-4374565723",
+   "nom": "Le Rocher Blanc",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.6,
+   "altMax": 2927,
+   "terrain": 5,
+   "depart": [
+    45.22452,
+    6.13929
+   ]
+  },
+  {
+   "id": "dest-node-11646994036",
+   "nom": "Les Rouies depuis La Ponche",
+   "raisons": [
+    "glacier",
+    "altitude 3589 m"
+   ],
+   "km": 16.7,
+   "altMax": 3589,
+   "terrain": 4,
+   "depart": [
+    44.84123,
+    6.28106
+   ]
+  },
+  {
+   "id": "dest-node-11646994230",
+   "nom": "Pic de l'Étendard depuis Col de la Croix-de-Fer",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 21.5,
+   "altMax": 3464,
+   "terrain": 6,
+   "depart": [
+    45.2275,
+    6.2026
+   ]
+  },
+  {
+   "id": "dest-node-3494536217",
+   "nom": "Pic de Valsenestre depuis Le Désert en Valjouffrey",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.6,
+   "altMax": 2752,
+   "terrain": 5,
+   "depart": [
+    44.86879,
+    6.09229
+   ]
+  },
+  {
+   "id": "dest-node-2955683383",
+   "nom": "Pic Jocelme depuis Parking du Crépon",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 21.4,
+   "altMax": 3458,
+   "terrain": 4,
+   "depart": [
+    44.83577,
+    6.28241
+   ]
+  },
+  {
+   "id": "dest-node-389502734",
+   "nom": "Pic Turbat depuis Travers Casse",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.9,
+   "altMax": 3031,
+   "terrain": 6,
+   "depart": [
+    44.82063,
+    6.2005
+   ]
+  },
+  {
+   "id": "osm-18819027",
+   "nom": "Pré de la Chaumette - Col de la Valette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.7,
+   "altMax": 2663,
+   "terrain": 3,
+   "depart": [
+    44.76521,
+    6.32779
+   ]
+  },
+  {
+   "id": "dest-node-4374562567",
+   "nom": "Puy Gris depuis Parking des Valloires",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 15.1,
+   "altMax": 2908,
+   "terrain": 5,
+   "depart": [
+    45.29654,
+    6.07948
+   ]
+  },
+  {
+   "id": "dest-way-260065646",
+   "nom": "Refuge du Promontoire depuis La Grave",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 15.8,
+   "altMax": 3338,
+   "terrain": 6,
+   "depart": [
+    45.04514,
+    6.3065
+   ]
+  },
+  {
+   "id": "dest-node-4344160878",
+   "nom": "Roche Courbe depuis Col Saint-Georges",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 20.2,
+   "altMax": 3011,
+   "terrain": 5,
+   "depart": [
+    45.07189,
+    6.205
+   ]
+  },
+  {
+   "id": "dest-node-3873299347",
+   "nom": "Rocher d'Arguille depuis Parking des Valloires",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 13.3,
+   "altMax": 2885,
+   "terrain": 3,
+   "depart": [
+    45.29654,
+    6.07948
+   ]
+  },
+  {
+   "id": "osm-20739969",
+   "nom": "Sentier des deux cols",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 1914,
+   "terrain": 3,
+   "depart": [
+    45.05276,
+    5.59719
+   ]
+  },
+  {
+   "id": "dest-node-9182160075",
+   "nom": "Tête de la Cavale depuis Laraïs",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.7,
+   "altMax": 2697,
+   "terrain": 5,
+   "depart": [
+    44.77038,
+    5.79912
+   ]
+  },
+  {
+   "id": "dest-node-3752498777",
+   "nom": "Tête de la Muraillette depuis La Danchère",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 16.7,
+   "altMax": 3019,
+   "terrain": 5,
+   "depart": [
+    44.98832,
+    6.07703
+   ]
+  },
+  {
+   "id": "osm-3817498",
+   "nom": "Tour de Chartreuse (GRP TC)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 108.8,
+   "altMax": 1903,
+   "terrain": 4,
+   "depart": [
+    45.25987,
+    5.77725
+   ]
+  },
+  {
+   "id": "osm-18312645",
+   "nom": "Tour des 4 Montagnes",
+   "raisons": [
+    "chemin privé",
+    "terrain T5"
+   ],
+   "km": 89.7,
+   "altMax": 1870,
+   "terrain": 5,
+   "depart": [
+    45.17095,
+    5.63079
+   ]
+  },
+  {
+   "id": "osm-16527958",
+   "nom": "Tour des Aiguilles d'Arves (étape 2) (TAA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 2583,
+   "terrain": 2,
+   "depart": [
+    45.16501,
+    6.34012
+   ]
+  },
+  {
+   "id": "osm-16528056",
+   "nom": "Tour des Aiguilles d'Arves (étape 3) (TAA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.9,
+   "altMax": 2874,
+   "terrain": 4,
+   "depart": [
+    45.15105,
+    6.30236
+   ]
+  },
+  {
+   "id": "osm-16528061",
+   "nom": "Tour des Aiguilles d'Arves (étape 4) (TAA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 2703,
+   "terrain": 3,
+   "depart": [
+    45.0865,
+    6.26004
+   ]
+  },
+  {
+   "id": "osm-9033590",
+   "nom": "Tour du Chaillol",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 97.1,
+   "altMax": 2663,
+   "terrain": 3,
+   "depart": [
+    44.81989,
+    6.16594
+   ]
+  },
+  {
+   "id": "osm-16528130",
+   "nom": "Tour du Pays des Aiguilles d'Arves (variante) (TPAA)",
+   "raisons": [
+    "glacier",
+    "départ isolé",
+    "terrain T5"
+   ],
+   "km": 1.8,
+   "altMax": 2918,
+   "terrain": 5,
+   "depart": [
+    45.14416,
+    6.34382
+   ]
+  },
+  {
+   "id": "osm-22171053",
+   "nom": "Tour du Vercors Drôme",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 103.3,
+   "altMax": 1601,
+   "terrain": 3,
+   "depart": [
+    44.84027,
+    5.40624
+   ]
+  },
+  {
+   "id": "osm-2535650",
+   "nom": "Traversée de la Chartreuse",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 88.2,
+   "altMax": 1903,
+   "terrain": 4,
+   "depart": [
+    45.57118,
+    5.91933
+   ]
+  },
+  {
+   "id": "osm-2650618",
+   "nom": "Traversée de la ferme Durand",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.6,
+   "altMax": 859,
+   "terrain": 3,
+   "depart": [
+    45.21025,
+    5.64726
+   ]
+  }
+ ]
+}

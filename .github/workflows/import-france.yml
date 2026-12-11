@@ -130,6 +130,11 @@ jobs:
           else
             echo "suite=non" >> "$GITHUB_OUTPUT"
           fi
+      - name: Fiabilité des tracés (alpinisme, privé, trous)
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 60
+        continue-on-error: true
+        run: node --max-old-space-size=6000 scripts/fiabilite.mjs "${{ steps.zone.outputs.id }}"
       - name: Accès et règles chiens
         if: steps.etat.outputs.suite == 'non'
         timeout-minutes: 50

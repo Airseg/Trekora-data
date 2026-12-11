@@ -1,0 +1,1219 @@
+{
+ "regles": 1,
+ "total": 90,
+ "randos": [
+  {
+   "id": "osm-13845013",
+   "nom": "Aiguilles de Chabrières",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 2324,
+   "terrain": 3,
+   "depart": [
+    44.57917,
+    6.33007
+   ]
+  },
+  {
+   "id": "dest-node-11646994193",
+   "nom": "Aiguilles de Chabrières depuis Parking du garde",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.7,
+   "altMax": 2403,
+   "terrain": 5,
+   "depart": [
+    44.58395,
+    6.29047
+   ]
+  },
+  {
+   "id": "osm-7126097",
+   "nom": "Balcons de Serre-Ponçon",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 170.1,
+   "altMax": 1917,
+   "terrain": 3,
+   "depart": [
+    44.45669,
+    6.29398
+   ]
+  },
+  {
+   "id": "osm-21153135",
+   "nom": "Barre des Dourbes (Par Tartonne)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.9,
+   "altMax": 1726,
+   "terrain": 2,
+   "depart": [
+    44.08538,
+    6.35434
+   ]
+  },
+  {
+   "id": "osm-21157478",
+   "nom": "Bois de Gierre",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.1,
+   "altMax": 1573,
+   "depart": [
+    44.38443,
+    6.16238
+   ]
+  },
+  {
+   "id": "osm-18770019",
+   "nom": "Bois des Meyers - Le Jas du Vial",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 1734,
+   "depart": [
+    44.62103,
+    6.23635
+   ]
+  },
+  {
+   "id": "osm-21157477",
+   "nom": "Bois Noir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.8,
+   "altMax": 1563,
+   "depart": [
+    44.38535,
+    6.19854
+   ]
+  },
+  {
+   "id": "osm-22216138",
+   "nom": "Boucherac - Crête des Baumes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 1718,
+   "terrain": 1,
+   "depart": [
+    44.6897,
+    5.92349
+   ]
+  },
+  {
+   "id": "osm-20951884",
+   "nom": "Brèche de Chabrières - Pierre Rouge",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 2323,
+   "terrain": 3,
+   "depart": [
+    44.58069,
+    6.33259
+   ]
+  },
+  {
+   "id": "osm-18770148",
+   "nom": "Cabane de la Selle - Col de la Pourrachière",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2169,
+   "depart": [
+    44.61381,
+    6.25934
+   ]
+  },
+  {
+   "id": "dest-node-1787918191",
+   "nom": "Cascade de la Pisse depuis Les Fermonds",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.9,
+   "altMax": 1794,
+   "terrain": 5,
+   "depart": [
+    44.72459,
+    6.24831
+   ]
+  },
+  {
+   "id": "osm-22215089",
+   "nom": "Chapelle de la Crotte - Col de Rabou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 1889,
+   "depart": [
+    44.61937,
+    5.97036
+   ]
+  },
+  {
+   "id": "osm-21170801",
+   "nom": "Chapelle Saint-Joseph",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10,
+   "altMax": 1262,
+   "terrain": 2,
+   "depart": [
+    44.12555,
+    6.0478
+   ]
+  },
+  {
+   "id": "osm-21170825",
+   "nom": "Chapelle Saint-Pons",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4,
+   "altMax": 927,
+   "depart": [
+    44.14776,
+    5.88187
+   ]
+  },
+  {
+   "id": "osm-21170819",
+   "nom": "Circuit de Saint-Pierre",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.3,
+   "altMax": 793,
+   "depart": [
+    44.07989,
+    6.02408
+   ]
+  },
+  {
+   "id": "osm-21170818",
+   "nom": "Circuit des Bories",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.1,
+   "altMax": 829,
+   "depart": [
+    44.09259,
+    5.94605
+   ]
+  },
+  {
+   "id": "osm-21170804",
+   "nom": "Circuit des Cols",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.3,
+   "altMax": 1370,
+   "depart": [
+    44.20569,
+    6.1722
+   ]
+  },
+  {
+   "id": "osm-18770110",
+   "nom": "Clot des Naïs - La Chabane",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 2012,
+   "depart": [
+    44.61888,
+    6.28377
+   ]
+  },
+  {
+   "id": "osm-21183605",
+   "nom": "Clot la Cime",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 7.5,
+   "altMax": 1574,
+   "depart": [
+    44.44164,
+    6.30215
+   ]
+  },
+  {
+   "id": "osm-18768308",
+   "nom": "Col de Chorges - Combe Belle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 2245,
+   "terrain": 2,
+   "depart": [
+    44.60232,
+    6.27676
+   ]
+  },
+  {
+   "id": "osm-18828439",
+   "nom": "Col de Combeau - Grande Autane",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2770,
+   "terrain": 3,
+   "depart": [
+    44.64355,
+    6.26543
+   ]
+  },
+  {
+   "id": "osm-18770120",
+   "nom": "Col de Combeau - Petite Autane",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 2514,
+   "terrain": 3,
+   "depart": [
+    44.64088,
+    6.24704
+   ]
+  },
+  {
+   "id": "osm-19335177",
+   "nom": "Col de Côte Gelée - Col de Guizière",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 1883,
+   "depart": [
+    44.59133,
+    6.04591
+   ]
+  },
+  {
+   "id": "osm-19335176",
+   "nom": "Col de Côte Gelée - Côte Gelée",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 1859,
+   "depart": [
+    44.60463,
+    6.05031
+   ]
+  },
+  {
+   "id": "osm-19164587",
+   "nom": "Col de Côte-Longue - Col de la Pisse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2670,
+   "terrain": 2,
+   "depart": [
+    44.71278,
+    6.17934
+   ]
+  },
+  {
+   "id": "osm-13549497",
+   "nom": "Col de l'Aup (04)",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.3,
+   "altMax": 1679,
+   "terrain": 5,
+   "depart": [
+    44.73531,
+    5.89526
+   ]
+  },
+  {
+   "id": "osm-19164512",
+   "nom": "Col de la Pisse - Cavalet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2353,
+   "terrain": 2,
+   "depart": [
+    44.70648,
+    6.18142
+   ]
+  },
+  {
+   "id": "osm-18770147",
+   "nom": "Col de la Pourrachière - La Plaine",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2169,
+   "depart": [
+    44.61388,
+    6.2673
+   ]
+  },
+  {
+   "id": "osm-19164511",
+   "nom": "Col de la Venasque - Cavalet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 2488,
+   "terrain": 3,
+   "depart": [
+    44.70929,
+    6.19102
+   ]
+  },
+  {
+   "id": "osm-19298317",
+   "nom": "Col de la Venasque - Planure",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 2490,
+   "terrain": 3,
+   "depart": [
+    44.71083,
+    6.20834
+   ]
+  },
+  {
+   "id": "osm-17557542",
+   "nom": "Col de Lauteret - Col de Plate Contier",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 1908,
+   "depart": [
+    44.63171,
+    5.80419
+   ]
+  },
+  {
+   "id": "osm-22216156",
+   "nom": "Col de Rabou - Dessous Vallon Froid",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 1890,
+   "depart": [
+    44.65278,
+    5.9497
+   ]
+  },
+  {
+   "id": "osm-21183612",
+   "nom": "Crête des Mélèzes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.8,
+   "altMax": 1657,
+   "depart": [
+    44.37895,
+    6.23492
+   ]
+  },
+  {
+   "id": "osm-21183610",
+   "nom": "Crête du pré de l'Evêque",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 26,
+   "altMax": 1787,
+   "terrain": 2,
+   "depart": [
+    44.13461,
+    6.34268
+   ]
+  },
+  {
+   "id": "osm-18770127",
+   "nom": "Croix de Lombard - Le Serre du Milieu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2023,
+   "depart": [
+    44.63643,
+    6.26452
+   ]
+  },
+  {
+   "id": "osm-12047730",
+   "nom": "ELdorado ! Les Agniellards",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 1149,
+   "depart": [
+    44.58003,
+    5.78416
+   ]
+  },
+  {
+   "id": "osm-12048160",
+   "nom": "Entre Monts et Merveilles",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 23.8,
+   "altMax": 1638,
+   "terrain": 2,
+   "depart": [
+    44.45365,
+    5.62619
+   ]
+  },
+  {
+   "id": "osm-21212218",
+   "nom": "Fissac",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 1523,
+   "depart": [
+    44.32385,
+    6.33871
+   ]
+  },
+  {
+   "id": "osm-6604921",
+   "nom": "GP Route Forestière du Château <> GP Pas de Jubéo",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 959,
+   "depart": [
+    44.38849,
+    5.79407
+   ]
+  },
+  {
+   "id": "dest-node-9990315990",
+   "nom": "Grande Tour de Chabrières depuis Parking du garde",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.7,
+   "altMax": 2370,
+   "terrain": 5,
+   "depart": [
+    44.58395,
+    6.29047
+   ]
+  },
+  {
+   "id": "osm-21212192",
+   "nom": "Grotte Saint-Vincent",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 1489,
+   "depart": [
+    44.2209,
+    6.13595
+   ]
+  },
+  {
+   "id": "osm-21212204",
+   "nom": "Hameau de Vière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.7,
+   "altMax": 1061,
+   "depart": [
+    44.07857,
+    5.6564
+   ]
+  },
+  {
+   "id": "osm-18420341",
+   "nom": "Joubelle - Serre du Mouton",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 1877,
+   "terrain": 2,
+   "depart": [
+    44.56738,
+    6.34632
+   ]
+  },
+  {
+   "id": "osm-19164509",
+   "nom": "La Grande Bàume - Les Cabanes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 2131,
+   "terrain": 2,
+   "depart": [
+    44.69945,
+    6.17266
+   ]
+  },
+  {
+   "id": "osm-18770146",
+   "nom": "La Plaine - Col de Chorges",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 2247,
+   "depart": [
+    44.60232,
+    6.27676
+   ]
+  },
+  {
+   "id": "dest-way-805572588",
+   "nom": "Lac de l'Estang depuis Les Richards",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10,
+   "altMax": 2163,
+   "terrain": 5,
+   "depart": [
+    44.68671,
+    6.23344
+   ]
+  },
+  {
+   "id": "dest-way-577041587",
+   "nom": "Lac Surat depuis Forest des Estaris",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 20.4,
+   "altMax": 2793,
+   "terrain": 5,
+   "depart": [
+    44.70021,
+    6.32952
+   ]
+  },
+  {
+   "id": "osm-21200131",
+   "nom": "Lame de Facibelle",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 1263,
+   "depart": [
+    44.20686,
+    6.27342
+   ]
+  },
+  {
+   "id": "osm-21853892",
+   "nom": "Le Balet - Près la Beaume",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2105,
+   "depart": [
+    44.69675,
+    6.34998
+   ]
+  },
+  {
+   "id": "osm-19164507",
+   "nom": "Le Chevalet - Les Cabanes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 2037,
+   "terrain": 2,
+   "depart": [
+    44.70565,
+    6.16968
+   ]
+  },
+  {
+   "id": "osm-21212205",
+   "nom": "Le Dindier",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 1057,
+   "depart": [
+    44.0848,
+    5.54758
+   ]
+  },
+  {
+   "id": "dest-node-1382967458",
+   "nom": "Le Drouvet depuis Forest des Estaris",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.4,
+   "altMax": 2655,
+   "depart": [
+    44.69999,
+    6.32919
+   ]
+  },
+  {
+   "id": "osm-12048203",
+   "nom": "Le Duffre",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.1,
+   "altMax": 1757,
+   "terrain": 2,
+   "depart": [
+    44.45698,
+    5.60716
+   ]
+  },
+  {
+   "id": "dest-node-26863014",
+   "nom": "Le Grand Ferrand depuis Maubourg",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.8,
+   "altMax": 2758,
+   "terrain": 5,
+   "depart": [
+    44.70467,
+    5.86155
+   ]
+  },
+  {
+   "id": "osm-13549548",
+   "nom": "Le Puits des Bans (06)",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 5.8,
+   "altMax": 1177,
+   "terrain": 5,
+   "depart": [
+    44.73531,
+    5.89526
+   ]
+  },
+  {
+   "id": "osm-21126182",
+   "nom": "Le Quigouret (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 1728,
+   "terrain": 2,
+   "depart": [
+    44.64076,
+    5.64125
+   ]
+  },
+  {
+   "id": "osm-18770128",
+   "nom": "Le Ranc - Le Serre du Milieu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 2023,
+   "depart": [
+    44.62801,
+    6.24158
+   ]
+  },
+  {
+   "id": "osm-18770131",
+   "nom": "Le Ranc - Simonde",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 1734,
+   "depart": [
+    44.62439,
+    6.24085
+   ]
+  },
+  {
+   "id": "osm-21212182",
+   "nom": "Le tour de la Colle",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.9,
+   "altMax": 920,
+   "depart": [
+    44.19495,
+    5.94314
+   ]
+  },
+  {
+   "id": "osm-6308870",
+   "nom": "Le Tour de Tigne (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 704,
+   "depart": [
+    44.11967,
+    6.02168
+   ]
+  },
+  {
+   "id": "osm-18770118",
+   "nom": "Les Gros Brochiers - Maupertus",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2167,
+   "terrain": 2,
+   "depart": [
+    44.63456,
+    6.28989
+   ]
+  },
+  {
+   "id": "osm-12075874",
+   "nom": "Les Lauzes de Curbans",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 964,
+   "depart": [
+    44.42536,
+    6.03425
+   ]
+  },
+  {
+   "id": "osm-12048378",
+   "nom": "Maraysse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 1557,
+   "depart": [
+    44.43203,
+    5.54821
+   ]
+  },
+  {
+   "id": "osm-18770116",
+   "nom": "Maupertus - Col de Rouanette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 2406,
+   "terrain": 2,
+   "depart": [
+    44.63158,
+    6.29796
+   ]
+  },
+  {
+   "id": "osm-21188350",
+   "nom": "Montagne de Mare (1 622 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.6,
+   "altMax": 1616,
+   "depart": [
+    44.17156,
+    5.73932
+   ]
+  },
+  {
+   "id": "osm-19252249",
+   "nom": "Pas du Loup - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 1913,
+   "terrain": 4,
+   "depart": [
+    44.49542,
+    5.94269
+   ]
+  },
+  {
+   "id": "osm-6288807",
+   "nom": "Petit Tour de la Montagne de Lure",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 65.7,
+   "altMax": 1427,
+   "terrain": 1,
+   "depart": [
+    44.13369,
+    5.65983
+   ]
+  },
+  {
+   "id": "osm-18770122",
+   "nom": "Peyron Roux - Pra Mau",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 2168,
+   "depart": [
+    44.637,
+    6.2792
+   ]
+  },
+  {
+   "id": "osm-21183573",
+   "nom": "Pic du Puy - le Vieil Aiglun",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.9,
+   "altMax": 898,
+   "depart": [
+    44.0516,
+    6.14613
+   ]
+  },
+  {
+   "id": "osm-21188368",
+   "nom": "Pierre Impie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.8,
+   "altMax": 983,
+   "depart": [
+    44.18942,
+    5.87166
+   ]
+  },
+  {
+   "id": "osm-19413855",
+   "nom": "Planure - Prés du Clot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 1911,
+   "depart": [
+    44.71083,
+    6.20834
+   ]
+  },
+  {
+   "id": "osm-21212181",
+   "nom": "Refuge de Chagne",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 1375,
+   "depart": [
+    44.35183,
+    6.25809
+   ]
+  },
+  {
+   "id": "osm-21188377",
+   "nom": "Ronde des Jas",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 1152,
+   "depart": [
+    44.06282,
+    5.83625
+   ]
+  },
+  {
+   "id": "osm-21200169",
+   "nom": "Sentier Armand Payan",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 1228,
+   "depart": [
+    44.26318,
+    6.26748
+   ]
+  },
+  {
+   "id": "osm-21188367",
+   "nom": "Sentier de la biodiversité \"Des Grandes Terres\"",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.8,
+   "altMax": 910,
+   "depart": [
+    44.19217,
+    5.86304
+   ]
+  },
+  {
+   "id": "osm-21200160",
+   "nom": "Sentier de la biodiversité \"Histoires de pierres\"",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 684,
+   "depart": [
+    44.09259,
+    5.94605
+   ]
+  },
+  {
+   "id": "osm-21188355",
+   "nom": "Sentier de la biodiversité \"La Lavande dans tous ses états\"",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.5,
+   "altMax": 875,
+   "depart": [
+    44.17262,
+    5.60511
+   ]
+  },
+  {
+   "id": "osm-21188382",
+   "nom": "Sommet de l'Oratoire (2 072 m)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 2106,
+   "terrain": 2,
+   "depart": [
+    44.29864,
+    6.1793
+   ]
+  },
+  {
+   "id": "osm-21212190",
+   "nom": "Sommet des Monges (2 115 m) par le lac des Monges",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.2,
+   "altMax": 2111,
+   "terrain": 1,
+   "depart": [
+    44.27386,
+    6.18837
+   ]
+  },
+  {
+   "id": "osm-21212186",
+   "nom": "Sommet des Philosophes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.9,
+   "altMax": 1132,
+   "depart": [
+    44.09056,
+    6.31429
+   ]
+  },
+  {
+   "id": "osm-21200176",
+   "nom": "Sommet du Trainon (1 654 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 1648,
+   "depart": [
+    44.24555,
+    6.05308
+   ]
+  },
+  {
+   "id": "osm-21196431",
+   "nom": "Torrent de Très Pébès",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.7,
+   "altMax": 1054,
+   "depart": [
+    44.4,
+    6.17074
+   ]
+  },
+  {
+   "id": "osm-12049706",
+   "nom": "Tour de la Montagne de Saint-Genis",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19.1,
+   "altMax": 1418,
+   "terrain": 2,
+   "depart": [
+    44.38924,
+    5.83603
+   ]
+  },
+  {
+   "id": "osm-9033590",
+   "nom": "Tour du Chaillol",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 97.1,
+   "altMax": 2663,
+   "terrain": 3,
+   "depart": [
+    44.81989,
+    6.16594
+   ]
+  },
+  {
+   "id": "osm-6308794",
+   "nom": "Tour du Lac (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.8,
+   "altMax": 442,
+   "terrain": 1,
+   "depart": [
+    44.09516,
+    6.01455
+   ]
+  },
+  {
+   "id": "osm-21196440",
+   "nom": "Tour du lac de l'Escale",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.6,
+   "altMax": 442,
+   "terrain": 1,
+   "depart": [
+    44.10003,
+    6.00974
+   ]
+  },
+  {
+   "id": "osm-12049715",
+   "nom": "Tour du Pic de l'Aigle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 993,
+   "depart": [
+    44.42745,
+    5.78763
+   ]
+  },
+  {
+   "id": "osm-21196456",
+   "nom": "Tour du Vieux Curel",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.5,
+   "altMax": 907,
+   "depart": [
+    44.1779,
+    5.66434
+   ]
+  },
+  {
+   "id": "osm-21196471",
+   "nom": "Tour du village de Bellafaire",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 916,
+   "depart": [
+    44.4192,
+    6.17617
+   ]
+  },
+  {
+   "id": "osm-21196429",
+   "nom": "Vieux hameaux du Blayeul",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.7,
+   "altMax": 1349,
+   "depart": [
+    44.175,
+    6.35064
+   ]
+  }
+ ]
+}

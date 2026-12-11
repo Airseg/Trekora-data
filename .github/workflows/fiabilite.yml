@@ -1,0 +1,127 @@
+name: Fiabilité des tracés
+
+# Contrôle de sécurité des randos déjà importées (scripts/fiabilite.mjs) : écarte l'alpinisme (T5-T6,
+# glacier, via ferrata, > 3 500 m), les chemins privés, les terrains militaires, les tracés à trous et
+# les morceaux d'itinéraires isolés. Liste des randos écartées : data/ecartees/<zone>.json.
+# Pour tout contrôler : lancer une fois par voie (0 à 3) avec zone = auto ; chaque voie enchaîne ses zones.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone à contrôler (auto = la suivante de la voie)
+        default: auto
+        required: true
+      voie:
+        description: Numéro de la voie (0 à voies-1)
+        default: '0'
+        required: true
+      voies:
+        description: Nombre de voies en parallèle
+        default: '4'
+        required: true
+      suite:
+        description: Enchaîner sur la zone suivante (oui/non)
+        default: 'oui'
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fiabilite-${{ inputs.voie }}
+  cancel-in-progress: false
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      DOSSIER: data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Choisir la zone
+        id: zone
+        run: |
+          Z="${{ inputs.zone }}"
+          if [ "$Z" = "auto" ]; then Z=$(node scripts/prochaine-fiabilite.mjs "${{ inputs.voie }}" "${{ inputs.voies }}"); fi
+          echo "id=$Z" >> "$GITHUB_OUTPUT"
+          echo "Zone : ${Z:-aucune, tout est contrôlé pour cette voie}"
+      - name: Serveur Overpass local (extraits Geofabrik)
+        if: steps.zone.outputs.id != ''
+        timeout-minutes: 75
+        continue-on-error: true # en cas d'échec : repli sur les serveurs Overpass publics
+        run: |
+          set -e
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
+          node scripts/geofabrik.mjs "${{ steps.zone.outputs.id }}" > /tmp/geofabrik.txt
+          cat /tmp/geofabrik.txt
+          BBOX=$(grep '^BBOX ' /tmp/geofabrik.txt | cut -d' ' -f2)
+          mkdir -p /tmp/osm /tmp/ovdb
+          i=0
+          for u in $(grep -v '^BBOX ' /tmp/geofabrik.txt); do
+            i=$((i+1))
+            # « a|b » : essayer a puis b ; « x+y » : télécharger x et y. Un extrait introuvable ne bloque pas tout.
+            ok=0
+            for choix in $(echo "$u" | tr '|' ' '); do
+              n=0; reussi=1
+              for v in $(echo "$choix" | tr '+' ' '); do
+                n=$((n+1))
+                if curl -sSfL --retry 6 --retry-delay 60 --retry-connrefused -A "Trekora-data (github.com/Airseg/Trekora-data)" -o /tmp/osm/region.osm.pbf "$v"; then
+                  osmium extract -b "$BBOX" -s smart --overwrite -o "/tmp/osm/part$i-$n.osm.pbf" /tmp/osm/region.osm.pbf
+                  rm /tmp/osm/region.osm.pbf
+                else
+                  echo "Introuvable : $v"; reussi=0
+                fi
+              done
+              [ "$reussi" = 1 ] && { ok=1; break; }
+            done
+            [ "$ok" = 1 ] || echo "::warning::Aucun extrait pour : $u"
+          done
+          osmium merge --overwrite -o /tmp/osm/zone.osm.pbf /tmp/osm/part*.osm.pbf
+          osmium fileinfo -e /tmp/osm/zone.osm.pbf | grep -E "Number of (nodes|ways|relations)" || true
+          osmium cat --overwrite -o /tmp/ovdb/zone.osm.bz2 /tmp/osm/zone.osm.pbf
+          rm -rf /tmp/osm
+          docker run -d --name overpass -p 12345:80 -v /tmp/ovdb:/db \
+            -e OVERPASS_MODE=init -e OVERPASS_META=no -e OVERPASS_PLANET_URL=file:///db/zone.osm.bz2 \
+            -e OVERPASS_USE_AREAS=false -e OVERPASS_STOP_AFTER_INIT=false -e OVERPASS_ALLOW_DUPLICATE_QUERIES=yes \
+            -e OVERPASS_RATE_LIMIT=64 -e OVERPASS_SPACE=6000000000 -e OVERPASS_TIME=100000 -e OVERPASS_MAX_TIMEOUT=3600s \
+            wiktorn/overpass-api
+          # Attendre que la base soit prête (indexation de la zone)
+          for k in $(seq 1 240); do
+            if curl -sf -m 30 'http://localhost:12345/api/interpreter?data=%5Bout%3Ajson%5D%3Bnode%5B%22natural%22%3D%22peak%22%5D(41,-5,51,10)%3Bout%20count%3B' -o /tmp/ov.json; then
+              echo "Overpass local prêt après $((k*15)) s"; cat /tmp/ov.json 2>/dev/null | head -c 300; echo
+              echo "OVERPASS_URL=http://localhost:12345/api/interpreter" >> "$GITHUB_ENV"
+              exit 0
+            fi
+            sleep 15
+          done
+          docker logs --tail 50 overpass
+          echo "Overpass local pas prêt : on garde les serveurs publics"
+      - name: Contrôle et enregistrement
+        if: steps.zone.outputs.id != ''
+        run: |
+          Z="${{ steps.zone.outputs.id }}"
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          # Un autre workflow peut avoir modifié la zone entre-temps : on repart du dépôt à jour et on refait le contrôle.
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node --max-old-space-size=6000 scripts/fiabilite.mjs "$Z"
+            node scripts/version.mjs "$Z"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Fiabilité des tracés : $Z"
+            git push && exit 0
+            sleep $((i * 20))
+          done
+          exit 1
+      - name: Zone suivante
+        if: steps.zone.outputs.id != '' && inputs.suite != 'non'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run fiabilite.yml --ref "${{ github.ref_name }}" -f zone=auto -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}"

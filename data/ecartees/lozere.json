@@ -1,0 +1,158 @@
+{
+ "regles": 1,
+ "total": 11,
+ "randos": [
+  {
+   "id": "osm-8127377",
+   "nom": "Aubrac au Coeur - Aubrac-Saint-Urcize",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.1,
+   "altMax": 1393,
+   "depart": [
+    44.69779,
+    3.00491
+   ]
+  },
+  {
+   "id": "osm-11357950",
+   "nom": "Laguiole PR-5",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.5,
+   "altMax": 1267,
+   "depart": [
+    44.68318,
+    2.8512
+   ]
+  },
+  {
+   "id": "dest-node-418724353",
+   "nom": "Le Vase de Chine depuis Le Pas du Loup",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 2.2,
+   "altMax": 773,
+   "terrain": 5,
+   "depart": [
+    44.19225,
+    3.2256
+   ]
+  },
+  {
+   "id": "osm-13696784",
+   "nom": "Les corniches du causse Méjean",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.4,
+   "altMax": 868,
+   "terrain": 3,
+   "depart": [
+    44.19069,
+    3.20762
+   ]
+  },
+  {
+   "id": "osm-9304475",
+   "nom": "Recoulette",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.9,
+   "altMax": 1202,
+   "depart": [
+    44.66289,
+    3.04622
+   ]
+  },
+  {
+   "id": "osm-13722742",
+   "nom": "Roc de la Truque",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 940,
+   "depart": [
+    44.32172,
+    3.30089
+   ]
+  },
+  {
+   "id": "osm-9107071",
+   "nom": "Tour des Lacs",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 102.8,
+   "altMax": 1004,
+   "terrain": 2,
+   "depart": [
+    44.08835,
+    2.70521
+   ]
+  },
+  {
+   "id": "osm-14337469",
+   "nom": "Tour des Monts d'Aubrac",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 175.6,
+   "altMax": 1410,
+   "terrain": 1,
+   "depart": [
+    44.67962,
+    2.85203
+   ]
+  },
+  {
+   "id": "osm-2784832",
+   "nom": "Tour du Causse de Sauveterre",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 161.4,
+   "altMax": 1039,
+   "terrain": 2,
+   "depart": [
+    44.23063,
+    3.22091
+   ]
+  },
+  {
+   "id": "osm-11010109",
+   "nom": "Tour du Causse Méjan",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 117.6,
+   "altMax": 1159,
+   "terrain": 3,
+   "depart": [
+    44.22483,
+    3.50181
+   ]
+  },
+  {
+   "id": "osm-10752250",
+   "nom": "Tour du pays Viganais",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 58.8,
+   "altMax": 1295,
+   "terrain": 1,
+   "depart": [
+    44.04816,
+    3.6091
+   ]
+  }
+ ]
+}

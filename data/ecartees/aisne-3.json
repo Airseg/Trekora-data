@@ -1,0 +1,140 @@
+{
+ "regles": 1,
+ "total": 10,
+ "randos": [
+  {
+   "id": "osm-20442834",
+   "nom": "A travers Plaines et Bocages (BE08)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.9,
+   "altMax": 232,
+   "depart": [
+    50.26118,
+    4.23591
+   ]
+  },
+  {
+   "id": "osm-12458103",
+   "nom": "Boucle Fagnes et Val Joly (AV-F)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 91.5,
+   "altMax": 238,
+   "depart": [
+    50.14099,
+    3.96869
+   ]
+  },
+  {
+   "id": "osm-12481362",
+   "nom": "Boucle Val de Sambre et Maroilles (AV-)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 76.7,
+   "altMax": 195,
+   "terrain": 1,
+   "depart": [
+    50.32845,
+    3.87798
+   ]
+  },
+  {
+   "id": "osm-17444156",
+   "nom": "Circuit de Preux-au-Bois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.5,
+   "altMax": 168,
+   "terrain": 1,
+   "depart": [
+    50.16468,
+    3.65929
+   ]
+  },
+  {
+   "id": "osm-20046519",
+   "nom": "GRP 124 Tour du Parc national de l’Entre-Sambre-et-Meuse (route principale) (GRP 124)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 106.7,
+   "altMax": 370,
+   "terrain": 2,
+   "depart": [
+    50.04838,
+    4.3118
+   ]
+  },
+  {
+   "id": "osm-14661490",
+   "nom": "GRP 124 Variante gare Couvin (GRP 124)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7,
+   "altMax": 246,
+   "depart": [
+    50.02805,
+    4.47727
+   ]
+  },
+  {
+   "id": "osm-2927577",
+   "nom": "GRP 125 Tour de l'Entre-Sambre-et-Meuse (GRP 125)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 104,
+   "altMax": 287,
+   "terrain": 1,
+   "depart": [
+    50.28058,
+    4.52759
+   ]
+  },
+  {
+   "id": "osm-20446529",
+   "nom": "Le Champ de Lièvres (SR05)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.8,
+   "altMax": 260,
+   "depart": [
+    50.17939,
+    4.22743
+   ]
+  },
+  {
+   "id": "osm-20390951",
+   "nom": "Promenade des Carmes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.6,
+   "altMax": 146,
+   "depart": [
+    50.31415,
+    4.19452
+   ]
+  },
+  {
+   "id": "osm-17500531",
+   "nom": "Sentier de Petit Bois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.1,
+   "altMax": 195,
+   "depart": [
+    50.05855,
+    3.92857
+   ]
+  }
+ ]
+}

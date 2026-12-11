@@ -1,0 +1,256 @@
+{
+ "regles": 1,
+ "total": 19,
+ "randos": [
+  {
+   "id": "osm-4299078",
+   "nom": "Au Fil du Temps (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 507,
+   "depart": [
+    42.98696,
+    2.59038
+   ]
+  },
+  {
+   "id": "osm-18436652",
+   "nom": "Aude Romaine et Médiévale",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 32.3,
+   "altMax": 297,
+   "depart": [
+    43.10007,
+    2.85141
+   ]
+  },
+  {
+   "id": "osm-19351649",
+   "nom": "Autour de Matelbine (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.6,
+   "altMax": 371,
+   "depart": [
+    43.16133,
+    2.45246
+   ]
+  },
+  {
+   "id": "osm-21262034",
+   "nom": "Boucle de Citou (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.7,
+   "altMax": 632,
+   "depart": [
+    43.3778,
+    2.54047
+   ]
+  },
+  {
+   "id": "osm-20442821",
+   "nom": "Boucle de Ladern sur Lauquet (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 19.3,
+   "altMax": 543,
+   "depart": [
+    43.10422,
+    2.35051
+   ]
+  },
+  {
+   "id": "osm-4591965",
+   "nom": "La Frau",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.6,
+   "altMax": 602,
+   "depart": [
+    42.96065,
+    2.36827
+   ]
+  },
+  {
+   "id": "osm-20671482",
+   "nom": "Le Chemin de Ronde (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.8,
+   "altMax": 328,
+   "depart": [
+    43.16615,
+    2.55404
+   ]
+  },
+  {
+   "id": "osm-13266889",
+   "nom": "Le Sentier du Facteur",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 17.7,
+   "altMax": 320,
+   "depart": [
+    43.03536,
+    2.6464
+   ]
+  },
+  {
+   "id": "osm-20441332",
+   "nom": "Le Tour du Cardou",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.4,
+   "altMax": 794,
+   "depart": [
+    42.94598,
+    2.3232
+   ]
+  },
+  {
+   "id": "osm-4299005",
+   "nom": "Le Trou du Gimbouls (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 371,
+   "depart": [
+    43.03109,
+    2.73394
+   ]
+  },
+  {
+   "id": "osm-13267063",
+   "nom": "PR",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.5,
+   "altMax": 602,
+   "depart": [
+    42.98309,
+    2.49759
+   ]
+  },
+  {
+   "id": "osm-20441274",
+   "nom": "Sentier Couiza – Rennes-le-Château",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 518,
+   "depart": [
+    42.93107,
+    2.25489
+   ]
+  },
+  {
+   "id": "osm-11513048",
+   "nom": "Sentier de la Combe à la Bitarelle",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.1,
+   "altMax": 205,
+   "depart": [
+    43.27587,
+    2.22397
+   ]
+  },
+  {
+   "id": "osm-19434245",
+   "nom": "Sentier du Marbre - Boucle de Villeneuve (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.2,
+   "altMax": 555,
+   "depart": [
+    43.31535,
+    2.46395
+   ]
+  },
+  {
+   "id": "osm-1741874",
+   "nom": "Sentier Lambert Narach",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.5,
+   "altMax": 504,
+   "depart": [
+    42.69923,
+    2.72558
+   ]
+  },
+  {
+   "id": "osm-21210728",
+   "nom": "Sur la Trace des Anciens Chemins (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 492,
+   "depart": [
+    43.34226,
+    2.25125
+   ]
+  },
+  {
+   "id": "osm-4253223",
+   "nom": "Tour du Lauragais, variante Saint-Amans (TL VAR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 22.7,
+   "altMax": 360,
+   "depart": [
+    43.21169,
+    1.88035
+   ]
+  },
+  {
+   "id": "osm-13271438",
+   "nom": "Tour du Pays d'Olmes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 67.7,
+   "altMax": 1060,
+   "terrain": 1,
+   "depart": [
+    42.94826,
+    1.78807
+   ]
+  },
+  {
+   "id": "osm-13061595",
+   "nom": "Tour du Roc de l'Orri d'Ignaux (AX30)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19.8,
+   "altMax": 1648,
+   "terrain": 2,
+   "depart": [
+    42.75504,
+    1.86339
+   ]
+  }
+ ]
+}

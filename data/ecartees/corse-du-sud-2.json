@@ -1,0 +1,91 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-4029619",
+   "nom": "Boucle de Manna Mulina",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 177,
+   "terrain": 1,
+   "depart": [
+    41.62344,
+    8.79529
+   ]
+  },
+  {
+   "id": "osm-4020936",
+   "nom": "Boucle des Pozzi",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 85,
+   "terrain": 1,
+   "depart": [
+    41.63027,
+    8.80299
+   ]
+  },
+  {
+   "id": "osm-10034463",
+   "nom": "Mare è Monti Sud",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 75.7,
+   "altMax": 935,
+   "terrain": 2,
+   "depart": [
+    41.89003,
+    8.80297
+   ]
+  },
+  {
+   "id": "osm-19386232",
+   "nom": "Monte San Petru - Col de Saint-Eustache",
+   "raisons": [
+    "tracé incomplet",
+    "terrain T5"
+   ],
+   "km": 7.3,
+   "altMax": 1394,
+   "terrain": 5,
+   "depart": [
+    41.77396,
+    9.02112
+   ]
+  },
+  {
+   "id": "dest-node-5105599462",
+   "nom": "Monte San Petru depuis Col de Saint-Eustache",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.6,
+   "altMax": 1400,
+   "terrain": 5,
+   "depart": [
+    41.77394,
+    9.02244
+   ]
+  },
+  {
+   "id": "osm-4035442",
+   "nom": "Sentier Littoral",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 22,
+   "altMax": 51,
+   "terrain": 1,
+   "depart": [
+    41.63734,
+    8.80763
+   ]
+  }
+ ]
+}

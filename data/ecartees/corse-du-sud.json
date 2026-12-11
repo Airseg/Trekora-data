@@ -1,0 +1,195 @@
+{
+ "regles": 1,
+ "total": 14,
+ "randos": [
+  {
+   "id": "osm-13781208",
+   "nom": "A Strada di Rinucciu - Sentier Archéologique de Cuciurpula (aSdR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 1161,
+   "terrain": 2,
+   "depart": [
+    41.76584,
+    9.10815
+   ]
+  },
+  {
+   "id": "osm-16825891",
+   "nom": "Balade littorale de la presqu’île de Capicciolu (BL)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.4,
+   "altMax": 127,
+   "depart": [
+    41.4157,
+    9.23823
+   ]
+  },
+  {
+   "id": "dest-node-6024794607",
+   "nom": "Belvédère depuis Parking de Bavella",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3.1,
+   "altMax": 1301,
+   "terrain": 5,
+   "depart": [
+    41.79537,
+    9.22425
+   ]
+  },
+  {
+   "id": "osm-13847506",
+   "nom": "Boucle d'A Ranedda (PR6)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 523,
+   "terrain": 2,
+   "depart": [
+    41.72116,
+    9.28682
+   ]
+  },
+  {
+   "id": "osm-17721208",
+   "nom": "Boucle de San Martinu (PR1)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 408,
+   "depart": [
+    41.7478,
+    9.29254
+   ]
+  },
+  {
+   "id": "osm-14931742",
+   "nom": "Chemin de Paliri (HR31)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 970,
+   "depart": [
+    41.75168,
+    9.28199
+   ]
+  },
+  {
+   "id": "osm-14931602",
+   "nom": "Chemin du Carciara amont (HR22)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 1008,
+   "depart": [
+    41.77349,
+    9.2615
+   ]
+  },
+  {
+   "id": "osm-14931516",
+   "nom": "Chemin du Carciara aval (HR21)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.5,
+   "altMax": 471,
+   "depart": [
+    41.75168,
+    9.28199
+   ]
+  },
+  {
+   "id": "osm-16832744",
+   "nom": "Chemin du Finicione RD (HR12)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.1,
+   "altMax": 1145,
+   "depart": [
+    41.74785,
+    9.26456
+   ]
+  },
+  {
+   "id": "dest-node-9577786139",
+   "nom": "Dame Jeanne depuis Parking de Bavella",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3,
+   "altMax": 1313,
+   "terrain": 5,
+   "depart": [
+    41.79537,
+    9.22425
+   ]
+  },
+  {
+   "id": "osm-13851977",
+   "nom": "Giro di Altu Cavu (HR13)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.4,
+   "altMax": 814,
+   "depart": [
+    41.74178,
+    9.26439
+   ]
+  },
+  {
+   "id": "osm-13825073",
+   "nom": "Grande boucle de la cascade d'Undella (FI)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.1,
+   "altMax": 1199,
+   "terrain": 2,
+   "depart": [
+    41.95406,
+    9.25301
+   ]
+  },
+  {
+   "id": "dest-node-4524881647",
+   "nom": "Punta di u Diamante depuis Bocca d'Illarata",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3,
+   "altMax": 1227,
+   "terrain": 5,
+   "depart": [
+    41.70415,
+    9.21087
+   ]
+  },
+  {
+   "id": "osm-13791346",
+   "nom": "U Cuscionu-Sentier des Bergers (AR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.6,
+   "altMax": 1608,
+   "terrain": 3,
+   "depart": [
+    41.82382,
+    9.15707
+   ]
+  }
+ ]
+}

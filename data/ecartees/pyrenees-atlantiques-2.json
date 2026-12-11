@@ -1,0 +1,249 @@
+{
+ "regles": 1,
+ "total": 18,
+ "randos": [
+  {
+   "id": "osm-11033258",
+   "nom": "A Zamariaingo behatokia (SL-NA 58A)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.5,
+   "altMax": 1065,
+   "depart": [
+    42.92993,
+    -1.24455
+   ]
+  },
+  {
+   "id": "osm-6857688",
+   "nom": "Aritzakun (PR-NA 6)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.4,
+   "altMax": 772,
+   "terrain": 2,
+   "depart": [
+    43.25254,
+    -1.43307
+   ]
+  },
+  {
+   "id": "osm-11042608",
+   "nom": "Arlekia-Lauzaran (SL-NA 59B)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 1098,
+   "terrain": 2,
+   "depart": [
+    43.0032,
+    -1.25318
+   ]
+  },
+  {
+   "id": "osm-18246645",
+   "nom": "Arrako (SL-NA 80)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.2,
+   "altMax": 1211,
+   "depart": [
+    42.9372,
+    -0.85642
+   ]
+  },
+  {
+   "id": "osm-11512077",
+   "nom": "Berraguko bidea",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 1111,
+   "depart": [
+    42.96882,
+    -1.36629
+   ]
+  },
+  {
+   "id": "osm-11034930",
+   "nom": "Bordetako Bidea (SL-NA 53B)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 1105,
+   "depart": [
+    42.97076,
+    -1.2655
+   ]
+  },
+  {
+   "id": "osm-17594400",
+   "nom": "Boucle de l'Occabé et ses cromlechs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.4,
+   "altMax": 1453,
+   "terrain": 2,
+   "depart": [
+    43.03473,
+    -1.10663
+   ]
+  },
+  {
+   "id": "osm-6801047",
+   "nom": "Iñarbegi (PR-NA 7)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.6,
+   "altMax": 679,
+   "terrain": 2,
+   "depart": [
+    43.15647,
+    -1.46074
+   ]
+  },
+  {
+   "id": "osm-11875198",
+   "nom": "Irabiako uharkari itzulia (SL-NA 53C)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 897,
+   "terrain": 1,
+   "depart": [
+    42.98611,
+    -1.13666
+   ]
+  },
+  {
+   "id": "osm-11862864",
+   "nom": "Iratiko etxeetako bide zaharra (SL-NA 60A)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.3,
+   "altMax": 1110,
+   "terrain": 1,
+   "depart": [
+    42.98842,
+    -1.10557
+   ]
+  },
+  {
+   "id": "osm-11857350",
+   "nom": "Kakuetako arroilaren bidea",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.8,
+   "altMax": 642,
+   "depart": [
+    42.99879,
+    -0.84026
+   ]
+  },
+  {
+   "id": "osm-11862865",
+   "nom": "Koixtako bide zaharra (SL-NA 69)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.2,
+   "altMax": 1138,
+   "depart": [
+    42.97415,
+    -1.07645
+   ]
+  },
+  {
+   "id": "osm-6653114",
+   "nom": "Leurtzako ibilbidea (SL-NA 7)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.4,
+   "altMax": 798,
+   "terrain": 1,
+   "depart": [
+    43.07179,
+    -1.71547
+   ]
+  },
+  {
+   "id": "osm-11511057",
+   "nom": "Orondritz - Esnotz (SVE 2)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 888,
+   "depart": [
+    42.93112,
+    -1.44092
+   ]
+  },
+  {
+   "id": "osm-14447058",
+   "nom": "Parcours découverte Pierre Oteiza",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.5,
+   "altMax": 497,
+   "depart": [
+    43.08968,
+    -1.4244
+   ]
+  },
+  {
+   "id": "osm-7254150",
+   "nom": "Urepelbide zaharra (SVE 12)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 23.5,
+   "altMax": 1100,
+   "terrain": 1,
+   "depart": [
+    43.02162,
+    -1.3969
+   ]
+  },
+  {
+   "id": "osm-6801046",
+   "nom": "Xorroxin (SL-NA 12)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 400,
+   "terrain": 2,
+   "depart": [
+    43.17268,
+    -1.44621
+   ]
+  },
+  {
+   "id": "osm-11874096",
+   "nom": "Zurzai",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9,
+   "altMax": 1168,
+   "depart": [
+    43.04832,
+    -1.07315
+   ]
+  }
+ ]
+}

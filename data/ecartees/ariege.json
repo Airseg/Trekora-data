@@ -1,0 +1,494 @@
+{
+ "regles": 1,
+ "total": 35,
+ "randos": [
+  {
+   "id": "osm-16408398",
+   "nom": "Boucle du Pic de la Pène",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 908,
+   "depart": [
+    42.94729,
+    1.10831
+   ]
+  },
+  {
+   "id": "dest-node-3750584386",
+   "nom": "Cap de Broate depuis Obaga de Montalto",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.8,
+   "altMax": 2717.7,
+   "terrain": 5,
+   "depart": [
+    42.67147,
+    1.31305
+   ]
+  },
+  {
+   "id": "osm-21234464",
+   "nom": "Circuit de l'Aujole à la Lèze",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.7,
+   "altMax": 586,
+   "depart": [
+    43.0146,
+    1.46666
+   ]
+  },
+  {
+   "id": "osm-4057021",
+   "nom": "De la cathédrale au Village Gaulois (B1)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 269,
+   "depart": [
+    43.24188,
+    1.16418
+   ]
+  },
+  {
+   "id": "osm-10785543",
+   "nom": "De Marc à l'Artigue (AV05)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5,
+   "altMax": 1250,
+   "terrain": 2,
+   "depart": [
+    42.71126,
+    1.42745
+   ]
+  },
+  {
+   "id": "osm-9873510",
+   "nom": "el Gran Bucle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 58.3,
+   "altMax": 2352,
+   "terrain": 2,
+   "depart": [
+    42.54758,
+    0.88403
+   ]
+  },
+  {
+   "id": "dest-relation-14131411",
+   "nom": "Estany d'Estats",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.9,
+   "altMax": 2981,
+   "terrain": 5,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-way-172459743",
+   "nom": "Estany Gelat",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 16.7,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-way-247828804",
+   "nom": "Estanyet de Mont-roig depuis Bosc de Causes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.1,
+   "altMax": 2461,
+   "terrain": 5,
+   "depart": [
+    42.69441,
+    1.23619
+   ]
+  },
+  {
+   "id": "dest-way-172380099",
+   "nom": "Estanyol de Canalbona",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 19.1,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-way-396894796",
+   "nom": "Estanyol Occidental de Canalbona",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14.9,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-way-104214059",
+   "nom": "Étang du Tuc du Mil depuis Es Basses",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 11.5,
+   "altMax": 2712,
+   "terrain": 6,
+   "depart": [
+    42.75726,
+    0.99683
+   ]
+  },
+  {
+   "id": "osm-5987503",
+   "nom": "Grand circuit dans la Réserve Naturelle du Mont Valier",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.3,
+   "altMax": 2463,
+   "terrain": 3,
+   "depart": [
+    42.81527,
+    1.07167
+   ]
+  },
+  {
+   "id": "osm-16408399",
+   "nom": "Grand tour Sourroque",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 981,
+   "depart": [
+    42.95094,
+    1.14293
+   ]
+  },
+  {
+   "id": "osm-12943820",
+   "nom": "Le Pic de Pradel (AX28)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 2329,
+   "terrain": 4,
+   "depart": [
+    42.64053,
+    1.72833
+   ]
+  },
+  {
+   "id": "dest-node-2851793146",
+   "nom": "Le Picot",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.9,
+   "altMax": 2707,
+   "terrain": 5,
+   "depart": [
+    42.67841,
+    1.45077
+   ]
+  },
+  {
+   "id": "osm-2202825",
+   "nom": "Le Picou depuis Brassac (FPR22)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.4,
+   "altMax": 1704,
+   "terrain": 2,
+   "depart": [
+    42.94459,
+    1.534
+   ]
+  },
+  {
+   "id": "osm-11122735",
+   "nom": "Le Tour de la Pique (TR15)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.8,
+   "altMax": 843,
+   "terrain": 2,
+   "depart": [
+    42.84548,
+    1.61382
+   ]
+  },
+  {
+   "id": "osm-10774357",
+   "nom": "Les Cascades de l'Artigue (AV01)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 1293,
+   "terrain": 2,
+   "depart": [
+    42.7086,
+    1.40821
+   ]
+  },
+  {
+   "id": "dest-node-1692204530",
+   "nom": "Mont Valierat depuis Parking du Pla de la Lau",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.9,
+   "altMax": 2673,
+   "terrain": 5,
+   "depart": [
+    42.83246,
+    1.03099
+   ]
+  },
+  {
+   "id": "dest-node-7837461243",
+   "nom": "Pic de Barlonguère / Tuc de Barlonguèra depuis Es Basses",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 11.7,
+   "altMax": 2802.4,
+   "terrain": 6,
+   "depart": [
+    42.75726,
+    0.99683
+   ]
+  },
+  {
+   "id": "dest-node-2189484328",
+   "nom": "Pic de Canalbona",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 16,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "osm-8519495",
+   "nom": "Pic de Couillac par le cirque de Cagateille",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.9,
+   "altMax": 2587,
+   "terrain": 4,
+   "depart": [
+    42.75136,
+    1.2936
+   ]
+  },
+  {
+   "id": "dest-node-13025995052",
+   "nom": "Pic de la Conca Gelada",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.3,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-node-576091607",
+   "nom": "Pic de la Gallina depuis Aparcament de Sartari",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.4,
+   "altMax": 2756.5,
+   "terrain": 5,
+   "depart": [
+    42.66868,
+    1.16599
+   ]
+  },
+  {
+   "id": "dest-node-4340934045",
+   "nom": "Pic de la Roia de Mollàs depuis Aparcament de la Font de la Costa",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.3,
+   "altMax": 2648,
+   "terrain": 5,
+   "depart": [
+    42.7034,
+    1.23705
+   ]
+  },
+  {
+   "id": "dest-node-45193909",
+   "nom": "Pic Rodó de Canalbona",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14.3,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "dest-node-1868861762",
+   "nom": "Pointe Gabarro / Punta de Gabarró",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14,
+   "altMax": 3127,
+   "terrain": 6,
+   "depart": [
+    42.65653,
+    1.44761
+   ]
+  },
+  {
+   "id": "osm-21040773",
+   "nom": "Port d'Orle - Fontaine Rouge (GRT53)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 2330,
+   "terrain": 2,
+   "depart": [
+    42.79163,
+    0.97776
+   ]
+  },
+  {
+   "id": "osm-1424286",
+   "nom": "Porta del Cel (Porta del Cel)",
+   "raisons": [
+    "départ isolé",
+    "terrain T5"
+   ],
+   "km": 57.1,
+   "altMax": 3128,
+   "terrain": 5,
+   "depart": [
+    42.67145,
+    1.39974
+   ]
+  },
+  {
+   "id": "osm-6087559",
+   "nom": "Roc de Querquéou",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 1831,
+   "terrain": 3,
+   "depart": [
+    42.80009,
+    1.57168
+   ]
+  },
+  {
+   "id": "osm-19607680",
+   "nom": "Tour de La Barguillère",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 50.1,
+   "altMax": 1704,
+   "terrain": 2,
+   "depart": [
+    42.93141,
+    1.56127
+   ]
+  },
+  {
+   "id": "osm-4253223",
+   "nom": "Tour du Lauragais, variante Saint-Amans (TL VAR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 22.7,
+   "altMax": 360,
+   "depart": [
+    43.21169,
+    1.88035
+   ]
+  },
+  {
+   "id": "osm-13271438",
+   "nom": "Tour du Pays d'Olmes",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 66.4,
+   "altMax": 1061,
+   "terrain": 1,
+   "depart": [
+    42.94826,
+    1.78807
+   ]
+  },
+  {
+   "id": "osm-13061595",
+   "nom": "Tour du Roc de l'Orri d'Ignaux (AX30)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19.8,
+   "altMax": 1648,
+   "terrain": 2,
+   "depart": [
+    42.75504,
+    1.86339
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "regles": 1,
+ "total": 23,
+ "randos": [
+  {
+   "id": "dest-node-2672910765",
+   "nom": "Chaux de Tompey depuis La Cucule",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.3,
+   "altMax": 2181,
+   "terrain": 4,
+   "depart": [
+    46.37225,
+    7.03116
+   ]
+  },
+  {
+   "id": "osm-9731557",
+   "nom": "Chemin de la Crossette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 1517,
+   "depart": [
+    46.33097,
+    6.83124
+   ]
+  },
+  {
+   "id": "osm-357581",
+   "nom": "Chemin des Trois-Lacs (71)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 62.4,
+   "altMax": 479,
+   "terrain": 1,
+   "depart": [
+    46.78101,
+    6.64121
+   ]
+  },
+  {
+   "id": "osm-1421400",
+   "nom": "Chemin pédestre de montagne, région Martigny",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.5,
+   "altMax": 791,
+   "terrain": 2,
+   "depart": [
+    46.16876,
+    7.01645
+   ]
+  },
+  {
+   "id": "osm-13276683",
+   "nom": "De Bise à Ubine",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 1859,
+   "terrain": 2,
+   "depart": [
+    46.32561,
+    6.77444
+   ]
+  },
+  {
+   "id": "dest-node-12040710574",
+   "nom": "Grande Aiguille depuis Champoussin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 1944,
+   "depart": [
+    46.20718,
+    6.8626
+   ]
+  },
+  {
+   "id": "dest-way-396475012",
+   "nom": "Lac de Nervaux depuis Col d'Ayerne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.3,
+   "altMax": 1499,
+   "depart": [
+    46.40179,
+    7.00782
+   ]
+  },
+  {
+   "id": "osm-120125",
+   "nom": "Les Cernets Dessus-Pouetta Raisse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.6,
+   "altMax": 1426,
+   "terrain": 1,
+   "depart": [
+    46.86622,
+    6.56985
+   ]
+  },
+  {
+   "id": "osm-13338071",
+   "nom": "Les Cornettes de Bise depuis le refuge de Bise",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 2417,
+   "terrain": 4,
+   "depart": [
+    46.34012,
+    6.79265
+   ]
+  },
+  {
+   "id": "dest-node-2406931083",
+   "nom": "Les Hauts Forts depuis Falaise",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 9.3,
+   "altMax": 2466,
+   "terrain": 6,
+   "depart": [
+    46.19256,
+    6.7709
+   ]
+  },
+  {
+   "id": "osm-15401749",
+   "nom": "Littoral du Léman",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 85.5,
+   "altMax": 838,
+   "terrain": 1,
+   "depart": [
+    46.30283,
+    6.24758
+   ]
+  },
+  {
+   "id": "dest-node-366338564",
+   "nom": "Mont Chauffé depuis La Ferrière",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3.5,
+   "altMax": 2093,
+   "terrain": 5,
+   "depart": [
+    46.29964,
+    6.75326
+   ]
+  },
+  {
+   "id": "dest-node-1373138908",
+   "nom": "Point de l'Au depuis Champoussin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 2152,
+   "depart": [
+    46.20718,
+    6.8626
+   ]
+  },
+  {
+   "id": "dest-node-12040711035",
+   "nom": "Pointe à l'Aiguille depuis La Chevalleyre",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.4,
+   "altMax": 1932,
+   "terrain": 2,
+   "depart": [
+    46.41135,
+    6.96832
+   ]
+  },
+  {
+   "id": "dest-node-1373169051",
+   "nom": "Pointe d'Arvoin depuis Les Guernes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 6.5,
+   "altMax": 2019,
+   "terrain": 5,
+   "depart": [
+    46.30566,
+    6.81838
+   ]
+  },
+  {
+   "id": "dest-node-414169960",
+   "nom": "Pointe d'Aveneyre depuis La Chevalleyre",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.7,
+   "altMax": 2026,
+   "terrain": 2,
+   "depart": [
+    46.41135,
+    6.96832
+   ]
+  },
+  {
+   "id": "osm-13338190",
+   "nom": "Pointe de Pelluaz par Chalets d'Oche",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 1914,
+   "terrain": 2,
+   "depart": [
+    46.34713,
+    6.71814
+   ]
+  },
+  {
+   "id": "osm-6614579",
+   "nom": "Sentier de la Morges",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.1,
+   "altMax": 497,
+   "depart": [
+    46.52724,
+    6.47753
+   ]
+  },
+  {
+   "id": "dest-node-12040711184",
+   "nom": "Sex du Parc aux Feyes depuis Prafandaz",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.5,
+   "altMax": 1866,
+   "terrain": 2,
+   "depart": [
+    46.34221,
+    6.99082
+   ]
+  },
+  {
+   "id": "osm-20031897",
+   "nom": "Tour des Alpes Vaudoises Étape 2 (46)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 16.8,
+   "altMax": 1992,
+   "terrain": 2,
+   "depart": [
+    46.34451,
+    7.00886
+   ]
+  },
+  {
+   "id": "osm-6524929",
+   "nom": "Tour des Dents Blanches (GRP TDB)",
+   "raisons": [
+    "via ferrata ou escalade"
+   ],
+   "km": 45.6,
+   "altMax": 2531,
+   "terrain": 4,
+   "depart": [
+    46.14969,
+    6.8361
+   ]
+  },
+  {
+   "id": "osm-302402",
+   "nom": "Tour des Dents du Midi (pierre.liorit@laposte.net)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 47.1,
+   "altMax": 2477,
+   "terrain": 3,
+   "depart": [
+    46.18599,
+    6.99944
+   ]
+  },
+  {
+   "id": "osm-13276921",
+   "nom": "Tour du Mont de Grange",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 20.8,
+   "altMax": 1922,
+   "terrain": 3,
+   "depart": [
+    46.27465,
+    6.74931
+   ]
+  }
+ ]
+}

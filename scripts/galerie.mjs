@@ -16,8 +16,10 @@ const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data 
 // 14 candidates : le tri par analyse d'image (tri-images.py) en écarte une partie et garde les 10 meilleures
 const MAX = Number(process.env.GALERIE_MAX ?? 16);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
-const VERSION_GALERIE = 6; // 6 (11 déc.) : 500 m max, Panoramax, photo principale vérifiée sur le tracé
-const DIST_COMMONS = 0.5; // km entre la photo et le chemin
+const VERSION_GALERIE = 7; // 7 : jusqu'à 2,5 km du chemin si la photo montre ce qu'on y voit (Romane, 11 déc.)
+const _v6 = 6; // 6 (11 déc.) : 500 m max, Panoramax, photo principale vérifiée sur le tracé
+const DIST_COMMONS = 2.5; // km entre la photo et le chemin : une vue sur la destination peut être prise un peu à côté
+const MOTS_VIDES = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'depuis', 'et', 'au', 'aux', 'par', 'en', 'sur', 'boucle', 'tour', 'sentier', 'circuit', 'parking']);
 const DIST_PANORAMAX = 0.03; // km : prise sur le sentier même
 const PANORAMAX = 'https://api.panoramax.xyz/api/search'; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -28,6 +30,7 @@ const MAUVAIS = /\b(map|carte|plan|logo|blason|coat|panneau|sign|signpost|diagra
 // Ce que les randonneurs aiment voir : petit bonus.
 const BEAU = /(lac|lake|cascade|waterfall|chute|gorge|sommet|summit|pic|peak|col|crete|ridge|vue|view|panorama|glacier|refuge|chalet|alpage|for[eê]t|forest|sentier|trail|path|randonn|hiking|belv[eé]d[eè]re|aiguille|mont)/;
 
+const mots = (t) => sansAccent(t).split(/[^a-z0-9]+/).filter((m) => m.length > 3 && !MOTS_VIDES.has(m));
 const sansAccent = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const texte = (html) => (html ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * Math.cos((a[0] * Math.PI) / 180));
@@ -89,7 +92,7 @@ for (const [i, r] of randos.entries()) {
   if (!trace?.length) { r.galerie = []; r.galerieV = VERSION_GALERIE; continue; }
   // Un point de recherche tous les ~1,5 km (3 à 15) : avant, 3 à 5 points seulement laissaient des trous sur les longues randos
   const { out: pts, cumul, total } = jalons(trace, Math.min(15, Math.max(3, Math.ceil(total_km(trace) / 1.5))));
-  const rayon = 1000;
+  const rayon = 2500;
   const vus = new Map();
   let echec = false;
   for (const { pt } of pts) {
@@ -124,7 +127,9 @@ for (const [i, r] of randos.entries()) {
     if (best > DIST_COMMONS) continue; // vue depuis le chemin, pas à des kilomètres
     const titre = sansAccent(pg.title);
     const meta = ii.extmetadata ?? {};
-    let s = 2 - best * 3 + (BEAU.test(titre) ? 1.5 : 0);
+    // Le nom de la destination dans le titre (« Lac de la Veche ») : la photo montre bien ce qu'on va voir
+    const nomOk = mots(r.nom.split(' depuis ')[0]).filter((m) => titre.includes(m)).length;
+    let s = 2 - best * 1.5 + (BEAU.test(titre) ? 1.5 : 0) + Math.min(2, nomOk) * 2;
     s -= (utilisees.get(url) ?? 0) * 0.8;
     cands.push({
       s, p: Math.round((cumul[bi] / total) * 100) / 100, lat: c.lat, lon: c.lon,

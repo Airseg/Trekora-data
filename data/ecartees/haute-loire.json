@@ -1,0 +1,110 @@
+{
+ "regles": 1,
+ "total": 8,
+ "randos": [
+  {
+   "id": "dest-node-9672882184",
+   "nom": "Belvédère du Lignon depuis Villedemont",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.5,
+   "altMax": 794,
+   "depart": [
+    45.18155,
+    4.17611
+   ]
+  },
+  {
+   "id": "osm-16854717",
+   "nom": "De Valbenoîte à la Charité (Sainté balades 9)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.6,
+   "altMax": 604,
+   "depart": [
+    45.41719,
+    4.39285
+   ]
+  },
+  {
+   "id": "osm-11294351",
+   "nom": "Issandolanges",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.1,
+   "altMax": 975,
+   "depart": [
+    45.4362,
+    3.64976
+   ]
+  },
+  {
+   "id": "dest-way-318188321",
+   "nom": "Lac de Freycenet depuis Fontannes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.9,
+   "altMax": 829,
+   "depart": [
+    45.07371,
+    3.76343
+   ]
+  },
+  {
+   "id": "osm-14414421",
+   "nom": "Le Soupley - Le Coulet Gras",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 1194,
+   "depart": [
+    44.76754,
+    4.4051
+   ]
+  },
+  {
+   "id": "osm-5479029",
+   "nom": "Lès",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 969,
+   "depart": [
+    44.80103,
+    4.49821
+   ]
+  },
+  {
+   "id": "dest-way-1015685106",
+   "nom": "Passerelle des Gorges du Lignon depuis Villedemont",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.7,
+   "altMax": 794,
+   "depart": [
+    45.18155,
+    4.17611
+   ]
+  },
+  {
+   "id": "osm-14424537",
+   "nom": "Rocher de la Clé - Le Chabrol",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 1191,
+   "depart": [
+    44.75626,
+    4.35429
+   ]
+  }
+ ]
+}

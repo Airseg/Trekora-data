@@ -1,0 +1,188 @@
+{
+ "regles": 1,
+ "total": 13,
+ "randos": [
+  {
+   "id": "osm-5250505",
+   "nom": "Circuit du couchant",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 13.4,
+   "altMax": 69,
+   "terrain": 1,
+   "depart": [
+    43.00145,
+    6.19277
+   ]
+  },
+  {
+   "id": "osm-5250503",
+   "nom": "Circuit du Midi",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.4,
+   "altMax": 54,
+   "terrain": 1,
+   "depart": [
+    42.99996,
+    6.20248
+   ]
+  },
+  {
+   "id": "osm-9512858",
+   "nom": "Le mont du Marseillais",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.9,
+   "altMax": 629,
+   "terrain": 2,
+   "depart": [
+    43.35891,
+    5.57478
+   ]
+  },
+  {
+   "id": "osm-19791368",
+   "nom": "Le sentier du Littoral – Cap Blanc",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 20.9,
+   "altMax": 52,
+   "terrain": 2,
+   "depart": [
+    43.1173,
+    6.24838
+   ]
+  },
+  {
+   "id": "osm-19801576",
+   "nom": "Le sentier du Littoral – Carqueiranne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.6,
+   "altMax": 221,
+   "terrain": 1,
+   "depart": [
+    43.10541,
+    6.00678
+   ]
+  },
+  {
+   "id": "osm-19791367",
+   "nom": "Le sentier du Littoral – Saint-Mandrier-sur-Mer",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 6,
+   "altMax": 87,
+   "terrain": 1,
+   "depart": [
+    43.07509,
+    5.89946
+   ]
+  },
+  {
+   "id": "osm-19801578",
+   "nom": "Le sentier du Littoral – Salins Hyeres",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5,
+   "altMax": 3,
+   "terrain": 1,
+   "depart": [
+    43.1173,
+    6.24838
+   ]
+  },
+  {
+   "id": "osm-19801575",
+   "nom": "Le sentier du Littoral – Sanary",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.2,
+   "altMax": 39,
+   "depart": [
+    43.11577,
+    5.76683
+   ]
+  },
+  {
+   "id": "osm-19801574",
+   "nom": "Le sentier du Littoral – Sicie",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.8,
+   "altMax": 351,
+   "terrain": 2,
+   "depart": [
+    43.07678,
+    5.80405
+   ]
+  },
+  {
+   "id": "osm-19801577",
+   "nom": "Le sentier du Littoral – Toulon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.6,
+   "altMax": 31,
+   "depart": [
+    43.10844,
+    5.94086
+   ]
+  },
+  {
+   "id": "osm-20163711",
+   "nom": "Les artistes étrangers à Sanary",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.4,
+   "altMax": 34,
+   "depart": [
+    43.1136,
+    5.79248
+   ]
+  },
+  {
+   "id": "osm-20169053",
+   "nom": "Les artistes étrangers à Sanary",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 56,
+   "depart": [
+    43.12847,
+    5.78029
+   ]
+  },
+  {
+   "id": "osm-9382806",
+   "nom": "Sentier de grande randonnée 2013 (GR Pays 2013)",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 113,
+   "altMax": 871,
+   "terrain": 4,
+   "depart": [
+    43.37642,
+    5.35873
+   ]
+  }
+ ]
+}

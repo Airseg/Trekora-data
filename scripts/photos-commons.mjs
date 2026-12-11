@@ -81,7 +81,7 @@ for (const [i, r] of randos.entries()) {
   const p = r.id.startsWith('dest-') ? r.trace.at(-1) : r.trace[Math.floor(r.trace.length / 2)];
   const cles = mots(r.nom.split(' depuis ')[0]);
   // Romane (11 déc.) : la photo doit montrer ce qu'on voit sur CETTE rando : plus de recherche à 5 km.
-  const pages = await chercher(p[0], p[1], 600);
+  const pages = await chercher(p[0], p[1], 3000);
   if (pages === null) continue;
   let meilleure = null;
   let score = -Infinity;
@@ -92,7 +92,7 @@ for (const [i, r] of randos.entries()) {
     if (pasUnPaysage(pg.title, pg.categories)) continue; // pas de gros plans, objets, gens
     const c0 = pg.coordinates?.[0];
     if (!c0 || refusee(ii.thumburl ?? ii.url)) continue;
-    if (!r.trace.some((t) => Math.hypot((t[0] - c0.lat) * 111, (t[1] - c0.lon) * 78) < 0.5)) continue; // près du chemin
+    if (!r.trace.some((t) => Math.hypot((t[0] - c0.lat) * 111, (t[1] - c0.lon) * 78) < 3)) continue; // dans la région du chemin (3 km)
     const titre = sansAccent(pg.title);
     let s = cles.filter((m) => titre.includes(m)).length * 3;
     const c = pg.coordinates?.[0];

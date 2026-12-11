@@ -1,0 +1,256 @@
+{
+ "regles": 1,
+ "total": 19,
+ "randos": [
+  {
+   "id": "osm-18915561",
+   "nom": "Boucle 1",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 39.2,
+   "altMax": 135,
+   "depart": [
+    47.6339,
+    1.73187
+   ]
+  },
+  {
+   "id": "osm-18501489",
+   "nom": "Boucle 15 - L’Empereur Napoléon III (N3B15)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 21.8,
+   "altMax": 143,
+   "depart": [
+    47.72908,
+    2.11377
+   ]
+  },
+  {
+   "id": "osm-18915560",
+   "nom": "Boucle 3",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 58.7,
+   "altMax": 142,
+   "depart": [
+    47.56044,
+    1.84066
+   ]
+  },
+  {
+   "id": "osm-18915558",
+   "nom": "Boucle 5",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 70,
+   "altMax": 205,
+   "depart": [
+    47.7083,
+    2.12513
+   ]
+  },
+  {
+   "id": "osm-17614718",
+   "nom": "Boucle Château de Villiers (09)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.3,
+   "altMax": 117,
+   "terrain": 1,
+   "depart": [
+    47.80001,
+    1.90748
+   ]
+  },
+  {
+   "id": "osm-15548386",
+   "nom": "Boucle les Parcs de Saint-Jean-de-Braye (BPSJB)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 112,
+   "depart": [
+    47.91398,
+    1.96638
+   ]
+  },
+  {
+   "id": "osm-18258839",
+   "nom": "Circuit de l'Hermitage (PR9)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.2,
+   "altMax": 130,
+   "depart": [
+    47.93139,
+    1.9202
+   ]
+  },
+  {
+   "id": "osm-18274903",
+   "nom": "Circuit entre Plaine et Forêt (PR F6)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 24.8,
+   "altMax": 132,
+   "depart": [
+    47.76194,
+    2.02447
+   ]
+  },
+  {
+   "id": "dest-way-372959876",
+   "nom": "Étang de Bois Martin depuis Cuiry Sud",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 6.8,
+   "altMax": 159,
+   "depart": [
+    47.70764,
+    2.62293
+   ]
+  },
+  {
+   "id": "dest-way-168890558",
+   "nom": "Étang de la Grande Brosse depuis Cuiry Sud",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.6,
+   "altMax": 159,
+   "depart": [
+    47.70764,
+    2.62293
+   ]
+  },
+  {
+   "id": "dest-way-252827239",
+   "nom": "Étang des Pas Ronds depuis Les Saint-ewerte",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 3.6,
+   "altMax": 126,
+   "terrain": 1,
+   "depart": [
+    47.99788,
+    1.937
+   ]
+  },
+  {
+   "id": "osm-17076826",
+   "nom": "La Brosse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 137,
+   "terrain": 1,
+   "depart": [
+    47.60575,
+    1.82438
+   ]
+  },
+  {
+   "id": "dest-way-683392896",
+   "nom": "Marchais Bertrand depuis Le Cloux",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.8,
+   "altMax": 110,
+   "depart": [
+    47.80975,
+    1.91987
+   ]
+  },
+  {
+   "id": "osm-18421910",
+   "nom": "Mille Mottes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5,
+   "altMax": 132,
+   "depart": [
+    47.75144,
+    2.03063
+   ]
+  },
+  {
+   "id": "osm-4058628",
+   "nom": "PR de Chanteloup",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.8,
+   "altMax": 100,
+   "depart": [
+    48.08335,
+    2.71238
+   ]
+  },
+  {
+   "id": "osm-4058642",
+   "nom": "PR de la Vallée du Fusain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.9,
+   "altMax": 96,
+   "depart": [
+    48.12438,
+    2.67147
+   ]
+  },
+  {
+   "id": "osm-4058643",
+   "nom": "PR des Bois",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.9,
+   "altMax": 96,
+   "depart": [
+    48.05079,
+    2.65932
+   ]
+  },
+  {
+   "id": "osm-4058632",
+   "nom": "PR des Pieds Chauffés",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 107,
+   "depart": [
+    48.10125,
+    2.74908
+   ]
+  },
+  {
+   "id": "osm-22832451",
+   "nom": "Sentier du Maquis",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 147,
+   "depart": [
+    47.7982,
+    2.45686
+   ]
+  }
+ ]
+}

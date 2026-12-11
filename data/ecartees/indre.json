@@ -1,0 +1,123 @@
+{
+ "regles": 1,
+ "total": 9,
+ "randos": [
+  {
+   "id": "osm-13549425",
+   "nom": "Boucle de l'Eau",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 77,
+   "altMax": 628,
+   "depart": [
+    46.17673,
+    1.8665
+   ]
+  },
+  {
+   "id": "osm-13534886",
+   "nom": "Boucle du Loup",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 48.6,
+   "altMax": 686,
+   "depart": [
+    46.13053,
+    1.86968
+   ]
+  },
+  {
+   "id": "osm-18300035",
+   "nom": "Des bords d'étangs au bord de Creuse (26)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 134,
+   "depart": [
+    46.64369,
+    1.253
+   ]
+  },
+  {
+   "id": "dest-way-631658045",
+   "nom": "Étang de Pétaveau depuis Journet",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.6,
+   "altMax": 137,
+   "depart": [
+    46.45957,
+    0.96857
+   ]
+  },
+  {
+   "id": "dest-way-631658047",
+   "nom": "Étang Gadoret depuis Saint-Léomer",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5,
+   "altMax": 140,
+   "depart": [
+    46.43592,
+    0.99401
+   ]
+  },
+  {
+   "id": "osm-9045802",
+   "nom": "La Gargilesse secrète et sauvage",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 240,
+   "depart": [
+    46.51207,
+    1.60035
+   ]
+  },
+  {
+   "id": "osm-18296130",
+   "nom": "Les bords de l'Anglin (22)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.5,
+   "altMax": 122,
+   "depart": [
+    46.54944,
+    1.15641
+   ]
+  },
+  {
+   "id": "osm-18248601",
+   "nom": "Les trois paroisses (15)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 148,
+   "depart": [
+    46.61081,
+    1.31444
+   ]
+  },
+  {
+   "id": "osm-18292177",
+   "nom": "Terre crue, terre cuite (18)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 210,
+   "depart": [
+    46.41803,
+    1.20143
+   ]
+  }
+ ]
+}

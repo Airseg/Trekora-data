@@ -1,0 +1,45 @@
+{
+ "regles": 1,
+ "total": 3,
+ "randos": [
+  {
+   "id": "osm-2029732",
+   "nom": "Circuit des 3 Vallées (71034_circuit_c17.xy)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 469,
+   "depart": [
+    46.73212,
+    4.68453
+   ]
+  },
+  {
+   "id": "osm-6305938",
+   "nom": "Sur l'Ormeau, la Grande Croix (71159_circuit_c4.xy)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.1,
+   "altMax": 397,
+   "depart": [
+    46.63865,
+    4.67327
+   ]
+  },
+  {
+   "id": "osm-2784835",
+   "nom": "Tour du Revermont",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 117.4,
+   "altMax": 649,
+   "depart": [
+    46.24606,
+    5.35402
+   ]
+  }
+ ]
+}

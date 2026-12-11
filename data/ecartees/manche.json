@@ -1,0 +1,84 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-16116050",
+   "nom": "Cuguen : le menhir de la Butte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.7,
+   "altMax": 120,
+   "depart": [
+    48.44419,
+    -1.66263
+   ]
+  },
+  {
+   "id": "osm-3975218",
+   "nom": "Entre Sienne et Hambyotte",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.7,
+   "altMax": 150,
+   "depart": [
+    48.94219,
+    -1.26626
+   ]
+  },
+  {
+   "id": "dest-way-84321749",
+   "nom": "Étang d'Ouée depuis Texas",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.5,
+   "altMax": 108,
+   "depart": [
+    48.26894,
+    -1.44178
+   ]
+  },
+  {
+   "id": "osm-11298973",
+   "nom": "La Croix de Montaugé",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 110,
+   "depart": [
+    48.47372,
+    -1.57976
+   ]
+  },
+  {
+   "id": "osm-8440747",
+   "nom": "Le Dolmen de la Loge aux Sarrasins (114)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 252,
+   "depart": [
+    48.79495,
+    -0.9087
+   ]
+  },
+  {
+   "id": "osm-19331064",
+   "nom": "Le Marais de Sougeal (P9)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.5,
+   "altMax": 96,
+   "depart": [
+    48.50987,
+    -1.52368
+   ]
+  }
+ ]
+}

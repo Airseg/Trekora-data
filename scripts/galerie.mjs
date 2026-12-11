@@ -22,6 +22,7 @@ const DIST_PANORAMAX = 0.03; // km : prise sur le sentier même
 const PANORAMAX = 'https://api.panoramax.xyz/api/search'; // à augmenter quand les règles de choix changent : les galeries sont refaites
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let refus = 0;
+let panoramaxRefus = 0;
 
 const MAUVAIS = /\b(map|carte|plan|logo|blason|coat|panneau|sign|signpost|diagram|sch[ée]ma|profil|topo|gpx|cadastre|int[ée]rieur|interior|vitrail|stained|plaque|portrait|affiche|poster|bus|train|gare|voiture|car|parking|autoroute|route nationale|selfie|insect|macro)\b|\.(svg|png|gif|tif)$/i;
 // Ce que les randonneurs aiment voir : petit bonus.
@@ -251,7 +252,6 @@ function vitesses(features) {
   return out;
 }
 
-let panoramaxRefus = 0;
 async function panoramax(trace, cumul, total) {
   if (panoramaxRefus >= 8) return []; // service indisponible : on continue avec Commons seulement
   const vus = new Map();

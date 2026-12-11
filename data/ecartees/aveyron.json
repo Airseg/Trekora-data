@@ -1,0 +1,190 @@
+{
+ "regles": 1,
+ "total": 14,
+ "randos": [
+  {
+   "id": "osm-8795778",
+   "nom": "Circuit 2 Layoule (2)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.1,
+   "altMax": 540,
+   "depart": [
+    44.35382,
+    2.58497
+   ]
+  },
+  {
+   "id": "osm-3584432",
+   "nom": "Circuit 21 Onet-Village (21)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10,
+   "altMax": 628,
+   "depart": [
+    44.37777,
+    2.56537
+   ]
+  },
+  {
+   "id": "osm-16216204",
+   "nom": "Circuit de la cité de Capdenac",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.4,
+   "altMax": 322,
+   "depart": [
+    44.5815,
+    2.07076
+   ]
+  },
+  {
+   "id": "osm-3165222",
+   "nom": "De la Vigne à la Forêt",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.1,
+   "altMax": 567,
+   "depart": [
+    44.48225,
+    2.45573
+   ]
+  },
+  {
+   "id": "osm-16216678",
+   "nom": "De pierres et d'eau",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.9,
+   "altMax": 392,
+   "depart": [
+    44.42425,
+    1.86737
+   ]
+  },
+  {
+   "id": "osm-5681730",
+   "nom": "La Cassanie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.7,
+   "altMax": 559,
+   "depart": [
+    44.64097,
+    2.37227
+   ]
+  },
+  {
+   "id": "osm-3159147",
+   "nom": "Le Puech du Puot",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.4,
+   "altMax": 609,
+   "depart": [
+    44.4298,
+    2.41202
+   ]
+  },
+  {
+   "id": "osm-15962381",
+   "nom": "Le Vallon de Clairvaux - Variante Point 2",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.4,
+   "altMax": 611,
+   "depart": [
+    44.42697,
+    2.41108
+   ]
+  },
+  {
+   "id": "osm-3159174",
+   "nom": "Les Corniches des Douzes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12,
+   "altMax": 556,
+   "depart": [
+    44.50018,
+    2.59353
+   ]
+  },
+  {
+   "id": "osm-3584803",
+   "nom": "Lo Cami de la Font (1)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.8,
+   "altMax": 612,
+   "depart": [
+    44.42386,
+    2.5965
+   ]
+  },
+  {
+   "id": "osm-2856158",
+   "nom": "Lo Camin d'Olt (CO)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 121.1,
+   "altMax": 697,
+   "terrain": 2,
+   "depart": [
+    44.6403,
+    2.57078
+   ]
+  },
+  {
+   "id": "osm-13423486",
+   "nom": "Lo camin de las Cazelas (7)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.6,
+   "altMax": 615,
+   "depart": [
+    44.42907,
+    2.64488
+   ]
+  },
+  {
+   "id": "osm-13346083",
+   "nom": "Lo camin de las dralhas (8)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 612,
+   "depart": [
+    44.43769,
+    2.64015
+   ]
+  },
+  {
+   "id": "osm-9107071",
+   "nom": "Tour des Lacs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 102.8,
+   "altMax": 1004,
+   "terrain": 2,
+   "depart": [
+    44.08835,
+    2.70521
+   ]
+  }
+ ]
+}

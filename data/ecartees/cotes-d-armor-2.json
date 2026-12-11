@@ -1,0 +1,86 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-3395174",
+   "nom": "Circuit du Floubalay",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 38,
+   "depart": [
+    48.57441,
+    -2.14188
+   ]
+  },
+  {
+   "id": "osm-13091313",
+   "nom": "Circuit Terre et Rance",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 59,
+   "depart": [
+    48.55358,
+    -2.00345
+   ]
+  },
+  {
+   "id": "osm-3939140",
+   "nom": "Des Landes aux Deux Pointes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.4,
+   "altMax": 79,
+   "terrain": 1,
+   "depart": [
+    48.65468,
+    -2.33188
+   ]
+  },
+  {
+   "id": "osm-11964715",
+   "nom": "Mordreuc et les bords de Rance",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.2,
+   "altMax": 40,
+   "depart": [
+    48.51217,
+    -1.97619
+   ]
+  },
+  {
+   "id": "osm-19197141",
+   "nom": "St-Briac Le Littoral",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.3,
+   "altMax": 43,
+   "terrain": 1,
+   "depart": [
+    48.63426,
+    -2.12571
+   ]
+  },
+  {
+   "id": "osm-11169827",
+   "nom": "Tour du Pays Malouin, variantes marée haute",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 46,
+   "depart": [
+    48.5732,
+    -1.97927
+   ]
+  }
+ ]
+}

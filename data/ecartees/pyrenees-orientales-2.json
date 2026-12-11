@@ -1,0 +1,93 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-1322224",
+   "nom": "Camí de Ronda",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 156.5,
+   "altMax": 203,
+   "terrain": 3,
+   "depart": [
+    42.42705,
+    3.16045
+   ]
+  },
+  {
+   "id": "osm-4208557",
+   "nom": "La Tour Massane par le Chemin de l'Eau",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 797,
+   "terrain": 2,
+   "depart": [
+    42.50251,
+    3.05623
+   ]
+  },
+  {
+   "id": "osm-10467364",
+   "nom": "Pels dominis de Sant Pere de Rodes",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 20.2,
+   "altMax": 599,
+   "terrain": 2,
+   "depart": [
+    42.32586,
+    3.16093
+   ]
+  },
+  {
+   "id": "osm-10468023",
+   "nom": "Peralada-Serra d'Altrera",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.7,
+   "altMax": 50,
+   "terrain": 1,
+   "depart": [
+    42.30551,
+    3.0078
+   ]
+  },
+  {
+   "id": "osm-10705240",
+   "nom": "Port de la Selva a Sant Pere de Rodes i Selva de Mar",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 11.5,
+   "altMax": 599,
+   "terrain": 2,
+   "depart": [
+    42.33433,
+    3.19709
+   ]
+  },
+  {
+   "id": "osm-10609634",
+   "nom": "Ruta dels Aspres i l'Albera",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 44.7,
+   "altMax": 724,
+   "terrain": 1,
+   "depart": [
+    42.42211,
+    2.92546
+   ]
+  }
+ ]
+}

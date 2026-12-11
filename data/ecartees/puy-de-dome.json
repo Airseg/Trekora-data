@@ -1,0 +1,641 @@
+{
+ "regles": 1,
+ "total": 48,
+ "randos": [
+  {
+   "id": "osm-11194997",
+   "nom": "Autour du lac d'Aydat",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.6,
+   "altMax": 878,
+   "depart": [
+    45.668,
+    2.98496
+   ]
+  },
+  {
+   "id": "osm-6011958",
+   "nom": "Bords d'Allier",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.6,
+   "altMax": 328,
+   "depart": [
+    45.73838,
+    3.21916
+   ]
+  },
+  {
+   "id": "osm-7553559",
+   "nom": "Boucle des Dômes (CD63-BD)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 48.2,
+   "altMax": 1416,
+   "terrain": 2,
+   "depart": [
+    45.79107,
+    2.94433
+   ]
+  },
+  {
+   "id": "osm-15269738",
+   "nom": "Boucle Longue du Sancy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 80.6,
+   "altMax": 1875,
+   "terrain": 2,
+   "depart": [
+    45.57229,
+    2.80867
+   ]
+  },
+  {
+   "id": "osm-11210938",
+   "nom": "Cotteuge",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.8,
+   "altMax": 1051,
+   "depart": [
+    45.52232,
+    3.01205
+   ]
+  },
+  {
+   "id": "osm-1167363",
+   "nom": "Du pas de Gargantua aux 3 gouttes de sang",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 1077,
+   "depart": [
+    45.50737,
+    3.63269
+   ]
+  },
+  {
+   "id": "osm-11317401",
+   "nom": "Du Vauziron à la Chasserelle",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.5,
+   "altMax": 577,
+   "depart": [
+    45.97825,
+    3.52578
+   ]
+  },
+  {
+   "id": "osm-11192897",
+   "nom": "Egaules",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 841,
+   "depart": [
+    45.84113,
+    2.9892
+   ]
+  },
+  {
+   "id": "osm-21709184",
+   "nom": "Entre Allier et Puy Saint-Romain",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.5,
+   "altMax": 752,
+   "depart": [
+    45.67218,
+    3.2431
+   ]
+  },
+  {
+   "id": "osm-11317774",
+   "nom": "Entre Crevant et Laveine",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 349,
+   "depart": [
+    45.92672,
+    3.38208
+   ]
+  },
+  {
+   "id": "osm-11245014",
+   "nom": "La Banne d'Ordanche",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 1480,
+   "terrain": 1,
+   "depart": [
+    45.61135,
+    2.77119
+   ]
+  },
+  {
+   "id": "osm-11317815",
+   "nom": "La Butte de Montgacon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16,
+   "altMax": 386,
+   "depart": [
+    45.94456,
+    3.36094
+   ]
+  },
+  {
+   "id": "osm-11338316",
+   "nom": "La Chapelle de Roche-Charles",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 1150,
+   "depart": [
+    45.45441,
+    3.01706
+   ]
+  },
+  {
+   "id": "osm-11199582",
+   "nom": "La Cheire de Come",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 942,
+   "terrain": 1,
+   "depart": [
+    45.80397,
+    2.89471
+   ]
+  },
+  {
+   "id": "osm-11199161",
+   "nom": "La Fontaine Salée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 20.4,
+   "altMax": 1641,
+   "depart": [
+    45.46469,
+    2.77009
+   ]
+  },
+  {
+   "id": "osm-11246496",
+   "nom": "La Forêt de Courbanges",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.4,
+   "altMax": 1229,
+   "depart": [
+    45.53251,
+    2.90484
+   ]
+  },
+  {
+   "id": "osm-11299690",
+   "nom": "La Pointe du Jour",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.8,
+   "altMax": 792,
+   "depart": [
+    45.63447,
+    3.54743
+   ]
+  },
+  {
+   "id": "osm-11210922",
+   "nom": "La Roche Branlante d'Orcival",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 1049,
+   "depart": [
+    45.67402,
+    2.81569
+   ]
+  },
+  {
+   "id": "osm-11294320",
+   "nom": "Le Bois de Moranges",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 1103,
+   "depart": [
+    45.44016,
+    3.54499
+   ]
+  },
+  {
+   "id": "osm-11197706",
+   "nom": "Le Capucin et le Puy de Cliergue",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 10.9,
+   "altMax": 1738,
+   "depart": [
+    45.53473,
+    2.80338
+   ]
+  },
+  {
+   "id": "osm-11193201",
+   "nom": "Le Crest",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 663,
+   "depart": [
+    45.68317,
+    3.0904
+   ]
+  },
+  {
+   "id": "osm-11196618",
+   "nom": "Le Gour de Tazenat",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 716,
+   "depart": [
+    45.97287,
+    2.98915
+   ]
+  },
+  {
+   "id": "osm-11194637",
+   "nom": "Le Lac d'Aydat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.9,
+   "altMax": 1002,
+   "depart": [
+    45.64629,
+    2.97077
+   ]
+  },
+  {
+   "id": "osm-11196739",
+   "nom": "Le Pic de Brionnet",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.9,
+   "altMax": 924,
+   "terrain": 2,
+   "depart": [
+    45.5397,
+    3.04544
+   ]
+  },
+  {
+   "id": "osm-11192859",
+   "nom": "Le Plateau de la Bade",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 513,
+   "depart": [
+    45.83579,
+    3.06211
+   ]
+  },
+  {
+   "id": "osm-11315953",
+   "nom": "Le Puy d'Oscot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 881,
+   "depart": [
+    45.8505,
+    3.62461
+   ]
+  },
+  {
+   "id": "osm-11214336",
+   "nom": "Le Puy de Corent",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.8,
+   "altMax": 616,
+   "depart": [
+    45.65842,
+    3.17968
+   ]
+  },
+  {
+   "id": "osm-11340787",
+   "nom": "Le Puy de Dôme",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.1,
+   "altMax": 1415,
+   "terrain": 2,
+   "depart": [
+    45.78205,
+    2.95806
+   ]
+  },
+  {
+   "id": "osm-11321432",
+   "nom": "Le Puy de Gourdon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 817,
+   "depart": [
+    45.61213,
+    3.0806
+   ]
+  },
+  {
+   "id": "osm-11196418",
+   "nom": "Le Puy de la Vache",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 1166,
+   "depart": [
+    45.70777,
+    2.95936
+   ]
+  },
+  {
+   "id": "osm-11192540",
+   "nom": "Le Puy de Mercoeur",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.1,
+   "altMax": 1112,
+   "depart": [
+    45.72082,
+    2.97798
+   ]
+  },
+  {
+   "id": "osm-11201979",
+   "nom": "Le puy de Montchal et le Lac Pavin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 1399,
+   "depart": [
+    45.48874,
+    2.88651
+   ]
+  },
+  {
+   "id": "osm-11202093",
+   "nom": "Le Puy de Montenard",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 1168,
+   "depart": [
+    45.63558,
+    2.93269
+   ]
+  },
+  {
+   "id": "osm-11316148",
+   "nom": "Le Puy de Montoncel",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 1287,
+   "terrain": 2,
+   "depart": [
+    45.93558,
+    3.68977
+   ]
+  },
+  {
+   "id": "osm-11249490",
+   "nom": "Le Puy de Paugnat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 880,
+   "depart": [
+    45.87379,
+    2.95248
+   ]
+  },
+  {
+   "id": "osm-11196377",
+   "nom": "Le Puy de Pourcharet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19,
+   "altMax": 1049,
+   "depart": [
+    45.71212,
+    2.93999
+   ]
+  },
+  {
+   "id": "osm-11192526",
+   "nom": "Le Puy de Vichatel",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 1032,
+   "depart": [
+    45.69384,
+    2.96678
+   ]
+  },
+  {
+   "id": "osm-11245080",
+   "nom": "Le Puy Gros",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 1369,
+   "depart": [
+    45.60553,
+    2.81181
+   ]
+  },
+  {
+   "id": "osm-11223269",
+   "nom": "Le Puy-Saint-Romain",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.5,
+   "altMax": 776,
+   "depart": [
+    45.67989,
+    3.24296
+   ]
+  },
+  {
+   "id": "osm-11340737",
+   "nom": "Le Sentier du Guéry",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 1316,
+   "terrain": 2,
+   "depart": [
+    45.61696,
+    2.81679
+   ]
+  },
+  {
+   "id": "osm-11191104",
+   "nom": "Les Bacs de Ceyssat et Montmeyre",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.2,
+   "altMax": 954,
+   "depart": [
+    45.78393,
+    2.93013
+   ]
+  },
+  {
+   "id": "osm-11227273",
+   "nom": "Les Coteaux de Chauriat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 522,
+   "depart": [
+    45.73766,
+    3.2813
+   ]
+  },
+  {
+   "id": "osm-11185614",
+   "nom": "Les Puys Chopine et des Gouttes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.4,
+   "altMax": 1130,
+   "depart": [
+    45.81465,
+    2.95347
+   ]
+  },
+  {
+   "id": "osm-11196081",
+   "nom": "Nadaillat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 1031,
+   "depart": [
+    45.69286,
+    3.0096
+   ]
+  },
+  {
+   "id": "osm-18161892",
+   "nom": "Tour de Pays en Livradois-Forez",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 70.2,
+   "altMax": 1178,
+   "depart": [
+    45.54928,
+    3.73536
+   ]
+  },
+  {
+   "id": "osm-11218774",
+   "nom": "Tour du Puy de Côme (PR5)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.3,
+   "altMax": 1029,
+   "depart": [
+    45.80542,
+    2.94131
+   ]
+  },
+  {
+   "id": "osm-11244971",
+   "nom": "Vallée de la Graille",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.2,
+   "altMax": 1132,
+   "depart": [
+    45.6454,
+    2.78548
+   ]
+  },
+  {
+   "id": "osm-16192804",
+   "nom": "Variante du GR 4 par Le Mont-Dore (GR 4E)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.9,
+   "altMax": 1781,
+   "terrain": 1,
+   "depart": [
+    45.52734,
+    2.81772
+   ]
+  }
+ ]
+}

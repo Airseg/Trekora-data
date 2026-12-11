@@ -1,0 +1,214 @@
+{
+ "regles": 1,
+ "total": 15,
+ "randos": [
+  {
+   "id": "osm-3330788",
+   "nom": "Boucle des etangs du Carlit (variante 9 lacs)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 2249,
+   "terrain": 2,
+   "depart": [
+    42.573,
+    1.96876
+   ]
+  },
+  {
+   "id": "osm-9853466",
+   "nom": "Camins de l'exili",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 55.2,
+   "altMax": 1652,
+   "terrain": 1,
+   "depart": [
+    42.40208,
+    2.47941
+   ]
+  },
+  {
+   "id": "osm-2082517",
+   "nom": "Chemin Vauban",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 90.7,
+   "altMax": 1984,
+   "terrain": 2,
+   "depart": [
+    42.73141,
+    2.07052
+   ]
+  },
+  {
+   "id": "dest-way-89945217",
+   "nom": "Estany Blau depuis Jassettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.7,
+   "altMax": 2530,
+   "terrain": 5,
+   "depart": [
+    42.58813,
+    2.03992
+   ]
+  },
+  {
+   "id": "dest-way-98657721",
+   "nom": "Estany de la Grava depuis Les Bouillouses",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 18.1,
+   "altMax": 2539,
+   "terrain": 5,
+   "depart": [
+    42.55938,
+    2.00011
+   ]
+  },
+  {
+   "id": "osm-19046069",
+   "nom": "La Calcine - Boucle d'Oms",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.9,
+   "altMax": 599,
+   "depart": [
+    42.55504,
+    2.6966
+   ]
+  },
+  {
+   "id": "dest-node-11646993838",
+   "nom": "La Tour d’Eyne depuis Pla du Cambre d'Aze",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.3,
+   "altMax": 2831,
+   "terrain": 5,
+   "depart": [
+    42.47256,
+    2.1172
+   ]
+  },
+  {
+   "id": "osm-17074797",
+   "nom": "La Volta a peu al Ripollés",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 122.7,
+   "altMax": 2597,
+   "terrain": 2,
+   "depart": [
+    42.38523,
+    2.22026
+   ]
+  },
+  {
+   "id": "osm-10390660",
+   "nom": "Núria-Queralbs per pastures i camins miners",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.4,
+   "altMax": 2141,
+   "terrain": 4,
+   "depart": [
+    42.39725,
+    2.15531
+   ]
+  },
+  {
+   "id": "dest-node-12407550178",
+   "nom": "Pic de Figamà depuis Col de la Llose",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.1,
+   "altMax": 2032,
+   "depart": [
+    42.53616,
+    2.14723
+   ]
+  },
+  {
+   "id": "dest-node-11646993785",
+   "nom": "Puig de la Tossa depuis Col de la Llose",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.4,
+   "altMax": 2034,
+   "depart": [
+    42.53616,
+    2.14723
+   ]
+  },
+  {
+   "id": "dest-node-491359024",
+   "nom": "Puig del Roc Negre depuis Col des Cortalets",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.6,
+   "altMax": 2783,
+   "terrain": 5,
+   "depart": [
+    42.53683,
+    2.46531
+   ]
+  },
+  {
+   "id": "dest-node-2297982855",
+   "nom": "Puig Roja depuis Col des Cortalets",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 16.7,
+   "altMax": 2783,
+   "terrain": 5,
+   "depart": [
+    42.53683,
+    2.46531
+   ]
+  },
+  {
+   "id": "osm-8171769",
+   "nom": "Ruta dels 4 refugis de Tramuntana. Etapa: Refugi Les Salines <=> Refugi Bassegoda <=> Albanyà (R4RT)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 41.2,
+   "altMax": 1443,
+   "terrain": 2,
+   "depart": [
+    42.42076,
+    2.74933
+   ]
+  },
+  {
+   "id": "osm-13343112",
+   "nom": "Tour des Fenouillèdes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 51.5,
+   "altMax": 1123,
+   "terrain": 2,
+   "depart": [
+    42.75114,
+    2.49388
+   ]
+  }
+ ]
+}

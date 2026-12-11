@@ -1,0 +1,19 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-5469213",
+   "nom": "Tour de l'Omois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 75.4,
+   "altMax": 247,
+   "depart": [
+    48.92933,
+    3.54644
+   ]
+  }
+ ]
+}

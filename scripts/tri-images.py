@@ -1,20 +1,22 @@
-# Tri des photos par ANALYSE D'IMAGE (modèle CLIP, gratuit, tourne sur le processeur de GitHub Actions).
-# Le filtre sur les titres ne suffit pas : on regarde la photo elle-même et on écarte ce qu'on ne verra
-# pas en marchant (station de ski, gens, voitures, routes, maisons, bâtiments, avions, intérieurs…).
+# Tri des photos par ANALYSE D'IMAGE (version 2, 11 déc.), gratuit, sur le processeur de GitHub Actions.
+# Chaque photo (principale, galerie Commons/Panoramax, Mapillary) est regardée et écartée si :
+#  - Romane l'a refusée à la main (data/photos-refusees.json) ;
+#  - le modèle appris sur ses 2 135 refus la juge à refuser (scripts/modele-refus.json, apprendre-tri.py) ;
+#  - CLIP y voit surtout ce qu'elle ne veut pas (gens, bâtiments, gros plans, documents, dessins, 360°…) ;
+#  - elle est floue, en noir et blanc / sépia, ou pas assez belle (note de beauté LAION).
+# On garde ensuite les 10 plus belles réparties sur le chemin, et la plus belle devient la photo principale.
 # Usage : python scripts/tri-images.py <zone>   (ESSAI=1 : n'écrit rien, affiche seulement les verdicts)
 # Les verdicts sont gardés dans data/tri/<zone>.json : une photo déjà jugée n'est plus téléchargée.
-import io
 import json
 import os
 import sys
 import time
-import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
-import requests
-import torch
-from PIL import Image
-from transformers import CLIPModel, CLIPProcessor
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from tri_commun import Juge, charger, variables, vignette_commons, vignettes_mapillary  # noqa: E402
 
 ZONE = sys.argv[1]
 DOSSIER = os.environ.get("DOSSIER", "data")
@@ -23,160 +25,92 @@ CACHE = f"{DOSSIER}/tri/{ZONE}.json"
 ESSAI = os.environ.get("ESSAI") == "1"
 TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
-FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if os.environ.get("ESSAI") == "1" else "60")) * 60
-SEUIL = float(os.environ.get("TRI_SEUIL", "0.6"))  # part « hors rando » au-delà de laquelle on écarte
-UA = {"User-Agent": "Trekora-data (github.com/Airseg/Trekora-data)"}
+FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if ESSAI else "75")) * 60
+VERSION = 3  # 3 : photos panoramiques écartées
+ICI = os.path.dirname(os.path.abspath(__file__))
 
-# Ce qu'on veut voir : des paysages et des sentiers vus en marchant.
-BONS = [
-    "a mountain landscape",
-    "a view from a hiking trail",
-    "a footpath through nature",
-    "a mountain lake",
-    "a forest path",
-    "a waterfall in nature",
-    "a view from a mountain summit",
-    "a valley seen from above",
-    "a rocky mountain ridge",
-    "an alpine meadow with mountains",
-    "a snowy mountain landscape",
-    "a river in a gorge",
-    "a coastal path above the sea",
-    "a small mountain hut in the wilderness",
-    "old stone ruins in the countryside",
-    "hills and countryside landscape",
-    "a snowy mountain view in winter",
-    "a sea of clouds above mountains",
-    "a mountain hut in winter",
-    "a hiker walking on a trail seen from far away",
-]
-# Ce que Romane ne veut pas (5 et 7 déc.).
-MAUVAIS = [
-    "a ski resort with ski lifts",
-    "skiers on a ski slope",
-    "a group of people posing for a photo",
-    "a portrait of a person",
-    "people standing close to the camera",
-    "a car",
-    "cars parked on a road",
-    "a motorway or highway",
-    "a paved road with traffic",
-    "a city street",
-    "houses in a town",
-    "a building facade",
-    "an apartment building",
-    "a laundromat",
-    "an airplane",
-    "an airport",
-    "a train or a bus",
-    "a sports field or stadium",
-    "a room interior",
-    "a shop or a restaurant",
-    "a parking lot",
-    "a map or a diagram",
-    "a close-up of a flower",
-    "a close-up of an insect",
-    "food on a plate",
-    "a sign with text",
-    "a construction site",
-    "a factory or industrial site",
-]
+REFUS = set(json.load(open(f"{DOSSIER}/photos-refusees.json", encoding="utf-8"))["photos"])
+MODELE = {}
+if os.path.exists(f"{ICI}/modele-refus.json"):
+    MODELE = json.load(open(f"{ICI}/modele-refus.json", encoding="utf-8"))
+REGLES = {"m": 0.6, "c": 9.0, "n": 25.0, "b": 4.7, **MODELE.get("regles", {})}
+W = np.array(MODELE["w"], dtype=np.float32) if MODELE else None
 
 
 def cle_commons(url):
-    return url.split("?")[0]
+    import urllib.parse
+
+    nom = urllib.parse.unquote(str(url).split("?")[0].rsplit("/", 1)[-1])
+    if nom[:1].isdigit() and "px-" in nom[:8]:
+        nom = nom.split("px-", 1)[1]
+    return nom.replace(" ", "_")
 
 
-def vignette_commons(url):
-    # https://…/thumb/x/xy/Nom.jpg/1280px-Nom.jpg → 336 px de large, assez pour l'analyse
-    base = url.split("?")[0]
-    if "/thumb/" in base and "px-" in base:
-        tete, fin = base.rsplit("/", 1)
-        return f"{tete}/330px-{fin.split('px-', 1)[1]}"  # taille standard (les autres sont freinées)
-    return base
+def cle(ph):
+    if ph.get("pan"):
+        return "pan:" + ph["pan"]
+    return cle_commons(ph["url"])
 
 
-def vignettes_mapillary(ids):
-    out = {}
-    for i in range(0, len(ids), 50):
-        lot = ids[i : i + 50]
-        for essai in range(4):
-            try:
-                r = requests.get(
-                    "https://graph.mapillary.com/",
-                    params={"ids": ",".join(lot), "fields": "thumb_256_url"},
-                    headers={"Authorization": f"OAuth {TOKEN}"},
-                    timeout=60,
-                )
-                if r.ok:
-                    for k, v in r.json().items():
-                        if v.get("thumb_256_url"):
-                            out[k] = v["thumb_256_url"]
-                    break
-            except Exception as e:  # noqa: BLE001
-                print("Mapillary :", e)
-            time.sleep(3 * (essai + 1))
-    return out
+def score_modele(x):
+    if W is None:
+        return 0.0
+    z = float(variables(x) @ W + MODELE["b"])
+    return 1 / (1 + np.exp(-z))
 
 
-def charger(url):
-    for essai in range(4):
-        try:
-            r = requests.get(url, headers=UA, timeout=20)
-            if r.status_code == 429:
-                time.sleep(min(30, int(r.headers.get("Retry-After", "5") or 5)) + essai * 5)
-                continue
-            if r.ok:
-                return Image.open(io.BytesIO(r.content)).convert("RGB")
-            return None
-        except Exception:  # noqa: BLE001
-            time.sleep(2 + essai * 3)
-    return None
+def verdict(x):
+    """Raison du refus, ou "" si la photo est gardée."""
+    if x.get("r", 0) >= MODELE.get("seuil", 2):
+        return "ressemble aux photos refusées"
+    if x.get("a", 1) > 1.9 or x.get("a", 1) < 0.9:
+        return "panorama ou format vertical"
+    if x["m"] >= REGLES["m"]:
+        return x["q"]
+    if x["c"] < REGLES["c"]:
+        return "noir et blanc"
+    if x["n"] < REGLES["n"]:
+        return "floue"
+    if x["b"] < REGLES["b"]:
+        return "pas assez belle"
+    return ""
 
 
 randos = json.load(open(FICHIER, encoding="utf-8"))
 cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
+cache = {k: v for k, v in cache.items() if v.get("v") == VERSION and v.get("s") == MODELE.get("seuil")}
 
-# Toutes les photos de la zone : principale, galerie, Mapillary
-a_juger = {}  # cle -> url de vignette (ou None pour Mapillary, résolu ensuite)
-titres = {}
+a_juger, titres = {}, {}
 for r in randos:
     for ph in [r.get("photo")] + (r.get("galerie") or []):
         if ph and ph.get("url"):
-            k = cle_commons(ph["url"])
-            titres[k] = urllib.parse.unquote(str(ph.get("page", k)).split("File:")[-1])
-            if k not in cache:
-                a_juger[k] = vignette_commons(ph["url"])
+            k = cle(ph)
+            titres[k] = str(ph.get("page", k)).split("File:")[-1]
+            if k not in cache and k not in REFUS:
+                a_juger[k] = ph["url"] if ph.get("pan") else vignette_commons(ph["url"])
     for m in r.get("mapillary") or []:
         k = "mly:" + m["id"]
         titres[k] = f"Mapillary {m['id']} ({m.get('auteur', '?')})"
-        if k not in cache:
+        if k not in cache and k not in REFUS:
             a_juger[k] = None
 
 ids_mly = [k[4:] for k, u in a_juger.items() if u is None]
 if ids_mly:
     if TOKEN:
-        vm = vignettes_mapillary(ids_mly)
+        vm = vignettes_mapillary(ids_mly, TOKEN)
         for i in ids_mly:
             a_juger["mly:" + i] = vm.get(i)
     else:
-        print("MAPILLARY_TOKEN absent : photos Mapillary non jugées")
+        print("MAPILLARY_TOKEN absent : photos Mapillary non jugées (donc retirées)")
 a_juger = {k: u for k, u in a_juger.items() if u}
-print(f"{ZONE} : {len(titres)} photos, {len(a_juger)} à analyser ({len(titres) - len(a_juger)} déjà jugées ou sans vignette)")
+print(f"{ZONE} : {len(titres)} photos, {len(a_juger)} à analyser (modèle appris : {'oui' if W is not None else 'non'})")
 
 incomplet = False
 if a_juger:
-    modele = CLIPModel.from_pretrained("openai/clip-vit-base-patch32").eval()
-    proc = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
-    textes = [f"a photo of {t}" for t in BONS + MAUVAIS]
-    with torch.no_grad():
-        ti = proc(text=textes, return_tensors="pt", padding=True)
-        emb_t = modele.get_text_features(**ti)
-        emb_t = emb_t / emb_t.norm(dim=-1, keepdim=True)
-    nb = len(BONS)
+    juge = Juge()
     cles = list(a_juger)
     debut = time.time()
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(8) as pool:
         for i in range(0, len(cles), 32):
             if time.time() > FIN:
                 incomplet = True
@@ -187,57 +121,59 @@ if a_juger:
             ok = [(k, im) for k, im in zip(lot, images) if im is not None]
             if not ok:
                 continue
-            with torch.no_grad():
-                ii = proc(images=[im for _, im in ok], return_tensors="pt")
-                emb_i = modele.get_image_features(**ii)
-                emb_i = emb_i / emb_i.norm(dim=-1, keepdim=True)
-                probs = (100.0 * emb_i @ emb_t.T).softmax(dim=-1)
-            for (k, _), p in zip(ok, probs):
-                mauvais = float(p[nb:].sum())
-                pire = MAUVAIS[int(p[nb:].argmax())]
-                cache[k] = {"m": round(mauvais, 3), "q": pire if mauvais >= SEUIL else ""}
+            for (k, _), x in zip(ok, juge.mesurer([im for _, im in ok])):
+                x["r"] = score_modele(x)
+                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncra"}}
             if (i // 32) % 10 == 0:
                 print(f"  {min(i + 32, len(cles))}/{len(cles)} analysées ({int(time.time() - debut)} s)")
 
-def mauvaise(k):
-    v = cache.get(k)
-    return bool(v) and v["m"] >= SEUIL
 
-ecartees = sorted({k for k in titres if mauvaise(k)})
-print(f"{len(ecartees)} photos écartées sur {len(titres)}")
-for k in ecartees[:80]:
-    print(f"  ✗ {cache[k]['m']:.2f} {cache[k]['q']:<34} {titres[k][:90]}")
+def gardee(k):
+    if k in REFUS:
+        return False
+    v = cache.get(k)
+    if not v:  # pas encore jugée (temps écoulé) : gardée pour l'instant si le passage est incomplet
+        return incomplet
+    return verdict(v) == ""
+
+
+def beaute(k):
+    return cache.get(k, {}).get("b", 0)
+
+
+refus = [k for k in titres if k in cache and verdict(cache[k])]
+print(f"{len(refus)} photos écartées sur {len(titres)} ({sum(k in REFUS for k in titres)} refusées à la main)")
+for k in refus[:60]:
+    print(f"  ✗ {verdict(cache[k]):<32} b={cache[k]['b']:.1f} {titres[k][:80]}")
 
 if ESSAI:
     sys.exit(0)
 
-principales = galerie = mly = 0
+retirees = 0
 for r in randos:
-    gal = [g for g in (r.get("galerie") or []) if not mauvaise(cle_commons(g["url"]))]
-    galerie += len(r.get("galerie") or []) - len(gal)
-    if len(gal) > GALERIE_MAX:  # on garde des photos réparties sur tout le chemin
-        pas = len(gal) / GALERIE_MAX
-        gal = [gal[int(i * pas)] for i in range(GALERIE_MAX)]
-    if r.get("galerie") is not None:
-        r["galerie"] = gal
-    if r.get("photo") and mauvaise(cle_commons(r["photo"]["url"])):
-        principales += 1
-        if gal:  # la meilleure photo du chemin devient la photo principale
-            g = dict(gal[0])
-            g.pop("p", None)
-            r["photo"] = g
-            r["galerie"] = gal[1:]
-        else:
-            del r["photo"]
+    photos = [ph for ph in [r.get("photo")] + (r.get("galerie") or []) if ph and ph.get("url")]
+    gardees = [ph for ph in photos if gardee(cle(ph))]
+    retirees += len(photos) - len(gardees)
+    # Les plus belles d'abord, puis remises dans l'ordre du chemin (départ → arrivée)
+    gardees.sort(key=lambda ph: -beaute(cle(ph)))
+    gardees = gardees[: GALERIE_MAX + 1]
+    if gardees:
+        tete = dict(gardees[0])
+        r["photo"] = tete
+        r["galerie"] = sorted(gardees[1:], key=lambda ph: ph.get("p", 0.5))
+    else:
+        r.pop("photo", None)
+        if r.get("galerie") is not None:
+            r["galerie"] = []
     if r.get("mapillary"):
         avant = len(r["mapillary"])
-        r["mapillary"] = [m for m in r["mapillary"] if not mauvaise("mly:" + m["id"])]
-        mly += avant - len(r["mapillary"])
+        r["mapillary"] = [m for m in r["mapillary"] if gardee("mly:" + m["id"])]
+        retirees += avant - len(r["mapillary"])
 
 os.makedirs(os.path.dirname(CACHE), exist_ok=True)
 json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(randos, open(FICHIER, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-print(f"Retirées : {principales} principales, {galerie} de galerie, {mly} Mapillary")
+print(f"Retirées : {retirees} photos. Randos avec photo : {sum(1 for r in randos if r.get('photo'))}/{len(randos)}")
 if os.environ.get("GITHUB_OUTPUT"):
     with open(os.environ["GITHUB_OUTPUT"], "a") as f:
         f.write(f"incomplet={'oui' if incomplet else 'non'}\n")

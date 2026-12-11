@@ -1,0 +1,85 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-13106549",
+   "nom": "Circuit du Moulin de Binaou (196.11)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 34,
+   "depart": [
+    43.90553,
+    -1.26488
+   ]
+  },
+  {
+   "id": "dest-relation-7332915",
+   "nom": "Étang de Barthenègue depuis Bélus",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.6,
+   "altMax": 124,
+   "depart": [
+    43.59152,
+    -1.10773
+   ]
+  },
+  {
+   "id": "osm-8907990",
+   "nom": "Sentier de l'Adour (Landes)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 51.7,
+   "altMax": 45,
+   "terrain": 2,
+   "depart": [
+    43.7605,
+    -0.74875
+   ]
+  },
+  {
+   "id": "osm-19740021",
+   "nom": "Sentier Saveurs et Senteurs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.5,
+   "altMax": 25,
+   "depart": [
+    43.60567,
+    -1.36895
+   ]
+  },
+  {
+   "id": "osm-9507815",
+   "nom": "Voie de la Nive / Errobiko bidea",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 30.2,
+   "altMax": 303,
+   "depart": [
+    43.37212,
+    -1.40437
+   ]
+  },
+  {
+   "id": "osm-11145049",
+   "nom": "Voie Verte de l'Uhabia",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 74,
+   "depart": [
+    43.43148,
+    -1.597
+   ]
+  }
+ ]
+}

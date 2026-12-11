@@ -1,0 +1,60 @@
+{
+ "regles": 1,
+ "total": 4,
+ "randos": [
+  {
+   "id": "osm-3434729",
+   "nom": "Jubiläumsweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 71.8,
+   "altMax": 832,
+   "terrain": 1,
+   "depart": [
+    47.45945,
+    7.7422
+   ]
+  },
+  {
+   "id": "osm-12909842",
+   "nom": "ViaRhenana (60)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.6,
+   "altMax": 272,
+   "depart": [
+    47.55356,
+    7.79003
+   ]
+  },
+  {
+   "id": "osm-20058338",
+   "nom": "ViaSurprise - Etappe 5 (32)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.1,
+   "altMax": 778,
+   "depart": [
+    47.43385,
+    7.53062
+   ]
+  },
+  {
+   "id": "osm-20058350",
+   "nom": "ViaSurprise - Etappe 6 (32)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.1,
+   "altMax": 832,
+   "terrain": 1,
+   "depart": [
+    47.47653,
+    7.4901
+   ]
+  }
+ ]
+}

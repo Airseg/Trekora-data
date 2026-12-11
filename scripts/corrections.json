@@ -1,11 +1,15 @@
 {
-  "_aide": "Corrections manuelles appliquées à la fin de l'import. renommer : id -> nouveau début de nom (remplace la partie avant « depuis »). supprimer : doublons. surveiller : noms à suivre dans les logs (pourquoi une rando manque).",
+  "_aide": "Corrections manuelles appliquées à la fin de l'import. renommer : id -> nouveau début de nom (remplace la partie avant « depuis »). supprimer : doublons. surveiller : noms à suivre dans les logs (pourquoi une rando manque). garder : ids que le contrôle de fiabilité ne doit jamais écarter (vérifiés à la main).",
   "grenoble": {
     "renommer": {
       "dest-way-68497884": "Passerelle himalayenne du Drac (lac de Monteynard)",
       "dest-way-52890717": "Passerelle himalayenne de l'Ébron (lac de Monteynard)"
     },
-    "supprimer": ["dest-node-2357791193"],
-    "surveiller": ["Venon"]
+    "supprimer": [
+      "dest-node-2357791193"
+    ],
+    "surveiller": [
+      "Venon"
+    ]
   }
 }

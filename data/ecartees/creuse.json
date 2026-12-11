@@ -1,0 +1,696 @@
+{
+ "regles": 1,
+ "total": 53,
+ "randos": [
+  {
+   "id": "osm-190553",
+   "nom": "Balade Autour de Chaumeil",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.2,
+   "altMax": 889,
+   "depart": [
+    45.47715,
+    1.86162
+   ]
+  },
+  {
+   "id": "osm-11246435",
+   "nom": "Bertinet",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.9,
+   "altMax": 1090,
+   "depart": [
+    45.4691,
+    2.71867
+   ]
+  },
+  {
+   "id": "osm-13534886",
+   "nom": "Boucle du Loup",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 48.6,
+   "altMax": 686,
+   "depart": [
+    46.13053,
+    1.86968
+   ]
+  },
+  {
+   "id": "osm-15269738",
+   "nom": "Boucle Longue du Sancy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 1757,
+   "terrain": 1,
+   "depart": [
+    45.57229,
+    2.80867
+   ]
+  },
+  {
+   "id": "osm-11287356",
+   "nom": "Chemin de Cesar",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.5,
+   "altMax": 808,
+   "depart": [
+    45.81754,
+    2.41576
+   ]
+  },
+  {
+   "id": "osm-11277608",
+   "nom": "Croix de Milan",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 712,
+   "depart": [
+    45.93072,
+    2.64034
+   ]
+  },
+  {
+   "id": "dest-way-201956452",
+   "nom": "Étang de Coutéjoux depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13.5,
+   "altMax": 876,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-way-201956479",
+   "nom": "Étang de Gane Église depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.9,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-way-219431306",
+   "nom": "Étang de Vernières depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.2,
+   "altMax": 827,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-way-285263471",
+   "nom": "Étang du Barbadeix depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.2,
+   "altMax": 804,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-way-265459267",
+   "nom": "Étang du Try depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.6,
+   "altMax": 832,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11356429372",
+   "nom": "Grand Puy de Rouche depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.4,
+   "altMax": 835,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "osm-11287255",
+   "nom": "L'Étang Gasserot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.4,
+   "altMax": 742,
+   "depart": [
+    45.86713,
+    2.49171
+   ]
+  },
+  {
+   "id": "osm-11290175",
+   "nom": "La Renaudie",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 765,
+   "depart": [
+    45.50734,
+    2.52606
+   ]
+  },
+  {
+   "id": "osm-11277634",
+   "nom": "Les Étangs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.8,
+   "altMax": 711,
+   "depart": [
+    45.93069,
+    2.62346
+   ]
+  },
+  {
+   "id": "osm-11288219",
+   "nom": "Les Mines de la Guinguette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 765,
+   "depart": [
+    45.5586,
+    2.53475
+   ]
+  },
+  {
+   "id": "dest-node-11359945308",
+   "nom": "Puy Cassin depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.9,
+   "altMax": 882,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11403369741",
+   "nom": "Puy d'en bas depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.7,
+   "altMax": 882,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11359945282",
+   "nom": "Puy de Chameau depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13.8,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11359945323",
+   "nom": "Puy de Font Rouge depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.2,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11389644113",
+   "nom": "Puy de Geniest depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.5,
+   "altMax": 846,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11403386875",
+   "nom": "Puy de l'Aussine depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.2,
+   "altMax": 817,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-1777734572",
+   "nom": "Puy de la borde depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.2,
+   "altMax": 869,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11389644115",
+   "nom": "Puy de la Côte depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.2,
+   "altMax": 904,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11389644126",
+   "nom": "Puy de la Croix Louis depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.5,
+   "altMax": 887,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11389644137",
+   "nom": "Puy de la Fagitière depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.4,
+   "altMax": 884,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11403363624",
+   "nom": "Puy de la Lizière depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.3,
+   "altMax": 853,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11403386872",
+   "nom": "Puy de la Salle depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.1,
+   "altMax": 884,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11403369733",
+   "nom": "Puy de Liomareix depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.6,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11403364558",
+   "nom": "Puy de Sagnassoux depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.8,
+   "altMax": 865,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11359800367",
+   "nom": "Puy des Ahuliers depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.1,
+   "altMax": 885,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407251152",
+   "nom": "Puy des Bourdayas depuis Féniers",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.8,
+   "altMax": 892,
+   "depart": [
+    45.74786,
+    2.13456
+   ]
+  },
+  {
+   "id": "dest-node-11407251154",
+   "nom": "Puy des Charreaux depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.9,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407251156",
+   "nom": "Puy des Chassagnoux depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.9,
+   "altMax": 884,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407251158",
+   "nom": "Puy des Chaumillons depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.2,
+   "altMax": 884,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407308471",
+   "nom": "Puy des Geniettes depuis Féniers",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13.6,
+   "altMax": 892,
+   "depart": [
+    45.74786,
+    2.13456
+   ]
+  },
+  {
+   "id": "dest-node-11407308474",
+   "nom": "Puy des Gouttes depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.4,
+   "altMax": 835,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11407308253",
+   "nom": "Puy des Pattes depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.7,
+   "altMax": 843,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11407308256",
+   "nom": "Puy des Potences depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.5,
+   "altMax": 883,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407308263",
+   "nom": "Puy des Trois Fontaines depuis Féniers",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.7,
+   "altMax": 892,
+   "depart": [
+    45.74786,
+    2.13456
+   ]
+  },
+  {
+   "id": "dest-node-11407322175",
+   "nom": "Puy du Beauregard depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.7,
+   "altMax": 902,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342792",
+   "nom": "Puy du Bois du Suc depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.9,
+   "altMax": 867,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11407342793",
+   "nom": "Puy du Bouquinet depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.2,
+   "altMax": 885,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342795",
+   "nom": "Puy du Boutignon depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.5,
+   "altMax": 874,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342798",
+   "nom": "Puy du Breuil depuis Linard",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.3,
+   "altMax": 866,
+   "depart": [
+    45.79267,
+    2.1782
+   ]
+  },
+  {
+   "id": "dest-node-11407342803",
+   "nom": "Puy du Coudert depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 18.7,
+   "altMax": 851,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11407342808",
+   "nom": "Puy du Gardonnet depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.9,
+   "altMax": 869,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11407342815",
+   "nom": "Puy du Gué depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.7,
+   "altMax": 895,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342838",
+   "nom": "Puy du Planaud depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.7,
+   "altMax": 884,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342846",
+   "nom": "Puy du Truguet depuis La Courtine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.5,
+   "altMax": 882,
+   "depart": [
+    45.70606,
+    2.25872
+   ]
+  },
+  {
+   "id": "dest-node-11407342847",
+   "nom": "Puy du Try depuis Magnat-l'Étrange",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.4,
+   "altMax": 844,
+   "depart": [
+    45.79452,
+    2.27965
+   ]
+  },
+  {
+   "id": "dest-node-11407613159",
+   "nom": "Puy Quarte depuis Féniers",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.3,
+   "altMax": 892,
+   "depart": [
+    45.74786,
+    2.13456
+   ]
+  },
+  {
+   "id": "osm-11290164",
+   "nom": "Saint-Jean-du-Desert",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.2,
+   "altMax": 788,
+   "depart": [
+    45.58342,
+    2.47403
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "regles": 1,
+ "total": 10,
+ "randos": [
+  {
+   "id": "osm-20587946",
+   "nom": "Boucle de la Forêt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.5,
+   "altMax": 238,
+   "depart": [
+    44.72396,
+    0.93148
+   ]
+  },
+  {
+   "id": "osm-10087962",
+   "nom": "Boucle de Thénac",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 182,
+   "depart": [
+    44.75019,
+    0.34138
+   ]
+  },
+  {
+   "id": "osm-8305946",
+   "nom": "De Mézin à Villeneuve-de-Mézin, sur la route de Compostelle 16.6 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.7,
+   "altMax": 157,
+   "depart": [
+    44.05456,
+    0.25654
+   ]
+  },
+  {
+   "id": "osm-6979478",
+   "nom": "Le Mas-d'Agenais - Les princes des sous-bois en forêt du Mas (Variante) - 5.4 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7,
+   "altMax": 84,
+   "depart": [
+    44.40238,
+    0.18587
+   ]
+  },
+  {
+   "id": "osm-6943179",
+   "nom": "Massels, découverte de deux églises classées - 8,8km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.7,
+   "altMax": 213,
+   "depart": [
+    44.30734,
+    0.85834
+   ]
+  },
+  {
+   "id": "osm-6940568",
+   "nom": "Nouaillac, randonnée bucolique dans le Villeneuvois - 11.4 km",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.7,
+   "altMax": 210,
+   "depart": [
+    44.34786,
+    0.67677
+   ]
+  },
+  {
+   "id": "osm-6940633",
+   "nom": "Nouaillac, randonnée sur le plateau du Castella et de Sembas - 12km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.8,
+   "altMax": 221,
+   "depart": [
+    44.34092,
+    0.67995
+   ]
+  },
+  {
+   "id": "osm-9173043",
+   "nom": "Pujols - Vallée de la Mail - 10.5",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.4,
+   "altMax": 194,
+   "depart": [
+    44.38552,
+    0.68698
+   ]
+  },
+  {
+   "id": "osm-6940104",
+   "nom": "Saint-Antoine-de-Ficalba, autour du Pech de l’Estelle - 5.3 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 216,
+   "depart": [
+    44.33541,
+    0.71851
+   ]
+  },
+  {
+   "id": "osm-10832143",
+   "nom": "Ségalas, la balade familiale du Grand Champ",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.3,
+   "altMax": 136,
+   "depart": [
+    44.58713,
+    0.53117
+   ]
+  }
+ ]
+}

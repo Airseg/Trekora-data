@@ -1,0 +1,97 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-12278140",
+   "nom": "Circuit de la Croix Camonin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 20.1,
+   "altMax": 341,
+   "depart": [
+    48.89576,
+    5.43718
+   ]
+  },
+  {
+   "id": "osm-12278562",
+   "nom": "Circuit de Marcaulieu",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.4,
+   "altMax": 350,
+   "depart": [
+    48.93588,
+    5.43915
+   ]
+  },
+  {
+   "id": "osm-2343354",
+   "nom": "Circuit des Étangs d'Outines",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.1,
+   "altMax": 144,
+   "depart": [
+    48.56972,
+    4.70118
+   ]
+  },
+  {
+   "id": "osm-12277548",
+   "nom": "Circuit des Trois Fontaines",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.1,
+   "altMax": 355,
+   "depart": [
+    48.93053,
+    5.43935
+   ]
+  },
+  {
+   "id": "osm-12221622",
+   "nom": "Circuit du Louvent",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.2,
+   "altMax": 345,
+   "depart": [
+    48.92166,
+    5.38713
+   ]
+  },
+  {
+   "id": "osm-10154912",
+   "nom": "Court circuit",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 333,
+   "depart": [
+    48.92766,
+    5.38962
+   ]
+  },
+  {
+   "id": "osm-21070130",
+   "nom": "Entre Lac et Rivière (17)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.6,
+   "altMax": 143,
+   "depart": [
+    48.60729,
+    4.77355
+   ]
+  }
+ ]
+}

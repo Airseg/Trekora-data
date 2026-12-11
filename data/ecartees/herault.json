@@ -1,0 +1,291 @@
+{
+ "regles": 1,
+ "total": 21,
+ "randos": [
+  {
+   "id": "osm-13190883",
+   "nom": "Boucle de l'Espinouse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 66,
+   "altMax": 1120,
+   "terrain": 3,
+   "depart": [
+    43.60541,
+    2.8004
+   ]
+  },
+  {
+   "id": "osm-13811185",
+   "nom": "Cabrerolles La Coquillade",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 701,
+   "terrain": 1,
+   "depart": [
+    43.55784,
+    3.11413
+   ]
+  },
+  {
+   "id": "osm-6424810",
+   "nom": "Corniches de Lauroux (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 774,
+   "terrain": 3,
+   "depart": [
+    43.78544,
+    3.26561
+   ]
+  },
+  {
+   "id": "osm-12449509",
+   "nom": "De Malvies (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.4,
+   "altMax": 628,
+   "depart": [
+    43.53383,
+    2.93309
+   ]
+  },
+  {
+   "id": "osm-13183173",
+   "nom": "Du Prieuré au Castellas d’Olargues le Vieux",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.6,
+   "altMax": 420,
+   "terrain": 1,
+   "depart": [
+    43.56928,
+    2.93396
+   ]
+  },
+  {
+   "id": "osm-12552804",
+   "nom": "L'Arboretum de l'Espaze Variante (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 628,
+   "depart": [
+    43.70228,
+    3.09149
+   ]
+  },
+  {
+   "id": "osm-13804033",
+   "nom": "L'Esquirol",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 18.2,
+   "altMax": 496,
+   "terrain": 1,
+   "depart": [
+    43.5203,
+    3.01697
+   ]
+  },
+  {
+   "id": "osm-12548469",
+   "nom": "La Croix des Baussels (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 460,
+   "terrain": 1,
+   "depart": [
+    43.60186,
+    3.06944
+   ]
+  },
+  {
+   "id": "osm-12449963",
+   "nom": "Le Bois Des Eucalyptus (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 155,
+   "depart": [
+    43.46213,
+    3.01924
+   ]
+  },
+  {
+   "id": "osm-12552734",
+   "nom": "Le Devois (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 1020,
+   "terrain": 1,
+   "depart": [
+    43.69326,
+    3.07775
+   ]
+  },
+  {
+   "id": "osm-12440994",
+   "nom": "Le Sommet du Caroux (PR)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 1090,
+   "terrain": 2,
+   "depart": [
+    43.60597,
+    2.98221
+   ]
+  },
+  {
+   "id": "osm-12450100",
+   "nom": "Le Tour Du Lac De Vesoles (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 1011,
+   "terrain": 1,
+   "depart": [
+    43.55721,
+    2.78847
+   ]
+  },
+  {
+   "id": "osm-12443644",
+   "nom": "Les Gorges de Colombieres (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.2,
+   "altMax": 845,
+   "terrain": 2,
+   "depart": [
+    43.59771,
+    3.00763
+   ]
+  },
+  {
+   "id": "osm-12548383",
+   "nom": "Notre Dame de Capimont (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.1,
+   "altMax": 385,
+   "depart": [
+    43.59439,
+    3.10188
+   ]
+  },
+  {
+   "id": "osm-13427965",
+   "nom": "Notre Dame de Nazareth (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.5,
+   "altMax": 252,
+   "depart": [
+    43.4181,
+    2.92808
+   ]
+  },
+  {
+   "id": "osm-12845682",
+   "nom": "Notre Dame de Parlatges (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.5,
+   "altMax": 795,
+   "depart": [
+    43.79067,
+    3.45564
+   ]
+  },
+  {
+   "id": "osm-12558299",
+   "nom": "Peyre Martine (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16,
+   "altMax": 777,
+   "terrain": 2,
+   "depart": [
+    43.8031,
+    3.60503
+   ]
+  },
+  {
+   "id": "osm-17597098",
+   "nom": "Randonnue Rouge",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 376,
+   "depart": [
+    43.66939,
+    3.31868
+   ]
+  },
+  {
+   "id": "osm-13487575",
+   "nom": "Raouta Saoumas",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 353,
+   "depart": [
+    43.51264,
+    3.09024
+   ]
+  },
+  {
+   "id": "osm-14063725",
+   "nom": "Sentier de découverte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 523,
+   "depart": [
+    43.42549,
+    2.84207
+   ]
+  },
+  {
+   "id": "osm-12835286",
+   "nom": "Vissou se raconte (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 479,
+   "depart": [
+    43.59733,
+    3.35192
+   ]
+  }
+ ]
+}

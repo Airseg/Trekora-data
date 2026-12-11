@@ -1,0 +1,98 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-3154095",
+   "nom": "d'Ambert au Monestier",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12,
+   "altMax": 949,
+   "depart": [
+    45.55075,
+    3.73937
+   ]
+  },
+  {
+   "id": "osm-14569196",
+   "nom": "La Ronde Essertinoise",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.6,
+   "altMax": 586,
+   "depart": [
+    45.7541,
+    4.34443
+   ]
+  },
+  {
+   "id": "osm-11201961",
+   "nom": "La Vallee du Fossat - Les Rocher de la Pause",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 1530,
+   "depart": [
+    45.63531,
+    3.79607
+   ]
+  },
+  {
+   "id": "osm-11315953",
+   "nom": "Le Puy d'Oscot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 881,
+   "depart": [
+    45.8505,
+    3.62461
+   ]
+  },
+  {
+   "id": "osm-11316148",
+   "nom": "Le Puy de Montoncel",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 1287,
+   "terrain": 2,
+   "depart": [
+    45.93558,
+    3.68977
+   ]
+  },
+  {
+   "id": "osm-18153588",
+   "nom": "Montée à Pierre-sur-Haute",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.6,
+   "altMax": 1609,
+   "depart": [
+    45.6317,
+    3.82551
+   ]
+  },
+  {
+   "id": "osm-18161892",
+   "nom": "Tour de Pays en Livradois-Forez",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 117.8,
+   "altMax": 1609,
+   "depart": [
+    45.54928,
+    3.73536
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "regles": 1,
+ "total": 8,
+ "randos": [
+  {
+   "id": "dest-node-5407909418",
+   "nom": "Calatoja",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4.2,
+   "altMax": 801,
+   "terrain": 5,
+   "depart": [
+    41.96275,
+    9.2596
+   ]
+  },
+  {
+   "id": "dest-node-309412990",
+   "nom": "Cima a i Mori depuis Castiglione",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.1,
+   "altMax": 2180,
+   "terrain": 5,
+   "depart": [
+    42.4183,
+    9.12751
+   ]
+  },
+  {
+   "id": "osm-13828482",
+   "nom": "Grande boucle de l'Oriente (BL)",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 19,
+   "altMax": 2106,
+   "terrain": 6,
+   "depart": [
+    42.07749,
+    9.14737
+   ]
+  },
+  {
+   "id": "osm-13825073",
+   "nom": "Grande boucle de la cascade d'Undella (FI)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.1,
+   "altMax": 1199,
+   "terrain": 2,
+   "depart": [
+    41.95406,
+    9.25301
+   ]
+  },
+  {
+   "id": "osm-2831208",
+   "nom": "Mare à Mare Nord Principal",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 93.8,
+   "altMax": 1592,
+   "terrain": 2,
+   "depart": [
+    42.37489,
+    9.52997
+   ]
+  },
+  {
+   "id": "osm-12440558",
+   "nom": "Mare è Monti Livantinu",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 81.9,
+   "altMax": 951,
+   "terrain": 2,
+   "depart": [
+    41.86445,
+    9.39561
+   ]
+  },
+  {
+   "id": "dest-node-5911761092",
+   "nom": "Punta dell'Oriente depuis Bergeries de Traggette",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 7.3,
+   "altMax": 2112,
+   "terrain": 6,
+   "depart": [
+    42.07774,
+    9.14738
+   ]
+  },
+  {
+   "id": "dest-node-488540558",
+   "nom": "Punta della Cappella depuis Col de Verde",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.1,
+   "altMax": 2041,
+   "terrain": 5,
+   "depart": [
+    42.02831,
+    9.19452
+   ]
+  }
+ ]
+}

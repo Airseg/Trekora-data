@@ -1,0 +1,47 @@
+{
+ "regles": 1,
+ "total": 3,
+ "randos": [
+  {
+   "id": "osm-15096203",
+   "nom": "Boucle des Fiefs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 64.3,
+   "altMax": 276,
+   "depart": [
+    46.7388,
+    -0.84511
+   ]
+  },
+  {
+   "id": "osm-15095820",
+   "nom": "Boucle des Puys",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 57.7,
+   "altMax": 285,
+   "depart": [
+    46.78213,
+    -0.83819
+   ]
+  },
+  {
+   "id": "osm-6233429",
+   "nom": "Les Six Fontaines",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.5,
+   "altMax": 166,
+   "terrain": 2,
+   "depart": [
+    46.34236,
+    -0.14895
+   ]
+  }
+ ]
+}

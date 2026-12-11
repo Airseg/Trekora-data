@@ -1,0 +1,84 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-13549425",
+   "nom": "Boucle de l'Eau",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 77,
+   "altMax": 628,
+   "depart": [
+    46.17673,
+    1.8665
+   ]
+  },
+  {
+   "id": "osm-19666990",
+   "nom": "Boucle des Trois Ecluses",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.8,
+   "altMax": 181,
+   "depart": [
+    46.73423,
+    2.62427
+   ]
+  },
+  {
+   "id": "osm-13534886",
+   "nom": "Boucle du Loup",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 48.6,
+   "altMax": 686,
+   "depart": [
+    46.13053,
+    1.86968
+   ]
+  },
+  {
+   "id": "osm-19660231",
+   "nom": "Boucle entre Forteresse et Canal",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.8,
+   "altMax": 171,
+   "depart": [
+    46.73429,
+    2.48624
+   ]
+  },
+  {
+   "id": "osm-19590092",
+   "nom": "Les Rives de l'Arnon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.8,
+   "altMax": 279,
+   "depart": [
+    46.54761,
+    2.34719
+   ]
+  },
+  {
+   "id": "osm-19650408",
+   "nom": "Les Sources",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.9,
+   "altMax": 212,
+   "depart": [
+    46.68734,
+    2.47853
+   ]
+  }
+ ]
+}

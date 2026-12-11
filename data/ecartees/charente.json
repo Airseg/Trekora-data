@@ -1,0 +1,19 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-9938172",
+   "nom": "Sentier de l'Aubépine",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.8,
+   "altMax": 289,
+   "depart": [
+    45.77139,
+    0.95765
+   ]
+  }
+ ]
+}

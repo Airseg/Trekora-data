@@ -1,0 +1,566 @@
+{
+ "regles": 1,
+ "total": 42,
+ "randos": [
+  {
+   "id": "osm-14351032",
+   "nom": "Abzweig Jagdschlössle - Korker Wald",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 136,
+   "depart": [
+    48.5999,
+    7.91462
+   ]
+  },
+  {
+   "id": "osm-11141098",
+   "nom": "Achertäler Heimatpfad",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 76.9,
+   "altMax": 1157,
+   "terrain": 3,
+   "depart": [
+    48.62807,
+    8.0705
+   ]
+  },
+  {
+   "id": "osm-8062102",
+   "nom": "Altdorfer Hütte - Götzenhalde",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 487,
+   "depart": [
+    48.2631,
+    7.88183
+   ]
+  },
+  {
+   "id": "osm-10070772",
+   "nom": "Äußerer Rundweg",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 135,
+   "depart": [
+    48.65876,
+    7.90639
+   ]
+  },
+  {
+   "id": "osm-15091325",
+   "nom": "Autour du Château",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 648,
+   "terrain": 1,
+   "depart": [
+    48.30015,
+    7.32079
+   ]
+  },
+  {
+   "id": "osm-8331690",
+   "nom": "Beim Kreuzstein - Ettenheimer Hütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 493,
+   "depart": [
+    48.26977,
+    7.92166
+   ]
+  },
+  {
+   "id": "osm-13300235",
+   "nom": "Brudertal-Eck - Rauhhörnle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 417,
+   "depart": [
+    48.36212,
+    7.93005
+   ]
+  },
+  {
+   "id": "osm-8047502",
+   "nom": "Buchgraben - Untere Rennweghütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 388,
+   "depart": [
+    48.29227,
+    7.88337
+   ]
+  },
+  {
+   "id": "osm-3336999",
+   "nom": "Bühler Kolpingweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.9,
+   "altMax": 152,
+   "depart": [
+    48.69178,
+    8.1454
+   ]
+  },
+  {
+   "id": "osm-16446975",
+   "nom": "Chemin des Italiens",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.3,
+   "altMax": 337,
+   "depart": [
+    48.77331,
+    7.30785
+   ]
+  },
+  {
+   "id": "osm-9607873",
+   "nom": "Circuit de la Forêt des Dames",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 405,
+   "depart": [
+    48.78208,
+    7.33106
+   ]
+  },
+  {
+   "id": "osm-15574690",
+   "nom": "Circuit de la Montagne des Singes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.3,
+   "altMax": 531,
+   "terrain": 2,
+   "depart": [
+    48.2707,
+    7.38401
+   ]
+  },
+  {
+   "id": "osm-15061664",
+   "nom": "Circuit de Mollenbach",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.2,
+   "altMax": 442,
+   "depart": [
+    48.27085,
+    7.28125
+   ]
+  },
+  {
+   "id": "osm-18701045",
+   "nom": "Circuit des bornes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 173,
+   "depart": [
+    48.52804,
+    7.52978
+   ]
+  },
+  {
+   "id": "osm-15574681",
+   "nom": "Circuit du col du Rotenberg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 464,
+   "depart": [
+    48.26848,
+    7.37444
+   ]
+  },
+  {
+   "id": "osm-4766456",
+   "nom": "Circuit Pédestre de la Lutter",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.3,
+   "altMax": 159,
+   "depart": [
+    48.36582,
+    7.62178
+   ]
+  },
+  {
+   "id": "osm-15061602",
+   "nom": "Circuit Schweinsbach",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.3,
+   "altMax": 472,
+   "depart": [
+    48.27001,
+    7.27843
+   ]
+  },
+  {
+   "id": "osm-15727795",
+   "nom": "Circuit Ungersberg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 901,
+   "terrain": 1,
+   "depart": [
+    48.36366,
+    7.34946
+   ]
+  },
+  {
+   "id": "osm-11043670",
+   "nom": "Erlebnis-Rundweg Obersasbach",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.5,
+   "altMax": 312,
+   "depart": [
+    48.6285,
+    8.10328
+   ]
+  },
+  {
+   "id": "osm-13942840",
+   "nom": "Ettenheimer Hütte - Schwiebögle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 505,
+   "depart": [
+    48.25399,
+    7.913
+   ]
+  },
+  {
+   "id": "osm-16086012",
+   "nom": "Grande boucle",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7,
+   "altMax": 729,
+   "depart": [
+    48.40388,
+    7.31282
+   ]
+  },
+  {
+   "id": "osm-12148047",
+   "nom": "Heilklima-Wandern 4 (4)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.1,
+   "altMax": 838,
+   "depart": [
+    48.61,
+    8.16043
+   ]
+  },
+  {
+   "id": "osm-8062103",
+   "nom": "Helgenstöckle - Lautenbach",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 480,
+   "terrain": 1,
+   "depart": [
+    48.26228,
+    7.88328
+   ]
+  },
+  {
+   "id": "osm-8064309",
+   "nom": "Helgenstöckle - Schmalzgrüble Bühl",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 517,
+   "depart": [
+    48.26228,
+    7.88328
+   ]
+  },
+  {
+   "id": "osm-8419317",
+   "nom": "Lautenbach - Schmalzgrüble Bühl",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 514,
+   "depart": [
+    48.25323,
+    7.88322
+   ]
+  },
+  {
+   "id": "osm-12600854",
+   "nom": "Le circuit du patrimoine de Thanvillé",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.2,
+   "altMax": 263,
+   "terrain": 1,
+   "depart": [
+    48.32184,
+    7.34899
+   ]
+  },
+  {
+   "id": "osm-18482686",
+   "nom": "Le Tour du Val d'Argent (N°19)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 985,
+   "depart": [
+    48.30326,
+    7.23025
+   ]
+  },
+  {
+   "id": "osm-15077276",
+   "nom": "Les sites remarquables",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.6,
+   "altMax": 854,
+   "terrain": 1,
+   "depart": [
+    48.29647,
+    7.28227
+   ]
+  },
+  {
+   "id": "osm-338579",
+   "nom": "Ortenauer Weinpfad",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 88.1,
+   "altMax": 382,
+   "terrain": 1,
+   "depart": [
+    48.75345,
+    8.25253
+   ]
+  },
+  {
+   "id": "osm-3296967",
+   "nom": "Parcours Sportif du Neuhof",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.4,
+   "altMax": 143,
+   "depart": [
+    48.52923,
+    7.77392
+   ]
+  },
+  {
+   "id": "osm-16648141",
+   "nom": "Petit Circuit des Bornes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 466,
+   "depart": [
+    48.70988,
+    7.26623
+   ]
+  },
+  {
+   "id": "dest-way-39187880",
+   "nom": "Privat-See depuis Schiftung",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.6,
+   "altMax": 125,
+   "depart": [
+    48.76102,
+    8.1112
+   ]
+  },
+  {
+   "id": "osm-11785639",
+   "nom": "Promenade circulaire - Ottrott",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 400,
+   "terrain": 1,
+   "depart": [
+    48.45443,
+    7.41167
+   ]
+  },
+  {
+   "id": "osm-1507232",
+   "nom": "Rheinaueweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 68.1,
+   "altMax": 180,
+   "terrain": 1,
+   "depart": [
+    48.14802,
+    7.60126
+   ]
+  },
+  {
+   "id": "osm-1267928",
+   "nom": "Schwarzwald-Schönbuch-Weg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.2,
+   "altMax": 883,
+   "terrain": 2,
+   "depart": [
+    48.69697,
+    8.12981
+   ]
+  },
+  {
+   "id": "osm-2913666",
+   "nom": "Sentier de l'Ill",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 105,
+   "altMax": 181,
+   "depart": [
+    48.14481,
+    7.41355
+   ]
+  },
+  {
+   "id": "osm-15797276",
+   "nom": "Sentier des 3 rochers",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.4,
+   "altMax": 370,
+   "depart": [
+    48.85426,
+    7.31921
+   ]
+  },
+  {
+   "id": "osm-14969968",
+   "nom": "Sentier du Langensand",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.8,
+   "altMax": 147,
+   "depart": [
+    48.47018,
+    7.72605
+   ]
+  },
+  {
+   "id": "osm-3083683",
+   "nom": "Sentier Ligne Maginot (LM)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 97.7,
+   "altMax": 472,
+   "terrain": 1,
+   "depart": [
+    49.05104,
+    7.42427
+   ]
+  },
+  {
+   "id": "osm-8726480",
+   "nom": "Soucht et ses abords n°2",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.4,
+   "altMax": 370,
+   "depart": [
+    48.9517,
+    7.32056
+   ]
+  },
+  {
+   "id": "osm-15013826",
+   "nom": "Tour de La Vancelle",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.3,
+   "altMax": 552,
+   "depart": [
+    48.29228,
+    7.29691
+   ]
+  },
+  {
+   "id": "osm-17874820",
+   "nom": "Tour du Pays de la Zorn",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 61.8,
+   "altMax": 297,
+   "depart": [
+    48.77646,
+    7.59657
+   ]
+  }
+ ]
+}

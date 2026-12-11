@@ -1,0 +1,441 @@
+{
+ "regles": 1,
+ "total": 33,
+ "randos": [
+  {
+   "id": "osm-10329173",
+   "nom": "Boucle de la Colline",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.1,
+   "altMax": 384,
+   "depart": [
+    48.86139,
+    6.12133
+   ]
+  },
+  {
+   "id": "osm-15531410",
+   "nom": "Boucle des Airs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 287,
+   "terrain": 1,
+   "depart": [
+    48.85617,
+    6.05903
+   ]
+  },
+  {
+   "id": "osm-15796963",
+   "nom": "Boucle Sainte Marie",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.3,
+   "altMax": 376,
+   "depart": [
+    48.95944,
+    5.99906
+   ]
+  },
+  {
+   "id": "osm-16886752",
+   "nom": "Circuit D1",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.4,
+   "altMax": 403,
+   "depart": [
+    48.63515,
+    6.04757
+   ]
+  },
+  {
+   "id": "osm-10632291",
+   "nom": "Circuit de Bellefontaine - général ouest",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 6.2,
+   "altMax": 344,
+   "depart": [
+    48.721,
+    6.14258
+   ]
+  },
+  {
+   "id": "osm-13190019",
+   "nom": "Circuit de la Banasse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 317,
+   "terrain": 1,
+   "depart": [
+    48.45627,
+    6.28936
+   ]
+  },
+  {
+   "id": "osm-12371655",
+   "nom": "Circuit de la Poudrière",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.2,
+   "altMax": 332,
+   "depart": [
+    48.65907,
+    5.97733
+   ]
+  },
+  {
+   "id": "osm-12364734",
+   "nom": "Circuit des 4 Bans",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 431,
+   "depart": [
+    48.56185,
+    5.78343
+   ]
+  },
+  {
+   "id": "osm-7193385",
+   "nom": "Circuit des Sources",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 333,
+   "depart": [
+    48.61278,
+    6.02234
+   ]
+  },
+  {
+   "id": "osm-16919840",
+   "nom": "Circuit des Trois Vierges",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.5,
+   "altMax": 320,
+   "depart": [
+    48.62693,
+    6.35126
+   ]
+  },
+  {
+   "id": "osm-8294728",
+   "nom": "Circuit des Tunnels",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19,
+   "altMax": 380,
+   "depart": [
+    48.68,
+    5.76223
+   ]
+  },
+  {
+   "id": "osm-16887876",
+   "nom": "Circuit des Vergers",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.6,
+   "altMax": 313,
+   "depart": [
+    48.60068,
+    6.26915
+   ]
+  },
+  {
+   "id": "osm-5118978",
+   "nom": "Circuit du Bois de Feys",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.1,
+   "altMax": 444,
+   "depart": [
+    48.58553,
+    5.99457
+   ]
+  },
+  {
+   "id": "osm-2091017",
+   "nom": "Circuit du Bois Gaillard",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.7,
+   "altMax": 251,
+   "depart": [
+    48.65129,
+    5.9066
+   ]
+  },
+  {
+   "id": "osm-10852845",
+   "nom": "Circuit du Brénon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.3,
+   "altMax": 482,
+   "depart": [
+    48.39131,
+    5.97871
+   ]
+  },
+  {
+   "id": "osm-15926913",
+   "nom": "Circuit du Buzion",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 396,
+   "depart": [
+    48.82255,
+    6.18073
+   ]
+  },
+  {
+   "id": "osm-3319412",
+   "nom": "Circuit du Luxembourg",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 15.6,
+   "altMax": 330,
+   "depart": [
+    48.66922,
+    5.90666
+   ]
+  },
+  {
+   "id": "osm-2830399",
+   "nom": "Circuit du Noirval",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.1,
+   "altMax": 344,
+   "depart": [
+    48.72976,
+    6.16028
+   ]
+  },
+  {
+   "id": "osm-11180342",
+   "nom": "Circuit G : Circuit principal",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 360,
+   "depart": [
+    48.7268,
+    6.10538
+   ]
+  },
+  {
+   "id": "osm-11377245",
+   "nom": "Circuit L : Circuit principal (L)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 399,
+   "depart": [
+    48.76829,
+    6.18741
+   ]
+  },
+  {
+   "id": "osm-11377244",
+   "nom": "Circuit L : Variant Faulx (L)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 399,
+   "depart": [
+    48.77707,
+    6.22602
+   ]
+  },
+  {
+   "id": "osm-11377246",
+   "nom": "Circuit L : Variante Étang de Chavenois (L)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5,
+   "altMax": 399,
+   "depart": [
+    48.77707,
+    6.22602
+   ]
+  },
+  {
+   "id": "osm-15527582",
+   "nom": "Circuit Lebocq",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 373,
+   "depart": [
+    48.91949,
+    6.00288
+   ]
+  },
+  {
+   "id": "osm-16891935",
+   "nom": "Circuit Pasteur",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 321,
+   "depart": [
+    48.46985,
+    6.16763
+   ]
+  },
+  {
+   "id": "osm-10572857",
+   "nom": "Fléville-devant-Nancy et son château (5)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.8,
+   "altMax": 277,
+   "depart": [
+    48.62081,
+    6.20771
+   ]
+  },
+  {
+   "id": "osm-13414270",
+   "nom": "Grande boucle villageoise",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14,
+   "altMax": 285,
+   "terrain": 1,
+   "depart": [
+    48.74459,
+    6.06506
+   ]
+  },
+  {
+   "id": "osm-15716316",
+   "nom": "Liaison Griscourt - Jezaville",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 305,
+   "depart": [
+    48.8459,
+    6.00359
+   ]
+  },
+  {
+   "id": "osm-12465966",
+   "nom": "Meine Cœur de Vert",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.3,
+   "altMax": 431,
+   "depart": [
+    48.57949,
+    5.78449
+   ]
+  },
+  {
+   "id": "osm-18101932",
+   "nom": "Pompey, de la fonte à l'acier",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.9,
+   "altMax": 206,
+   "depart": [
+    48.77269,
+    6.13243
+   ]
+  },
+  {
+   "id": "osm-10776753",
+   "nom": "Promenade de la coulée verte",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.9,
+   "altMax": 275,
+   "depart": [
+    48.66812,
+    6.14815
+   ]
+  },
+  {
+   "id": "osm-19681363",
+   "nom": "Sentier aux Quatre-Vents (19)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.9,
+   "altMax": 342,
+   "depart": [
+    48.68926,
+    6.13468
+   ]
+  },
+  {
+   "id": "osm-7719809",
+   "nom": "Sentier de découverte de la vallée du Terrouin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.1,
+   "altMax": 244,
+   "terrain": 1,
+   "depart": [
+    48.74356,
+    5.99349
+   ]
+  },
+  {
+   "id": "osm-16159821",
+   "nom": "Vandœuvre Villers verdure (16)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8,
+   "altMax": 293,
+   "depart": [
+    48.67226,
+    6.17255
+   ]
+  }
+ ]
+}

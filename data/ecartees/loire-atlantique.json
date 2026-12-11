@@ -1,0 +1,232 @@
+{
+ "regles": 1,
+ "total": 17,
+ "randos": [
+  {
+   "id": "osm-15084841",
+   "nom": "Boucle des Collines",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 83.8,
+   "altMax": 275,
+   "depart": [
+    46.85407,
+    -1.11429
+   ]
+  },
+  {
+   "id": "osm-15073726",
+   "nom": "Boucle du Bocage",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 141.3,
+   "altMax": 243,
+   "terrain": 1,
+   "depart": [
+    46.97775,
+    -1.31433
+   ]
+  },
+  {
+   "id": "osm-12805988",
+   "nom": "Boucle du Vignoble",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 91.5,
+   "altMax": 72,
+   "terrain": 1,
+   "depart": [
+    47.14497,
+    -1.40998
+   ]
+  },
+  {
+   "id": "osm-3159054",
+   "nom": "Circuit de Breil",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.5,
+   "altMax": 72,
+   "depart": [
+    47.26825,
+    -1.67142
+   ]
+  },
+  {
+   "id": "osm-20181501",
+   "nom": "De l’Étang ruiné au chemin de Tiffauges",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 18.7,
+   "altMax": 127,
+   "depart": [
+    47.06755,
+    -0.9384
+   ]
+  },
+  {
+   "id": "osm-20988939",
+   "nom": "Des coteaux à la Loire",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 3,
+   "altMax": 39,
+   "depart": [
+    47.19525,
+    -1.67515
+   ]
+  },
+  {
+   "id": "osm-6401401",
+   "nom": "Entre Bourg et Maine",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.7,
+   "altMax": 47,
+   "depart": [
+    47.07519,
+    -1.39725
+   ]
+  },
+  {
+   "id": "osm-14535437",
+   "nom": "Entre Terres et Vignes (35)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.9,
+   "altMax": 56,
+   "depart": [
+    47.08557,
+    -1.33014
+   ]
+  },
+  {
+   "id": "osm-7375191",
+   "nom": "Le Bois Joly",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.2,
+   "altMax": 59,
+   "depart": [
+    47.1274,
+    -1.41485
+   ]
+  },
+  {
+   "id": "osm-8186441",
+   "nom": "Le Bord de la Loire",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.1,
+   "altMax": 13,
+   "depart": [
+    47.19328,
+    -1.57095
+   ]
+  },
+  {
+   "id": "osm-20989100",
+   "nom": "Les Iles d'Indre",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 15.9,
+   "altMax": 27,
+   "depart": [
+    47.19525,
+    -1.67515
+   ]
+  },
+  {
+   "id": "osm-6352467",
+   "nom": "Les Landas",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 20,
+   "depart": [
+    47.10868,
+    -1.73508
+   ]
+  },
+  {
+   "id": "osm-6742223",
+   "nom": "Les Marais de Blanche Noë",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.6,
+   "altMax": 14,
+   "depart": [
+    47.43712,
+    -1.49566
+   ]
+  },
+  {
+   "id": "osm-6393440",
+   "nom": "Pays Nantais",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 159.1,
+   "altMax": 80,
+   "depart": [
+    47.20618,
+    -1.47017
+   ]
+  },
+  {
+   "id": "osm-15258395",
+   "nom": "Sentier de la Bridurière (4)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.7,
+   "altMax": 219,
+   "depart": [
+    46.88969,
+    -0.89977
+   ]
+  },
+  {
+   "id": "osm-12734503",
+   "nom": "Sentier des Côteaux et des Coulées",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.6,
+   "altMax": 81,
+   "depart": [
+    47.29458,
+    -1.38284
+   ]
+  },
+  {
+   "id": "osm-8669832",
+   "nom": "Sentier du Refuge",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 74,
+   "depart": [
+    46.86106,
+    -1.32573
+   ]
+  }
+ ]
+}

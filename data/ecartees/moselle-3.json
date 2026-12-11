@@ -1,0 +1,3362 @@
+{
+ "regles": 1,
+ "total": 246,
+ "randos": [
+  {
+   "id": "osm-20702590",
+   "nom": "A la découverte des Champs Virtonnais (GM04)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 293,
+   "depart": [
+    49.56815,
+    5.53096
+   ]
+  },
+  {
+   "id": "dest-way-426153827",
+   "nom": "Ale Weier depuis Sandweiler-Gare",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.4,
+   "altMax": 331,
+   "depart": [
+    49.59917,
+    6.21274
+   ]
+  },
+  {
+   "id": "dest-node-5870885545",
+   "nom": "ancien FB-Wel depuis Wellenstein",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2,
+   "altMax": 291,
+   "depart": [
+    49.52586,
+    6.33043
+   ]
+  },
+  {
+   "id": "osm-2680252",
+   "nom": "Auto-Pédestre Abweiler",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 324,
+   "depart": [
+    49.53387,
+    6.0817
+   ]
+  },
+  {
+   "id": "osm-2347944",
+   "nom": "Auto-Pédestre Bascharage",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 320,
+   "depart": [
+    49.57067,
+    5.92446
+   ]
+  },
+  {
+   "id": "osm-3228886",
+   "nom": "Auto-Pédestre Bech-Kleinmacher (FB161)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 245,
+   "depart": [
+    49.53282,
+    6.34961
+   ]
+  },
+  {
+   "id": "osm-3965977",
+   "nom": "Auto-Pédestre Belvaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10,
+   "altMax": 415,
+   "depart": [
+    49.52668,
+    5.9375
+   ]
+  },
+  {
+   "id": "osm-7758982",
+   "nom": "Auto-Pédestre Bereldange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.4,
+   "altMax": 0,
+   "depart": [
+    49.65489,
+    6.11417
+   ]
+  },
+  {
+   "id": "osm-2006610",
+   "nom": "Auto-Pédestre Bergem",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 336,
+   "depart": [
+    49.54019,
+    6.05016
+   ]
+  },
+  {
+   "id": "osm-2965529",
+   "nom": "Auto-Pédestre Bertrange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.3,
+   "altMax": 313,
+   "depart": [
+    49.59174,
+    6.06263
+   ]
+  },
+  {
+   "id": "osm-7759086",
+   "nom": "Auto-Pédestre Bonnevoie",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.9,
+   "altMax": 295,
+   "depart": [
+    49.60806,
+    6.14977
+   ]
+  },
+  {
+   "id": "osm-2401772",
+   "nom": "Auto-Pédestre Cessange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.8,
+   "altMax": 312,
+   "depart": [
+    49.58399,
+    6.10023
+   ]
+  },
+  {
+   "id": "osm-6325760",
+   "nom": "Auto-Pédestre Clemency 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.1,
+   "altMax": 380,
+   "depart": [
+    49.61033,
+    5.89747
+   ]
+  },
+  {
+   "id": "osm-3518835",
+   "nom": "Auto-Pédestre Clemency 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 361,
+   "depart": [
+    49.59416,
+    5.87503
+   ]
+  },
+  {
+   "id": "osm-4730822",
+   "nom": "Auto-Pédestre Contern (FB180)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.8,
+   "altMax": 337,
+   "depart": [
+    49.57007,
+    6.2312
+   ]
+  },
+  {
+   "id": "osm-2510500",
+   "nom": "Auto-Pédestre Dalheim (FB156)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 363,
+   "depart": [
+    49.55099,
+    6.25443
+   ]
+  },
+  {
+   "id": "osm-7442605",
+   "nom": "Auto-Pédestre Differdange",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.7,
+   "altMax": 417,
+   "depart": [
+    49.52385,
+    5.87004
+   ]
+  },
+  {
+   "id": "osm-2457383",
+   "nom": "Auto-Pédestre Dippach",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 382,
+   "depart": [
+    49.58952,
+    5.96984
+   ]
+  },
+  {
+   "id": "osm-2432328",
+   "nom": "Auto-Pédestre Dudelange Ginzebierg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.5,
+   "altMax": 422,
+   "depart": [
+    49.45509,
+    6.09944
+   ]
+  },
+  {
+   "id": "osm-1980635",
+   "nom": "Auto-Pédestre Ellange (FB160)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 246,
+   "depart": [
+    49.53331,
+    6.33287
+   ]
+  },
+  {
+   "id": "osm-3115205",
+   "nom": "Auto-Pédestre Garnich",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 391,
+   "depart": [
+    49.61544,
+    5.94692
+   ]
+  },
+  {
+   "id": "osm-3555535",
+   "nom": "Auto-Pédestre Gostingen (FB184)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.4,
+   "altMax": 0,
+   "depart": [
+    49.61921,
+    6.35282
+   ]
+  },
+  {
+   "id": "osm-12772647",
+   "nom": "Auto-Pédestre Hesperange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 327,
+   "depart": [
+    49.57334,
+    6.15685
+   ]
+  },
+  {
+   "id": "osm-2442612",
+   "nom": "Auto-Pédestre Itzig (FB135)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.4,
+   "altMax": 333,
+   "depart": [
+    49.6014,
+    6.16408
+   ]
+  },
+  {
+   "id": "osm-2579801",
+   "nom": "Auto-Pédestre Kayl",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 397,
+   "terrain": 1,
+   "depart": [
+    49.47865,
+    6.01977
+   ]
+  },
+  {
+   "id": "osm-2891543",
+   "nom": "Auto-Pédestre Lamadelaine",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.8,
+   "altMax": 406,
+   "terrain": 1,
+   "depart": [
+    49.54528,
+    5.86536
+   ]
+  },
+  {
+   "id": "osm-1899955",
+   "nom": "Auto-Pédestre Leudelange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 354,
+   "depart": [
+    49.56064,
+    6.05794
+   ]
+  },
+  {
+   "id": "osm-2353866",
+   "nom": "Auto-Pédestre Leudelange-Gare (anc.Roedgen)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.6,
+   "altMax": 344,
+   "depart": [
+    49.57867,
+    6.07166
+   ]
+  },
+  {
+   "id": "osm-7759282",
+   "nom": "Auto-Pédestre Limpertsberg",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 0,
+   "depart": [
+    49.61482,
+    6.11965
+   ]
+  },
+  {
+   "id": "osm-7755193",
+   "nom": "Auto-Pédestre Luxembourg-Centre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 263,
+   "depart": [
+    49.60722,
+    6.1382
+   ]
+  },
+  {
+   "id": "osm-3099941",
+   "nom": "Auto-Pédestre Mamer",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 0,
+   "depart": [
+    49.62467,
+    6.00642
+   ]
+  },
+  {
+   "id": "osm-2298889",
+   "nom": "Auto-Pédestre Mamer Thillsmillen (FB123)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 0,
+   "depart": [
+    49.64223,
+    6.0485
+   ]
+  },
+  {
+   "id": "osm-2772076",
+   "nom": "Auto-Pédestre Mensdorf (FBMEN)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 0,
+   "depart": [
+    49.64581,
+    6.28454
+   ]
+  },
+  {
+   "id": "osm-7446140",
+   "nom": "Auto-Pédestre Mondercange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 332,
+   "depart": [
+    49.53249,
+    5.95738
+   ]
+  },
+  {
+   "id": "osm-4283268",
+   "nom": "Auto-Pédestre Oetrange (FB196)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 302,
+   "depart": [
+    49.59564,
+    6.29147
+   ]
+  },
+  {
+   "id": "osm-7465023",
+   "nom": "Auto-Pédestre Pétange (FB173)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 367,
+   "depart": [
+    49.55659,
+    5.877
+   ]
+  },
+  {
+   "id": "osm-8462620",
+   "nom": "Auto-Pédestre Remich (FB159)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 257,
+   "depart": [
+    49.55743,
+    6.36654
+   ]
+  },
+  {
+   "id": "osm-2982282",
+   "nom": "Auto-Pédestre Sandweiler (FB133)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 0,
+   "depart": [
+    49.62008,
+    6.21878
+   ]
+  },
+  {
+   "id": "osm-7461228",
+   "nom": "Auto-Pédestre Schifflange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 400,
+   "depart": [
+    49.50119,
+    6.01215
+   ]
+  },
+  {
+   "id": "osm-2439749",
+   "nom": "Auto-Pédestre Schuttrange (FB136)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5,
+   "altMax": 0,
+   "depart": [
+    49.6343,
+    6.30434
+   ]
+  },
+  {
+   "id": "osm-3686338",
+   "nom": "Auto-Pédestre Schwebsange (FB163)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 248,
+   "depart": [
+    49.51184,
+    6.35657
+   ]
+  },
+  {
+   "id": "osm-9235582",
+   "nom": "Auto-Pédestre Senningerberg",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 0,
+   "depart": [
+    49.64991,
+    6.22582
+   ]
+  },
+  {
+   "id": "osm-9060760",
+   "nom": "Auto-Pédestre Stadtbredimus",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.2,
+   "altMax": 286,
+   "depart": [
+    49.56506,
+    6.35959
+   ]
+  },
+  {
+   "id": "osm-2251560",
+   "nom": "Auto-Pédestre Strassen",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 0,
+   "depart": [
+    49.63691,
+    6.06622
+   ]
+  },
+  {
+   "id": "osm-2417183",
+   "nom": "Auto-Pédestre Wellenstein (FB162)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 273,
+   "depart": [
+    49.52387,
+    6.34217
+   ]
+  },
+  {
+   "id": "osm-20797195",
+   "nom": "Balade autour d'Hondrégni (GM11)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 279,
+   "depart": [
+    49.57463,
+    5.49644
+   ]
+  },
+  {
+   "id": "osm-20751378",
+   "nom": "Balade Féérique",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.4,
+   "altMax": 379,
+   "depart": [
+    49.62504,
+    5.55027
+   ]
+  },
+  {
+   "id": "osm-2243538",
+   "nom": "Bambësch (BAM)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 0,
+   "depart": [
+    49.62467,
+    6.00642
+   ]
+  },
+  {
+   "id": "dest-node-10691083851",
+   "nom": "Belle-fleur large mouche depuis Differt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.2,
+   "altMax": 291,
+   "depart": [
+    49.61724,
+    5.81096
+   ]
+  },
+  {
+   "id": "osm-3625121",
+   "nom": "Borne des Quatre Seigneurs (QSE)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.9,
+   "altMax": 308,
+   "depart": [
+    49.46187,
+    6.13283
+   ]
+  },
+  {
+   "id": "osm-3922595",
+   "nom": "Boucle Châtillon (17)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.7,
+   "altMax": 186,
+   "depart": [
+    49.3523,
+    6.13119
+   ]
+  },
+  {
+   "id": "osm-13564623",
+   "nom": "Boucle de Belle Etoile (BBE)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 0,
+   "depart": [
+    49.62431,
+    6.0392
+   ]
+  },
+  {
+   "id": "osm-15716319",
+   "nom": "Boucle de Froidmont",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 387,
+   "depart": [
+    48.9635,
+    6.08699
+   ]
+  },
+  {
+   "id": "osm-17912080",
+   "nom": "Boucle de Holleschbierg (HOL)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 421,
+   "depart": [
+    49.47865,
+    6.01977
+   ]
+  },
+  {
+   "id": "osm-3155964",
+   "nom": "Boucle de la Bibiche (CVKUN)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 202,
+   "depart": [
+    49.36185,
+    6.23909
+   ]
+  },
+  {
+   "id": "osm-6152994",
+   "nom": "Boucle de la Burg (BUR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 251,
+   "depart": [
+    49.50401,
+    6.27134
+   ]
+  },
+  {
+   "id": "osm-15933873",
+   "nom": "Boucle de Rauschelt (RAU)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.3,
+   "altMax": 302,
+   "depart": [
+    49.51238,
+    6.15699
+   ]
+  },
+  {
+   "id": "osm-8287738",
+   "nom": "Boucle du Camp Militaire (2)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.6,
+   "altMax": 409,
+   "depart": [
+    49.38699,
+    6.04344
+   ]
+  },
+  {
+   "id": "osm-8281191",
+   "nom": "Boucle du Hostert (22)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.4,
+   "altMax": 195,
+   "depart": [
+    49.39687,
+    6.19929
+   ]
+  },
+  {
+   "id": "osm-16285487",
+   "nom": "Boucle Kayl-Jouschtepanz (KAJ)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 390,
+   "depart": [
+    49.48378,
+    6.01449
+   ]
+  },
+  {
+   "id": "osm-9351270",
+   "nom": "Boucle Mondorf Ellange (BME)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.4,
+   "altMax": 269,
+   "depart": [
+    49.51214,
+    6.30466
+   ]
+  },
+  {
+   "id": "osm-15796963",
+   "nom": "Boucle Sainte Marie",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.3,
+   "altMax": 376,
+   "depart": [
+    48.95944,
+    5.99906
+   ]
+  },
+  {
+   "id": "osm-6125140",
+   "nom": "Brill (BRI)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 292,
+   "depart": [
+    49.50778,
+    6.00311
+   ]
+  },
+  {
+   "id": "dest-node-1684514405",
+   "nom": "Buchen zu Hesper depuis Fentange",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3,
+   "altMax": 310,
+   "depart": [
+    49.57106,
+    6.14889
+   ]
+  },
+  {
+   "id": "osm-18467546",
+   "nom": "CFL Antenna Dommeldange (CFL15a)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 0,
+   "depart": [
+    49.63376,
+    6.13715
+   ]
+  },
+  {
+   "id": "osm-18453526",
+   "nom": "CFL Dommeldange-Luxembourg (CFL19)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 290,
+   "depart": [
+    49.63376,
+    6.13715
+   ]
+  },
+  {
+   "id": "osm-3520527",
+   "nom": "CFL Kayl-Rumelange (CFL6)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 421,
+   "depart": [
+    49.47868,
+    6.01983
+   ]
+  },
+  {
+   "id": "osm-2380795",
+   "nom": "CFL Kleinbettingen-Arlon (CFL15)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 325,
+   "depart": [
+    49.64389,
+    5.91606
+   ]
+  },
+  {
+   "id": "osm-18452754",
+   "nom": "CFL Lorentzweiler-Gréngewald-Dommeldange (CFL17)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.1,
+   "altMax": 0,
+   "depart": [
+    49.6983,
+    6.14045
+   ]
+  },
+  {
+   "id": "osm-18438053",
+   "nom": "CFL Mersch-Mamer (CFL15)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 25.9,
+   "altMax": 0,
+   "depart": [
+    49.75011,
+    6.1104
+   ]
+  },
+  {
+   "id": "osm-18453527",
+   "nom": "CFL Walferdange-Dommeldange (CFL18)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 0,
+   "depart": [
+    49.66207,
+    6.13652
+   ]
+  },
+  {
+   "id": "osm-5240393",
+   "nom": "CFL21 Bettembourg-Burange (CFL21)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 303,
+   "depart": [
+    49.51245,
+    6.12983
+   ]
+  },
+  {
+   "id": "osm-2361559",
+   "nom": "CFL3 Burange-Tetange (CFL3)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 405,
+   "depart": [
+    49.49295,
+    6.08643
+   ]
+  },
+  {
+   "id": "osm-6490081",
+   "nom": "Circuit Cremant (CCR)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 283,
+   "depart": [
+    49.52603,
+    6.34551
+   ]
+  },
+  {
+   "id": "osm-7147214",
+   "nom": "Circuit d'Arry Nord",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.3,
+   "altMax": 385,
+   "depart": [
+    48.99638,
+    6.05791
+   ]
+  },
+  {
+   "id": "osm-7164217",
+   "nom": "Circuit d'Arry Sud",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.5,
+   "altMax": 395,
+   "depart": [
+    48.99638,
+    6.05791
+   ]
+  },
+  {
+   "id": "osm-20797525",
+   "nom": "Circuit d'Icourt (MU02)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8,
+   "altMax": 306,
+   "depart": [
+    49.55722,
+    5.68561
+   ]
+  },
+  {
+   "id": "osm-3108582",
+   "nom": "Circuit d'Œutrange - Bois de la Côte (27)",
+   "raisons": [
+    "tracé incomplet",
+    "terrain militaire"
+   ],
+   "km": 12,
+   "altMax": 417,
+   "depart": [
+    49.39944,
+    6.10145
+   ]
+  },
+  {
+   "id": "osm-6059567",
+   "nom": "Circuit de Kayl (CIK)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.5,
+   "altMax": 397,
+   "depart": [
+    49.48355,
+    6.04141
+   ]
+  },
+  {
+   "id": "osm-3126175",
+   "nom": "Circuit de la Croix du Chêne - Bois de la Côte (28)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 421,
+   "depart": [
+    49.40162,
+    6.07929
+   ]
+  },
+  {
+   "id": "osm-8535128",
+   "nom": "Circuit de la Grande Fin (MU03)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 314,
+   "depart": [
+    49.57145,
+    5.71466
+   ]
+  },
+  {
+   "id": "osm-7051621",
+   "nom": "Circuit de Plappeville",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.5,
+   "altMax": 344,
+   "depart": [
+    49.12077,
+    6.09363
+   ]
+  },
+  {
+   "id": "osm-7025018",
+   "nom": "Circuit du Tour du Mont St Quentin",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.9,
+   "altMax": 345,
+   "depart": [
+    49.11408,
+    6.11686
+   ]
+  },
+  {
+   "id": "osm-1714783",
+   "nom": "Circuit Godchaux (GOD)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 305,
+   "depart": [
+    49.60288,
+    6.1588
+   ]
+  },
+  {
+   "id": "osm-11700274",
+   "nom": "Circuit la fontaine à Lion (6)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.2,
+   "altMax": 267,
+   "depart": [
+    49.14584,
+    6.2819
+   ]
+  },
+  {
+   "id": "osm-11700193",
+   "nom": "Circuit la source Charlemagne (2)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.4,
+   "altMax": 351,
+   "depart": [
+    49.22319,
+    6.3723
+   ]
+  },
+  {
+   "id": "osm-11700135",
+   "nom": "Circuit les Quelots (5)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 258,
+   "terrain": 1,
+   "depart": [
+    49.16937,
+    6.28198
+   ]
+  },
+  {
+   "id": "osm-6185446",
+   "nom": "Circuit pedestre de l'Usselskirch (USL)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 239,
+   "depart": [
+    49.45264,
+    6.22083
+   ]
+  },
+  {
+   "id": "osm-6059482",
+   "nom": "Circuit Tétange (CIT)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.4,
+   "altMax": 367,
+   "terrain": 1,
+   "depart": [
+    49.47917,
+    6.04297
+   ]
+  },
+  {
+   "id": "osm-1247959",
+   "nom": "Circuit Vauban (VAU)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 0,
+   "depart": [
+    49.61718,
+    6.13087
+   ]
+  },
+  {
+   "id": "osm-9333561",
+   "nom": "Circulaire des Environs de Thionville (CV2D)",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 15.5,
+   "altMax": 420,
+   "depart": [
+    49.39743,
+    6.07859
+   ]
+  },
+  {
+   "id": "osm-557237",
+   "nom": "City Promenade (PROM)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 255,
+   "depart": [
+    49.60987,
+    6.13288
+   ]
+  },
+  {
+   "id": "osm-3749900",
+   "nom": "CV Audun-le-Roman (AUD)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 386,
+   "depart": [
+    49.37991,
+    5.8657
+   ]
+  },
+  {
+   "id": "osm-2886599",
+   "nom": "CV Beuvange sous Justemont (CVBEJ)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9,
+   "altMax": 358,
+   "depart": [
+    49.27371,
+    6.10379
+   ]
+  },
+  {
+   "id": "osm-1928465",
+   "nom": "CV Les Pas de Victor Hugo (Preisch - Mondorff) (CVPVH)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.1,
+   "altMax": 264,
+   "depart": [
+    49.49998,
+    6.25995
+   ]
+  },
+  {
+   "id": "osm-5488350",
+   "nom": "Daller Trëppeltour (DTT)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 276,
+   "depart": [
+    49.57395,
+    6.27241
+   ]
+  },
+  {
+   "id": "osm-2265713",
+   "nom": "Dudschleed (DUD)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 0,
+   "depart": [
+    49.61329,
+    5.99033
+   ]
+  },
+  {
+   "id": "dest-node-6630150673",
+   "nom": "Eech um Bicherhaff depuis Groussendréisch",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 293,
+   "depart": [
+    49.59425,
+    6.31047
+   ]
+  },
+  {
+   "id": "dest-node-6630173078",
+   "nom": "Eech um Schléiwenhaff depuis Schléiwenhaff",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 298,
+   "depart": [
+    49.58073,
+    6.05962
+   ]
+  },
+  {
+   "id": "dest-node-3400367395",
+   "nom": "Eech zu Bus, Kioner depuis Bous",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 253,
+   "depart": [
+    49.55517,
+    6.33073
+   ]
+  },
+  {
+   "id": "dest-node-2272537220",
+   "nom": "Eech zu Keel depuis Tipp",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.4,
+   "altMax": 367,
+   "depart": [
+    49.48745,
+    6.06341
+   ]
+  },
+  {
+   "id": "dest-node-6630180191",
+   "nom": "Eech zu Koler depuis Kahler",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 354,
+   "depart": [
+    49.63283,
+    5.91576
+   ]
+  },
+  {
+   "id": "dest-node-6630180055",
+   "nom": "Eech zu Siren depuis Syren",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.1,
+   "altMax": 292,
+   "depart": [
+    49.56759,
+    6.21832
+   ]
+  },
+  {
+   "id": "dest-node-6630147899",
+   "nom": "Eechen um Pläitrengerhaff depuis Moutfort",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.9,
+   "altMax": 297,
+   "depart": [
+    49.58308,
+    6.26846
+   ]
+  },
+  {
+   "id": "osm-19539611",
+   "nom": "Éilenger Schleif (EHL)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 353,
+   "depart": [
+    49.54757,
+    6.01722
+   ]
+  },
+  {
+   "id": "osm-2302136",
+   "nom": "Engelsratt (ENG)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 0,
+   "depart": [
+    49.64488,
+    6.00136
+   ]
+  },
+  {
+   "id": "osm-20729224",
+   "nom": "Entre Villages, Pommes et Petitis Fruits",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.5,
+   "altMax": 274,
+   "depart": [
+    49.55573,
+    5.55337
+   ]
+  },
+  {
+   "id": "dest-way-330496243",
+   "nom": "Étang de la Couleuvre depuis Sous la Mère Colle",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.6,
+   "altMax": 397,
+   "depart": [
+    49.49844,
+    5.88412
+   ]
+  },
+  {
+   "id": "osm-2999262",
+   "nom": "FB Remerschen (FB197)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11,
+   "altMax": 229,
+   "depart": [
+    49.49453,
+    6.34545
+   ]
+  },
+  {
+   "id": "osm-2355223",
+   "nom": "FB Stadtbredimus (FB158)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 242,
+   "depart": [
+    49.56365,
+    6.36308
+   ]
+  },
+  {
+   "id": "osm-3644409",
+   "nom": "Fond de Gras (FDG)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 410,
+   "depart": [
+    49.54184,
+    5.86895
+   ]
+  },
+  {
+   "id": "osm-3005581",
+   "nom": "Former FB Reckange (FB147)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.1,
+   "altMax": 363,
+   "depart": [
+    49.56478,
+    6.00824
+   ]
+  },
+  {
+   "id": "osm-13241123",
+   "nom": "Fox (fox)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 0,
+   "depart": [
+    49.64377,
+    6.09403
+   ]
+  },
+  {
+   "id": "dest-node-5174310856",
+   "nom": "freedom depuis Wickrange",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.8,
+   "altMax": 303,
+   "depart": [
+    49.53868,
+    6.02278
+   ]
+  },
+  {
+   "id": "dest-node-706460446",
+   "nom": "Freiheitsbaum depuis Louknëppel",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.9,
+   "altMax": 322,
+   "depart": [
+    49.5546,
+    6.20043
+   ]
+  },
+  {
+   "id": "osm-21042667",
+   "nom": "Gaume Buisonnière, Torgny à Orval (GB)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 25.3,
+   "altMax": 334,
+   "depart": [
+    49.50739,
+    5.47556
+   ]
+  },
+  {
+   "id": "osm-21050889",
+   "nom": "Gaume Buissonière, Etalle à Aubange (GB)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 35.5,
+   "altMax": 391,
+   "depart": [
+    49.67381,
+    5.60018
+   ]
+  },
+  {
+   "id": "osm-21034519",
+   "nom": "Gaume Buissonnière, St. Pancré à Torgny (GB)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 29.5,
+   "altMax": 390,
+   "depart": [
+    49.52934,
+    5.6503
+   ]
+  },
+  {
+   "id": "osm-2512919",
+   "nom": "Grande Traversee de la Moselle (GTM)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 22,
+   "altMax": 325,
+   "depart": [
+    49.45669,
+    6.34222
+   ]
+  },
+  {
+   "id": "osm-20781738",
+   "nom": "GRP162 Tour du Parc naturel de Gaume (GRP 162)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 53,
+   "altMax": 380,
+   "depart": [
+    49.66073,
+    5.59949
+   ]
+  },
+  {
+   "id": "osm-1661998",
+   "nom": "Ierpeldenger Gipswee (GIPS)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 248,
+   "depart": [
+    49.53708,
+    6.33015
+   ]
+  },
+  {
+   "id": "dest-node-4213857536",
+   "nom": "Intepéilchen",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.6,
+   "altMax": 272,
+   "depart": [
+    49.58809,
+    6.34229
+   ]
+  },
+  {
+   "id": "dest-way-421636757",
+   "nom": "Intepéilchen",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.7,
+   "altMax": 272,
+   "depart": [
+    49.58809,
+    6.34229
+   ]
+  },
+  {
+   "id": "osm-20140051",
+   "nom": "Itinéraire Wenzel (Wenzel)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 0,
+   "depart": [
+    49.61179,
+    6.13658
+   ]
+  },
+  {
+   "id": "osm-2243539",
+   "nom": "Jongebësch (JON)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.3,
+   "altMax": 0,
+   "depart": [
+    49.63848,
+    5.98257
+   ]
+  },
+  {
+   "id": "dest-node-2529290685",
+   "nom": "Journée de l'Arbre 2011 depuis Elvange",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 251,
+   "terrain": 1,
+   "depart": [
+    49.50772,
+    6.31729
+   ]
+  },
+  {
+   "id": "osm-3582345",
+   "nom": "Kikuoka Yellow (KIKY)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 300,
+   "depart": [
+    49.58847,
+    6.31339
+   ]
+  },
+  {
+   "id": "osm-21863864",
+   "nom": "Krékelsbierg (KB)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 0,
+   "depart": [
+    49.63348,
+    6.28761
+   ]
+  },
+  {
+   "id": "osm-6784624",
+   "nom": "Kulturweg Reiserbann (KRB)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 299,
+   "depart": [
+    49.52966,
+    6.11914
+   ]
+  },
+  {
+   "id": "osm-20751035",
+   "nom": "L'Arboretum",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.2,
+   "altMax": 318,
+   "depart": [
+    49.59788,
+    5.53497
+   ]
+  },
+  {
+   "id": "osm-13909053",
+   "nom": "La Belle de Madjibo",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.1,
+   "altMax": 357,
+   "depart": [
+    49.66576,
+    5.49702
+   ]
+  },
+  {
+   "id": "osm-17346607",
+   "nom": "La Chaussée des Géants",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 370,
+   "depart": [
+    49.63438,
+    5.72066
+   ]
+  },
+  {
+   "id": "osm-20774585",
+   "nom": "La Croix Jean de Paris",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 333,
+   "depart": [
+    49.60465,
+    5.47883
+   ]
+  },
+  {
+   "id": "osm-20679978",
+   "nom": "La Fagne Moré",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 353,
+   "depart": [
+    49.65291,
+    5.65167
+   ]
+  },
+  {
+   "id": "osm-20679979",
+   "nom": "La Fontaine des Laveux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5,
+   "altMax": 356,
+   "depart": [
+    49.65291,
+    5.65167
+   ]
+  },
+  {
+   "id": "osm-20774566",
+   "nom": "La Guévilloise",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 355,
+   "depart": [
+    49.52627,
+    5.47916
+   ]
+  },
+  {
+   "id": "osm-20965298",
+   "nom": "La Lorraine Gaumaise 3 - Au Coeur de la Gaume (LG03)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 48,
+   "altMax": 349,
+   "depart": [
+    49.70061,
+    5.34503
+   ]
+  },
+  {
+   "id": "osm-20961550",
+   "nom": "La Lorraine Gaumaise 4 - La Terre du Milieu et ses Légendes (LG04)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 57.4,
+   "altMax": 359,
+   "depart": [
+    49.56871,
+    5.53011
+   ]
+  },
+  {
+   "id": "osm-20959372",
+   "nom": "La Lorraine Gaumaise 5 -Entre la Cuesta Bajocienne et du Macignos (LG05)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 69,
+   "altMax": 382,
+   "depart": [
+    49.56815,
+    5.53096
+   ]
+  },
+  {
+   "id": "osm-4635354",
+   "nom": "La Lorraine Gaumaise 6 - Par La Lorraine (LG06)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 61.5,
+   "altMax": 334,
+   "depart": [
+    49.60444,
+    5.47942
+   ]
+  },
+  {
+   "id": "osm-20797194",
+   "nom": "La Meixoise",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 340,
+   "depart": [
+    49.60637,
+    5.48437
+   ]
+  },
+  {
+   "id": "osm-20751379",
+   "nom": "La Trou des Féés",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 341,
+   "depart": [
+    49.62504,
+    5.55027
+   ]
+  },
+  {
+   "id": "osm-20701853",
+   "nom": "La Vallée de Laclaireau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 338,
+   "depart": [
+    49.6321,
+    5.59254
+   ]
+  },
+  {
+   "id": "osm-20751516",
+   "nom": "La Vallée de Laclaireau (liason Ethe)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.7,
+   "altMax": 303,
+   "depart": [
+    49.58688,
+    5.59584
+   ]
+  },
+  {
+   "id": "dest-way-1147378642",
+   "nom": "Lac Beriton depuis Contern",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 322,
+   "depart": [
+    49.5854,
+    6.22219
+   ]
+  },
+  {
+   "id": "osm-20797526",
+   "nom": "Le Bois de la Brûlure (MU04)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 326,
+   "depart": [
+    49.58021,
+    5.70101
+   ]
+  },
+  {
+   "id": "osm-11512997",
+   "nom": "Le Bois de Prire (AU 06)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 379,
+   "depart": [
+    49.59183,
+    5.72549
+   ]
+  },
+  {
+   "id": "osm-20751032",
+   "nom": "Le Bonlieu",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 336,
+   "depart": [
+    49.60147,
+    5.55631
+   ]
+  },
+  {
+   "id": "osm-20751381",
+   "nom": "Le Chachi",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 297,
+   "depart": [
+    49.5693,
+    5.628
+   ]
+  },
+  {
+   "id": "osm-20751380",
+   "nom": "Le Château de Latour",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 287,
+   "depart": [
+    49.55977,
+    5.57127
+   ]
+  },
+  {
+   "id": "osm-7832425",
+   "nom": "Le Clémarais (AU 03)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12,
+   "altMax": 366,
+   "depart": [
+    49.57322,
+    5.79769
+   ]
+  },
+  {
+   "id": "osm-13886901",
+   "nom": "Le Cron et sa Source",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.4,
+   "altMax": 365,
+   "depart": [
+    49.64439,
+    5.50231
+   ]
+  },
+  {
+   "id": "osm-20774564",
+   "nom": "Le Dampicourtoise",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 309,
+   "depart": [
+    49.54567,
+    5.47451
+   ]
+  },
+  {
+   "id": "osm-20751036",
+   "nom": "Le Fonds des Naux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.5,
+   "altMax": 326,
+   "depart": [
+    49.59788,
+    5.53497
+   ]
+  },
+  {
+   "id": "osm-2063603",
+   "nom": "Le Joli Bois (AU 02)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 381,
+   "depart": [
+    49.56594,
+    5.84387
+   ]
+  },
+  {
+   "id": "osm-10192009",
+   "nom": "Le Sentier de la Batte (AU 07)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 295,
+   "depart": [
+    49.55967,
+    5.7427
+   ]
+  },
+  {
+   "id": "osm-20751515",
+   "nom": "Le Sentier des Dragons",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 273,
+   "depart": [
+    49.56475,
+    5.53659
+   ]
+  },
+  {
+   "id": "osm-20797981",
+   "nom": "Le Trou des Macquisards (MU06)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 318,
+   "depart": [
+    49.57099,
+    5.66232
+   ]
+  },
+  {
+   "id": "osm-20797193",
+   "nom": "Les Hauts de Robelmont",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 340,
+   "depart": [
+    49.5951,
+    5.50842
+   ]
+  },
+  {
+   "id": "osm-11481366",
+   "nom": "Les Sept Sources (AU 04)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.1,
+   "altMax": 354,
+   "depart": [
+    49.58132,
+    5.76147
+   ]
+  },
+  {
+   "id": "osm-20751033",
+   "nom": "Les Zigomars",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.5,
+   "altMax": 361,
+   "depart": [
+    49.60274,
+    5.54787
+   ]
+  },
+  {
+   "id": "osm-1715629",
+   "nom": "Luxembourg une capitale européenne (LUX)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 0,
+   "depart": [
+    49.6109,
+    6.13003
+   ]
+  },
+  {
+   "id": "osm-5442556",
+   "nom": "LUXEMBOURG-BETTEMBOURG (CFL20)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 317,
+   "depart": [
+    49.5163,
+    6.1008
+   ]
+  },
+  {
+   "id": "osm-3243406",
+   "nom": "Marche Rustique (MRU)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.2,
+   "altMax": 260,
+   "depart": [
+    49.4801,
+    6.18952
+   ]
+  },
+  {
+   "id": "osm-21012684",
+   "nom": "Medingen B (B)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 363,
+   "depart": [
+    49.57515,
+    6.24708
+   ]
+  },
+  {
+   "id": "osm-2265730",
+   "nom": "Mouscht (MOU)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 310,
+   "depart": [
+    49.60929,
+    6.02189
+   ]
+  },
+  {
+   "id": "osm-3104238",
+   "nom": "Mühlenrundweg (MRW)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 0,
+   "depart": [
+    49.60961,
+    6.25857
+   ]
+  },
+  {
+   "id": "osm-5428779",
+   "nom": "Münsbach - Manternach (CFL41)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 19.6,
+   "altMax": 0,
+   "depart": [
+    49.62953,
+    6.33623
+   ]
+  },
+  {
+   "id": "osm-11244610",
+   "nom": "N° 2 - De Sesselich à Wolkrange (AR 09)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.6,
+   "altMax": 364,
+   "depart": [
+    49.64428,
+    5.80891
+   ]
+  },
+  {
+   "id": "osm-11241273",
+   "nom": "N° 5 - Udange - Au cœur de la forêt primitive (AR 12)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 376,
+   "depart": [
+    49.63559,
+    5.77011
+   ]
+  },
+  {
+   "id": "osm-4730792",
+   "nom": "Natur-Kulturpad Conter-Syren (NKP)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 334,
+   "depart": [
+    49.56117,
+    6.21948
+   ]
+  },
+  {
+   "id": "osm-7614047",
+   "nom": "Naturleierpad 100% Natur (NAT)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 312,
+   "depart": [
+    49.54323,
+    6.25861
+   ]
+  },
+  {
+   "id": "osm-5552881",
+   "nom": "Naturpfad Reif (NPR)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 299,
+   "depart": [
+    49.51633,
+    6.32262
+   ]
+  },
+  {
+   "id": "dest-way-107948388",
+   "nom": "Neie Weier depuis Réckschleed",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.5,
+   "altMax": 263,
+   "depart": [
+    49.60521,
+    6.30583
+   ]
+  },
+  {
+   "id": "dest-node-412231591",
+   "nom": "Neimillen depuis Haardt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.5,
+   "altMax": 0,
+   "depart": [
+    49.62223,
+    6.24656
+   ]
+  },
+  {
+   "id": "dest-way-38332161",
+   "nom": "Nessesch Weier depuis Sandweiler-Gare",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.8,
+   "altMax": 331,
+   "depart": [
+    49.59917,
+    6.21274
+   ]
+  },
+  {
+   "id": "osm-21863861",
+   "nom": "Neuhaeusgen (NH)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 0,
+   "depart": [
+    49.63224,
+    6.25973
+   ]
+  },
+  {
+   "id": "osm-6739748",
+   "nom": "Nordic Walking Park Crauthem 3,6 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.5,
+   "altMax": 291,
+   "depart": [
+    49.52107,
+    6.15036
+   ]
+  },
+  {
+   "id": "osm-6739747",
+   "nom": "Nordic Walking Park Crauthem 4,5 km",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 291,
+   "depart": [
+    49.52779,
+    6.15516
+   ]
+  },
+  {
+   "id": "osm-6739746",
+   "nom": "Nordic Walking Park Crauthem 6,8 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 293,
+   "depart": [
+    49.52107,
+    6.15036
+   ]
+  },
+  {
+   "id": "osm-6739745",
+   "nom": "Nordic Walking Park Crauthem 9,2 km",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.7,
+   "altMax": 293,
+   "depart": [
+    49.52107,
+    6.15036
+   ]
+  },
+  {
+   "id": "dest-node-3835512500",
+   "nom": "old FB depuis Helfent",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.7,
+   "altMax": 301,
+   "depart": [
+    49.60078,
+    6.07061
+   ]
+  },
+  {
+   "id": "dest-node-790068463",
+   "nom": "Panorama Kordall depuis Niederkorn",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.7,
+   "altMax": 401,
+   "terrain": 1,
+   "depart": [
+    49.5385,
+    5.88647
+   ]
+  },
+  {
+   "id": "osm-2282757",
+   "nom": "Parcours de cross (CRO)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 0,
+   "depart": [
+    49.63212,
+    6.10989
+   ]
+  },
+  {
+   "id": "osm-2238539",
+   "nom": "Parcours de santé (CRO2)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 0,
+   "depart": [
+    49.63212,
+    6.10989
+   ]
+  },
+  {
+   "id": "dest-node-5002265549",
+   "nom": "Plaakesch Kopp depuis Schifflange",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.7,
+   "altMax": 396,
+   "depart": [
+    49.50117,
+    6.01672
+   ]
+  },
+  {
+   "id": "dest-node-9972508522",
+   "nom": "Plane Spotting003 depuis Birelerhaff",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.6,
+   "altMax": 0,
+   "depart": [
+    49.62412,
+    6.21582
+   ]
+  },
+  {
+   "id": "dest-node-1488644156",
+   "nom": "Point de vue depuis Ethe",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.9,
+   "altMax": 253,
+   "depart": [
+    49.58025,
+    5.57688
+   ]
+  },
+  {
+   "id": "dest-node-7624977854",
+   "nom": "Point de vue des Éperons barrés depuis Saint-Léger",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 328,
+   "depart": [
+    49.61044,
+    5.65346
+   ]
+  },
+  {
+   "id": "osm-20702786",
+   "nom": "Promenade à Sint-Ldjir (GM20)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 302,
+   "depart": [
+    49.60484,
+    5.65218
+   ]
+  },
+  {
+   "id": "osm-13407523",
+   "nom": "Promenade d'Habergy",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.7,
+   "altMax": 391,
+   "depart": [
+    49.61468,
+    5.76018
+   ]
+  },
+  {
+   "id": "osm-20797982",
+   "nom": "Promenade dans le Village Fleuri (GM22)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 301,
+   "depart": [
+    49.58021,
+    5.70101
+   ]
+  },
+  {
+   "id": "osm-13405200",
+   "nom": "Promenade de Bébange",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 366,
+   "depart": [
+    49.60887,
+    5.78278
+   ]
+  },
+  {
+   "id": "osm-20671442",
+   "nom": "Promenade de Huombois et Croix-Rouge",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 359,
+   "depart": [
+    49.64629,
+    5.59551
+   ]
+  },
+  {
+   "id": "osm-20671440",
+   "nom": "Promenade de Montauban",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 359,
+   "depart": [
+    49.64629,
+    5.59551
+   ]
+  },
+  {
+   "id": "osm-3678042",
+   "nom": "Promenade de Sélange (SEL)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 377,
+   "depart": [
+    49.6203,
+    5.84489
+   ]
+  },
+  {
+   "id": "osm-20774586",
+   "nom": "Promenade de Villers-la-Loue",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 321,
+   "depart": [
+    49.57464,
+    5.48267
+   ]
+  },
+  {
+   "id": "osm-20751377",
+   "nom": "Promenade des 4 Fils Aymon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15,
+   "altMax": 362,
+   "depart": [
+    49.62504,
+    5.55027
+   ]
+  },
+  {
+   "id": "osm-20671441",
+   "nom": "Promenade des Sources",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 363,
+   "depart": [
+    49.64629,
+    5.59551
+   ]
+  },
+  {
+   "id": "osm-20671439",
+   "nom": "Promenade du Croix de la Femme",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 363,
+   "depart": [
+    49.64629,
+    5.59551
+   ]
+  },
+  {
+   "id": "osm-13421137",
+   "nom": "Promenade du Jongebësch",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.2,
+   "altMax": 366,
+   "depart": [
+    49.59921,
+    5.81596
+   ]
+  },
+  {
+   "id": "osm-10307873",
+   "nom": "Promenade érable (érable)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 0,
+   "depart": [
+    49.63824,
+    6.10776
+   ]
+  },
+  {
+   "id": "osm-1925724",
+   "nom": "Promenade linéaire Thionville-Bellevue (31)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7,
+   "altMax": 332,
+   "depart": [
+    49.37088,
+    6.14521
+   ]
+  },
+  {
+   "id": "osm-3649445",
+   "nom": "Promenade Transfrontalière (TRA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.9,
+   "altMax": 425,
+   "terrain": 3,
+   "depart": [
+    49.44738,
+    6.08318
+   ]
+  },
+  {
+   "id": "osm-3105053",
+   "nom": "Quellenrundweg (QUE)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 0,
+   "depart": [
+    49.62014,
+    6.22006
+   ]
+  },
+  {
+   "id": "dest-way-421636199",
+   "nom": "Rackeweier",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.8,
+   "altMax": 245,
+   "depart": [
+    49.58809,
+    6.34229
+   ]
+  },
+  {
+   "id": "osm-3210265",
+   "nom": "Reckange Circuit E (REE)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 365,
+   "depart": [
+    49.58061,
+    6.01632
+   ]
+  },
+  {
+   "id": "osm-8775580",
+   "nom": "Roeser Spazeierwee (ROE)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 303,
+   "depart": [
+    49.54017,
+    6.14578
+   ]
+  },
+  {
+   "id": "osm-1713617",
+   "nom": "RosaLi (ROSA)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.5,
+   "altMax": 0,
+   "depart": [
+    49.61566,
+    6.12085
+   ]
+  },
+  {
+   "id": "dest-way-1536297127",
+   "nom": "Sauerwiesen depuis Aspelt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.6,
+   "altMax": 249,
+   "depart": [
+    49.52413,
+    6.22163
+   ]
+  },
+  {
+   "id": "osm-21863863",
+   "nom": "Schëtterhaard",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 0,
+   "depart": [
+    49.62506,
+    6.26837
+   ]
+  },
+  {
+   "id": "osm-21863862",
+   "nom": "Schrassig (SG)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 0,
+   "depart": [
+    49.61003,
+    6.25881
+   ]
+  },
+  {
+   "id": "dest-node-6630180049",
+   "nom": "Séisskäschtebam um Pläitrengerhaff depuis Moutfort",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.3,
+   "altMax": 297,
+   "depart": [
+    49.58308,
+    6.26846
+   ]
+  },
+  {
+   "id": "osm-7128649",
+   "nom": "Sentier Dalheim-Mondorf les Bains (SDM)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 326,
+   "depart": [
+    49.50493,
+    6.2732
+   ]
+  },
+  {
+   "id": "osm-20438786",
+   "nom": "Sentier de découverte (52)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.2,
+   "altMax": 179,
+   "depart": [
+    49.32791,
+    6.11893
+   ]
+  },
+  {
+   "id": "osm-20162134",
+   "nom": "SENTIER DE DECOUVERTE DE L'ETANG DE LACHAUSSEE",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.4,
+   "altMax": 228,
+   "depart": [
+    49.01662,
+    5.79577
+   ]
+  },
+  {
+   "id": "osm-1717222",
+   "nom": "Sentier de l'Alzette (AP)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 26.1,
+   "altMax": 0,
+   "depart": [
+    49.74871,
+    6.11146
+   ]
+  },
+  {
+   "id": "osm-12717848",
+   "nom": "Sentier de la Ligne Maginot (SLM)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.2,
+   "altMax": 236,
+   "depart": [
+    49.42944,
+    6.20403
+   ]
+  },
+  {
+   "id": "osm-3173843",
+   "nom": "Sentier de la Moulaine (MLA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.7,
+   "altMax": 406,
+   "terrain": 1,
+   "depart": [
+    49.50348,
+    5.84606
+   ]
+  },
+  {
+   "id": "osm-20751034",
+   "nom": "Sentier de la Vierge Jacques",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 296,
+   "depart": [
+    49.58938,
+    5.5324
+   ]
+  },
+  {
+   "id": "osm-2317895",
+   "nom": "Sentier de Moellerdall (SMD)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 30.6,
+   "altMax": 0,
+   "depart": [
+    49.63415,
+    6.13734
+   ]
+  },
+  {
+   "id": "osm-1849127",
+   "nom": "Sentier de Sœtrich (39)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.1,
+   "altMax": 230,
+   "depart": [
+    49.42014,
+    6.16652
+   ]
+  },
+  {
+   "id": "osm-2317823",
+   "nom": "Sentier des Auberges de Jeunesse Luxembourg-Hollenfels (ADJ)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 25.2,
+   "altMax": 0,
+   "depart": [
+    49.6134,
+    6.13778
+   ]
+  },
+  {
+   "id": "osm-28029",
+   "nom": "Sentier des Planètes (PLA)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 389,
+   "depart": [
+    49.4926,
+    6.00252
+   ]
+  },
+  {
+   "id": "osm-2413096",
+   "nom": "Sentier Didactique Papillon Rouge (PAPR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 406,
+   "depart": [
+    49.48139,
+    6.05235
+   ]
+  },
+  {
+   "id": "osm-4808518",
+   "nom": "Sentier du Temps Perdu (PLP)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 412,
+   "depart": [
+    49.53285,
+    5.89022
+   ]
+  },
+  {
+   "id": "osm-3670679",
+   "nom": "Sentier Dumontshaff (DUM)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 291,
+   "depart": [
+    49.51381,
+    6.02081
+   ]
+  },
+  {
+   "id": "osm-2360793",
+   "nom": "Sentier Hassel-Weiler la Tour (OWL)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 322,
+   "depart": [
+    49.54437,
+    6.1975
+   ]
+  },
+  {
+   "id": "osm-2418291",
+   "nom": "Sentier Kuebendallchen (RAV)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.7,
+   "altMax": 286,
+   "depart": [
+    49.51732,
+    6.34329
+   ]
+  },
+  {
+   "id": "osm-3533101",
+   "nom": "Sentier Naturel autour de Dupont (DUP)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 331,
+   "depart": [
+    49.59227,
+    6.21043
+   ]
+  },
+  {
+   "id": "osm-2827145",
+   "nom": "Sentier Naturfrenn Käerjéng (NFK)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 364,
+   "depart": [
+    49.57882,
+    5.88857
+   ]
+  },
+  {
+   "id": "osm-2318026",
+   "nom": "Sentier pédestre Hibou (HIB)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 0,
+   "depart": [
+    49.62696,
+    6.10097
+   ]
+  },
+  {
+   "id": "osm-3132892",
+   "nom": "Sentier Theoderich von Wied (ASP)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 274,
+   "depart": [
+    49.52795,
+    6.20036
+   ]
+  },
+  {
+   "id": "osm-3127108",
+   "nom": "Sentiers des 3 Clériaux (3CL)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.6,
+   "altMax": 202,
+   "depart": [
+    49.36152,
+    6.26181
+   ]
+  },
+  {
+   "id": "dest-node-5069538310",
+   "nom": "Siamesische Buchen depuis Lucherett",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.3,
+   "altMax": 0,
+   "terrain": 1,
+   "depart": [
+    49.63722,
+    6.17996
+   ]
+  },
+  {
+   "id": "dest-node-6630180048",
+   "nom": "Spirebeem um Pläitrengerhaff depuis Moutfort",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.3,
+   "altMax": 297,
+   "depart": [
+    49.58308,
+    6.26846
+   ]
+  },
+  {
+   "id": "osm-1714798",
+   "nom": "Spurensuche Zweiter Weltkrieg (SZW)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 290,
+   "depart": [
+    49.60475,
+    6.13374
+   ]
+  },
+  {
+   "id": "osm-20751382",
+   "nom": "Sur les traces d'Adrien de Premorel (GM18)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 317,
+   "depart": [
+    49.5693,
+    5.628
+   ]
+  },
+  {
+   "id": "osm-2339715",
+   "nom": "Tour entre Côtes de Moselle et Côtes de Meuse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 129.8,
+   "altMax": 361,
+   "depart": [
+    49.11147,
+    6.16485
+   ]
+  },
+  {
+   "id": "osm-20994902",
+   "nom": "Transgaumaise - Jamoigne à Virton (TG)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 23.7,
+   "altMax": 370,
+   "depart": [
+    49.69375,
+    5.4111
+   ]
+  },
+  {
+   "id": "osm-20994335",
+   "nom": "Transgaumaise - Virton à Torgny (TG)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 27.9,
+   "altMax": 383,
+   "depart": [
+    49.589,
+    5.5534
+   ]
+  },
+  {
+   "id": "dest-node-440235906",
+   "nom": "Trou du Pérou depuis Fourneau David",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 335,
+   "depart": [
+    49.6257,
+    5.6816
+   ]
+  },
+  {
+   "id": "osm-2877048",
+   "nom": "Um Réimerwee (ROM)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 400,
+   "depart": [
+    49.50356,
+    6.0054
+   ]
+  },
+  {
+   "id": "dest-node-8442714917",
+   "nom": "Utah Bike Park depuis Elendege Bierg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.6,
+   "altMax": 383,
+   "depart": [
+    49.4856,
+    6.00424
+   ]
+  },
+  {
+   "id": "osm-6267211",
+   "nom": "Waldlehrpfad Gemeen Stadbriedemes (WGS)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 272,
+   "depart": [
+    49.5814,
+    6.32741
+   ]
+  },
+  {
+   "id": "osm-6588472",
+   "nom": "Waldlehrpfad Rommebesch-Scheckelscheier (WRS)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 359,
+   "depart": [
+    49.62107,
+    5.89665
+   ]
+  }
+ ]
+}

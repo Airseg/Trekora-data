@@ -1,0 +1,1132 @@
+{
+ "regles": 1,
+ "total": 80,
+ "randos": [
+  {
+   "id": "dest-node-5003088278",
+   "nom": "Aguja Badet depuis Pas du Gat",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 13,
+   "altMax": 3135,
+   "terrain": 6,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "dest-node-5003256542",
+   "nom": "Aguja Central NW de Lézat depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.7,
+   "altMax": 3058,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-5003256541",
+   "nom": "Aguja Central SE de Lézat depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.9,
+   "altMax": 3037,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-10090048941",
+   "nom": "Aguja de Alba depuis Basa del Onso",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 11.1,
+   "altMax": 3054,
+   "terrain": 6,
+   "depart": [
+    42.67812,
+    0.65042
+   ]
+  },
+  {
+   "id": "dest-node-5003256540",
+   "nom": "Aguja Inferior de Lézat depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 18,
+   "altMax": 3025,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-5003256545",
+   "nom": "Aguja Jean Garnier / Aiguille Jean Garnier depuis Plan de Turpí",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.9,
+   "altMax": 3026,
+   "terrain": 5,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-5003256543",
+   "nom": "Aguja Superior de Lézat depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.6,
+   "altMax": 3069,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-4999107332",
+   "nom": "Aiguille Tourrat depuis Pas du Gat",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.5,
+   "altMax": 3044,
+   "terrain": 5,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "dest-node-989465054",
+   "nom": "Aygues Tortes / Royo depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14,
+   "altMax": 2873,
+   "terrain": 6,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-1250024164",
+   "nom": "Bachimala Chicot N depuis Pont de Prat",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.8,
+   "altMax": 3048,
+   "terrain": 6,
+   "depart": [
+    42.74525,
+    0.40948
+   ]
+  },
+  {
+   "id": "dest-node-6887996037",
+   "nom": "Bachimala Chicot S depuis Pont de Prat",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 18.1,
+   "altMax": 3052,
+   "terrain": 6,
+   "depart": [
+    42.74525,
+    0.40948
+   ]
+  },
+  {
+   "id": "osm-3581080",
+   "nom": "Boucle d'Espiadet",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.4,
+   "altMax": 1230,
+   "depart": [
+    42.9449,
+    0.28821
+   ]
+  },
+  {
+   "id": "osm-5876693",
+   "nom": "Boucle dans la vallée du Larboust et la Vallée d'Oueil",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.6,
+   "altMax": 1370,
+   "terrain": 1,
+   "depart": [
+    42.81856,
+    0.5087
+   ]
+  },
+  {
+   "id": "osm-442770",
+   "nom": "Boucle de Caneilles",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8,
+   "altMax": 978,
+   "terrain": 2,
+   "depart": [
+    42.81414,
+    0.32103
+   ]
+  },
+  {
+   "id": "osm-5989816",
+   "nom": "Col de Pierrefitte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 2470,
+   "terrain": 2,
+   "depart": [
+    42.85049,
+    0.0346
+   ]
+  },
+  {
+   "id": "dest-node-4930071382",
+   "nom": "Dent D'Estibère Male depuis Pas du Gat",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 15,
+   "altMax": 3132,
+   "terrain": 6,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "osm-9560937",
+   "nom": "Encantats (Encantats)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 84.3,
+   "altMax": 1891,
+   "terrain": 2,
+   "depart": [
+    42.56097,
+    0.75229
+   ]
+  },
+  {
+   "id": "osm-10482820",
+   "nom": "Fageda de Carlac",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 1233,
+   "terrain": 2,
+   "depart": [
+    42.83427,
+    0.71646
+   ]
+  },
+  {
+   "id": "osm-5990657",
+   "nom": "Grand circuit des lacs via le refuge du Maupas",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.8,
+   "altMax": 2468,
+   "terrain": 4,
+   "depart": [
+    42.73606,
+    0.55614
+   ]
+  },
+  {
+   "id": "osm-5986227",
+   "nom": "Grande boucle dans la région du Néouvielle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.7,
+   "altMax": 2507,
+   "terrain": 2,
+   "depart": [
+    42.88371,
+    0.1116
+   ]
+  },
+  {
+   "id": "osm-5256569",
+   "nom": "GRP Chemin à la Gourgue d'Asque (GRP Chemin à la Gourgue d'Asque)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.8,
+   "altMax": 1174,
+   "depart": [
+    43.00067,
+    0.27142
+   ]
+  },
+  {
+   "id": "dest-way-720944671",
+   "nom": "Ibón Chelau de Llardanas depuis La Moscuruela",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 21.5,
+   "altMax": 2998,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-way-173602840",
+   "nom": "Ibón de Malpás depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.6,
+   "altMax": 3023,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-way-40894094",
+   "nom": "Ibón Royo depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 12.6,
+   "altMax": 2648,
+   "terrain": 6,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-way-173602838",
+   "nom": "Ibons Bllancos de Lliterola depuis Plan de Turpí",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.7,
+   "altMax": 2845,
+   "terrain": 5,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "osm-9355737",
+   "nom": "La Forestière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 1818,
+   "depart": [
+    42.76829,
+    0.57859
+   ]
+  },
+  {
+   "id": "osm-5985413",
+   "nom": "Lac de Bareilles et Mont Né",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 2145,
+   "terrain": 2,
+   "depart": [
+    42.86141,
+    0.46145
+   ]
+  },
+  {
+   "id": "dest-way-91326469",
+   "nom": "Lac du Port Vieil depuis Parking Llanos del Hospital",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9,
+   "altMax": 2633,
+   "terrain": 5,
+   "depart": [
+    42.68199,
+    0.60417
+   ]
+  },
+  {
+   "id": "osm-5444329",
+   "nom": "Le Lac de Peyrelade",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.8,
+   "altMax": 2002,
+   "terrain": 2,
+   "depart": [
+    42.9597,
+    0.11605
+   ]
+  },
+  {
+   "id": "osm-5982370",
+   "nom": "Le Pic de la Montagnette depuis l'Hospice de France",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.6,
+   "altMax": 2428,
+   "terrain": 3,
+   "depart": [
+    42.72091,
+    0.65498
+   ]
+  },
+  {
+   "id": "osm-5441463",
+   "nom": "Le sentier des crêtes (PR13)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 418,
+   "depart": [
+    43.16897,
+    0.91014
+   ]
+  },
+  {
+   "id": "dest-node-8247362916",
+   "nom": "Mall de l'Artiga / Malh dera Artiga depuis Plan dera Artiga de Lin",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.6,
+   "altMax": 2710,
+   "terrain": 5,
+   "depart": [
+    42.67797,
+    0.7063
+   ]
+  },
+  {
+   "id": "dest-node-5003215080",
+   "nom": "Mallo de la Lit / El Tuconet depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.6,
+   "altMax": 3311,
+   "terrain": 5,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-1250034375",
+   "nom": "Pequeño Bachimala depuis Pont de Prat",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.2,
+   "altMax": 3051,
+   "terrain": 6,
+   "depart": [
+    42.74525,
+    0.40948
+   ]
+  },
+  {
+   "id": "osm-5985418",
+   "nom": "Petite boucle de la vallée du Lis",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 1467,
+   "terrain": 2,
+   "depart": [
+    42.72868,
+    0.56199
+   ]
+  },
+  {
+   "id": "dest-node-5155428041",
+   "nom": "Pic de Boum depuis Plan de Turpí",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 20.9,
+   "altMax": 3006,
+   "terrain": 5,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-2287097434",
+   "nom": "Pic de Campbeilh depuis Pas du Gat",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 12.5,
+   "altMax": 3160,
+   "terrain": 6,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "dest-node-824527187",
+   "nom": "Pic de Garlitz depuis Bouche nord Tunnel Aragnouet-Bielsa",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 6.7,
+   "altMax": 2798,
+   "terrain": 6,
+   "depart": [
+    42.75862,
+    0.19553
+   ]
+  },
+  {
+   "id": "dest-node-1469181697",
+   "nom": "Pic de Madamète depuis Les Laquettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 6.5,
+   "altMax": 2657,
+   "terrain": 5,
+   "depart": [
+    42.84038,
+    0.14423
+   ]
+  },
+  {
+   "id": "dest-node-988137873",
+   "nom": "Pic de Maupas / Pico de Maupás depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 16.1,
+   "altMax": 3109,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-1140949345",
+   "nom": "Pic de Pène Abeillère depuis Bouche nord Tunnel Aragnouet-Bielsa",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 9,
+   "altMax": 2764,
+   "terrain": 6,
+   "depart": [
+    42.75862,
+    0.19553
+   ]
+  },
+  {
+   "id": "dest-node-1089570448",
+   "nom": "Pic des Crabioules / Pico de Crabioules Oriental depuis Plan de Turpí",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.5,
+   "altMax": 3107,
+   "terrain": 5,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-1089570452",
+   "nom": "Pic du Seil de la Baque / Tuca de'l Sellàn de la Vaca depuis La Moscuruela",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 21.5,
+   "altMax": 3108,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-26864248",
+   "nom": "Pic Long depuis Pas du Gat",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 13.7,
+   "altMax": 3192,
+   "terrain": 6,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "dest-node-2287097444",
+   "nom": "Pic Maou depuis Pas du Gat",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 12.4,
+   "altMax": 3074,
+   "terrain": 6,
+   "depart": [
+    42.8196,
+    0.14137
+   ]
+  },
+  {
+   "id": "dest-node-5003256552",
+   "nom": "Pico Belloc depuis La Moscuruela",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 22.1,
+   "altMax": 3034,
+   "terrain": 6,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-5003215082",
+   "nom": "Pico de la Paúl depuis La Moscuruela",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 21.1,
+   "altMax": 3079,
+   "terrain": 6,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-5003256551",
+   "nom": "Pointe Belloc Central depuis La Moscuruela",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 21.9,
+   "altMax": 3034,
+   "terrain": 6,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-5003256550",
+   "nom": "Pointe Belloc Sud depuis Granges d‘Astau",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 22,
+   "altMax": 3033,
+   "terrain": 6,
+   "depart": [
+    42.76423,
+    0.50124
+   ]
+  },
+  {
+   "id": "dest-node-5003256539",
+   "nom": "Pointe Lacq depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.6,
+   "altMax": 3010,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-10089409665",
+   "nom": "Pointe Mamy depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.2,
+   "altMax": 3048,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-7799247626",
+   "nom": "Punta d'el Puerto depuis Pont de Prat",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.1,
+   "altMax": 3018,
+   "terrain": 5,
+   "depart": [
+    42.74525,
+    0.40948
+   ]
+  },
+  {
+   "id": "dest-node-1250015908",
+   "nom": "Punta de l'Ibón Gran Norte depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.2,
+   "altMax": 3167,
+   "terrain": 6,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-5003172156",
+   "nom": "Punta de la Cruz depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14.4,
+   "altMax": 3167,
+   "terrain": 6,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-1250028985",
+   "nom": "Punta de la Gatera depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 10.9,
+   "altMax": 3134,
+   "terrain": 6,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-6880683513",
+   "nom": "Punta de la Lit depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.9,
+   "altMax": 3292,
+   "terrain": 5,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-7799247627",
+   "nom": "Punta de la Pez depuis Pont de Prat",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.2,
+   "altMax": 3024,
+   "terrain": 5,
+   "depart": [
+    42.74525,
+    0.40948
+   ]
+  },
+  {
+   "id": "dest-node-5003160014",
+   "nom": "Punta de Tormosa depuis los Sacos",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 20.1,
+   "altMax": 3102,
+   "terrain": 5,
+   "depart": [
+    42.67626,
+    0.08766
+   ]
+  },
+  {
+   "id": "osm-19925464",
+   "nom": "S-7 Sendero de la Ribera del Zinqueta",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 20.7,
+   "altMax": 1693,
+   "terrain": 2,
+   "depart": [
+    42.62552,
+    0.34488
+   ]
+  },
+  {
+   "id": "osm-19925406",
+   "nom": "S-8 Circular de Virgen Blanca - Refugio de Viados - Tabernés",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 1949,
+   "terrain": 2,
+   "depart": [
+    42.67347,
+    0.36201
+   ]
+  },
+  {
+   "id": "osm-7405103",
+   "nom": "Sentier de Gerbelongue",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.6,
+   "altMax": 1907,
+   "terrain": 2,
+   "depart": [
+    42.72981,
+    0.30416
+   ]
+  },
+  {
+   "id": "osm-7405112",
+   "nom": "Sentier de Péguère",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 1502,
+   "terrain": 1,
+   "depart": [
+    42.72981,
+    0.30416
+   ]
+  },
+  {
+   "id": "osm-6313327",
+   "nom": "Sentier des Mélèzes 15 (15)",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.4,
+   "altMax": 1506,
+   "terrain": 5,
+   "depart": [
+    42.81239,
+    0.39818
+   ]
+  },
+  {
+   "id": "osm-9524606",
+   "nom": "Tour de l'Aneto",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 69.1,
+   "altMax": 2458,
+   "terrain": 3,
+   "depart": [
+    42.70151,
+    0.7954
+   ]
+  },
+  {
+   "id": "dest-node-2411007271",
+   "nom": "Tuca d'Alba depuis Basa del Onso",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.9,
+   "altMax": 3112,
+   "terrain": 5,
+   "depart": [
+    42.67812,
+    0.65042
+   ]
+  },
+  {
+   "id": "dest-node-6790492454",
+   "nom": "Tuca d'el Cabo de la Vaca E. depuis La Moscuruela",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 20.5,
+   "altMax": 3097,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-1089570467",
+   "nom": "Tuca d'el Cabo de la Vaca O. depuis La Moscuruela",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 20.3,
+   "altMax": 3097,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-5003256549",
+   "nom": "Tuca d'el Sellán de la Vaca depuis La Moscuruela",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 20.9,
+   "altMax": 3104,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-1250033046",
+   "nom": "Tuca de Bardamina / Tuca de Posets de Benás depuis La Moscuruela",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 22,
+   "altMax": 3068,
+   "terrain": 6,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-988137856",
+   "nom": "Tuca de Gorgs Bllancs depuis La Moscuruela",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 18.2,
+   "altMax": 3129,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-6790492466",
+   "nom": "Tuca de l'Estraperlo depuis Plan de Turpí",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.4,
+   "altMax": 3102,
+   "terrain": 5,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-1250039537",
+   "nom": "Tuca de la Collada de la Paúl depuis La Moscuruela",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 20.5,
+   "altMax": 3073,
+   "terrain": 6,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-6875982172",
+   "nom": "Tuca de Navarro depuis Plan de Turpí",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.1,
+   "altMax": 3039,
+   "terrain": 6,
+   "depart": [
+    42.66775,
+    0.57832
+   ]
+  },
+  {
+   "id": "dest-node-5003256553",
+   "nom": "Tuca de O depuis La Moscuruela",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.7,
+   "altMax": 3065,
+   "terrain": 5,
+   "depart": [
+    42.65288,
+    0.52601
+   ]
+  },
+  {
+   "id": "dest-node-26864263",
+   "nom": "Tuca de Posets depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.6,
+   "altMax": 3368.6,
+   "terrain": 5,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-1250021817",
+   "nom": "Tuca de Sayó depuis Basa del Onso",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.1,
+   "altMax": 3215,
+   "terrain": 5,
+   "depart": [
+    42.67812,
+    0.65042
+   ]
+  },
+  {
+   "id": "dest-node-8247375821",
+   "nom": "Tucas de la Escaleta depuis Plan dera Artiga de Lin",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.4,
+   "altMax": 2687,
+   "terrain": 5,
+   "depart": [
+    42.67797,
+    0.7063
+   ]
+  },
+  {
+   "id": "dest-node-5003215081",
+   "nom": "Tuqueta Roya depuis Bordas de Viadós",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.2,
+   "altMax": 3266,
+   "terrain": 5,
+   "depart": [
+    42.66043,
+    0.37869
+   ]
+  },
+  {
+   "id": "dest-node-5155428040",
+   "nom": "Tusse de Maupás depuis Les Écharts",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 18,
+   "altMax": 2904,
+   "terrain": 6,
+   "depart": [
+    42.73682,
+    0.55621
+   ]
+  },
+  {
+   "id": "osm-8308432",
+   "nom": "Voie d'Aure",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 56,
+   "altMax": 2400,
+   "terrain": 2,
+   "depart": [
+    43.04243,
+    0.37995
+   ]
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "regles": 1,
+ "total": 38,
+ "randos": [
+  {
+   "id": "osm-17665635",
+   "nom": "Am Gleichen - Bergle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 935,
+   "depart": [
+    47.74662,
+    7.73656
+   ]
+  },
+  {
+   "id": "osm-902152",
+   "nom": "Breisgauer Weinweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 86.4,
+   "altMax": 408,
+   "terrain": 2,
+   "depart": [
+    48.35495,
+    7.87005
+   ]
+  },
+  {
+   "id": "osm-13971563",
+   "nom": "Chemin des Châteaux forts d'Alsace (CCFA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 87.8,
+   "altMax": 781,
+   "terrain": 2,
+   "depart": [
+    48.10019,
+    7.21503
+   ]
+  },
+  {
+   "id": "osm-11799933",
+   "nom": "Circuit de la Porte sud-ouest - Mulhouse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.9,
+   "altMax": 332,
+   "depart": [
+    47.7337,
+    7.31631
+   ]
+  },
+  {
+   "id": "osm-14552078",
+   "nom": "Circuit de Turckheim",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 494,
+   "terrain": 1,
+   "depart": [
+    48.09204,
+    7.24851
+   ]
+  },
+  {
+   "id": "osm-13345088",
+   "nom": "Circuit du Bollenberg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 339,
+   "depart": [
+    47.93955,
+    7.24731
+   ]
+  },
+  {
+   "id": "osm-14080170",
+   "nom": "Dachsrain - Hasbacher Höhe",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 1100,
+   "depart": [
+    47.84456,
+    7.90954
+   ]
+  },
+  {
+   "id": "osm-14080169",
+   "nom": "Hasbacher Höhe - Lailerhöhe",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 1100,
+   "depart": [
+    47.8339,
+    7.91597
+   ]
+  },
+  {
+   "id": "osm-21229318",
+   "nom": "Hexenboden - Josefle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 684,
+   "terrain": 2,
+   "depart": [
+    47.87558,
+    7.77807
+   ]
+  },
+  {
+   "id": "osm-19967672",
+   "nom": "Hexenbrünnli - Siegenbachhüsli",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 553,
+   "depart": [
+    47.66812,
+    7.68344
+   ]
+  },
+  {
+   "id": "osm-17665647",
+   "nom": "Hörnle - Stelli",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.2,
+   "altMax": 747,
+   "depart": [
+    47.72428,
+    7.71236
+   ]
+  },
+  {
+   "id": "osm-3434729",
+   "nom": "Jubiläumsweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 67,
+   "altMax": 831,
+   "terrain": 1,
+   "depart": [
+    47.45945,
+    7.7422
+   ]
+  },
+  {
+   "id": "osm-10576701",
+   "nom": "Kalkofen-Erlebnispfad",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 475,
+   "terrain": 2,
+   "depart": [
+    47.69177,
+    7.6749
+   ]
+  },
+  {
+   "id": "osm-17666729",
+   "nom": "Kastanienbaum - Gendarmenwegli",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 511,
+   "depart": [
+    47.66184,
+    7.70823
+   ]
+  },
+  {
+   "id": "osm-17813365",
+   "nom": "L'itinéraire Albert Schweitzer",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 22.8,
+   "altMax": 983,
+   "terrain": 1,
+   "depart": [
+    48.14093,
+    7.25893
+   ]
+  },
+  {
+   "id": "osm-17658490",
+   "nom": "Langecker Weide - Feuersteinfelsen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 1036,
+   "terrain": 1,
+   "depart": [
+    47.83616,
+    7.8014
+   ]
+  },
+  {
+   "id": "osm-18226084",
+   "nom": "Le chemin de mémoire des combats du 19 août 1914",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 393,
+   "depart": [
+    47.64426,
+    7.2906
+   ]
+  },
+  {
+   "id": "osm-18482686",
+   "nom": "Le Tour du Val d'Argent (N°19)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 985,
+   "depart": [
+    48.30326,
+    7.23025
+   ]
+  },
+  {
+   "id": "osm-17666732",
+   "nom": "Lochhalde - Saatschulhütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 515,
+   "depart": [
+    47.66451,
+    7.71313
+   ]
+  },
+  {
+   "id": "osm-17665650",
+   "nom": "Militärschlag - Stühle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 825,
+   "depart": [
+    47.71444,
+    7.70817
+   ]
+  },
+  {
+   "id": "osm-17666737",
+   "nom": "Nasse Küche - Saatschulhütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 589,
+   "depart": [
+    47.69215,
+    7.71028
+   ]
+  },
+  {
+   "id": "osm-17666736",
+   "nom": "Nasse Küche - Siegenbachmündung",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 590,
+   "depart": [
+    47.69215,
+    7.71028
+   ]
+  },
+  {
+   "id": "osm-1570861",
+   "nom": "Naturpfad Riegel am Kaiserstuhl",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.2,
+   "altMax": 236,
+   "depart": [
+    48.14734,
+    7.75211
+   ]
+  },
+  {
+   "id": "osm-3207735",
+   "nom": "Planetenweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.9,
+   "altMax": 326,
+   "terrain": 1,
+   "depart": [
+    47.98773,
+    7.89816
+   ]
+  },
+  {
+   "id": "osm-907994",
+   "nom": "Querweg Schwarzwald-Kaiserstuhl-Rhein",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 82.1,
+   "altMax": 481,
+   "terrain": 2,
+   "depart": [
+    48.04707,
+    8.25206
+   ]
+  },
+  {
+   "id": "osm-1507232",
+   "nom": "Rheinaueweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 115.8,
+   "altMax": 268,
+   "terrain": 1,
+   "depart": [
+    47.59269,
+    7.61003
+   ]
+  },
+  {
+   "id": "osm-2913666",
+   "nom": "Sentier de l'Ill",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 139.4,
+   "altMax": 641,
+   "terrain": 1,
+   "depart": [
+    47.45677,
+    7.26761
+   ]
+  },
+  {
+   "id": "osm-17658482",
+   "nom": "Stangebodenhütte - Langecker Weide",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 749,
+   "depart": [
+    47.81981,
+    7.80963
+   ]
+  },
+  {
+   "id": "osm-17665689",
+   "nom": "Steinenboden - Hexenplatz",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 945,
+   "depart": [
+    47.77321,
+    7.71146
+   ]
+  },
+  {
+   "id": "osm-17665644",
+   "nom": "Stelli - Stühle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 815,
+   "depart": [
+    47.73382,
+    7.72484
+   ]
+  },
+  {
+   "id": "osm-17665643",
+   "nom": "Stühle - Am Gleichen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 950,
+   "depart": [
+    47.72541,
+    7.72848
+   ]
+  },
+  {
+   "id": "osm-15269919",
+   "nom": "Tour de Thannenkirch",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 953,
+   "terrain": 1,
+   "depart": [
+    48.21479,
+    7.28969
+   ]
+  },
+  {
+   "id": "osm-17658483",
+   "nom": "Unterm Stuhlskopf - Stangebodenhütte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 989,
+   "terrain": 2,
+   "depart": [
+    47.81297,
+    7.80662
+   ]
+  },
+  {
+   "id": "osm-12909842",
+   "nom": "ViaRhenana (60)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.6,
+   "altMax": 272,
+   "depart": [
+    47.55356,
+    7.79003
+   ]
+  },
+  {
+   "id": "osm-18437249",
+   "nom": "Vignoble et Châteaux",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 583,
+   "terrain": 1,
+   "depart": [
+    48.04465,
+    7.2738
+   ]
+  },
+  {
+   "id": "osm-13800474",
+   "nom": "Walderlebnispfad Kandern",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 501,
+   "terrain": 1,
+   "depart": [
+    47.70563,
+    7.6735
+   ]
+  },
+  {
+   "id": "osm-9992224",
+   "nom": "Waldmatten - Im Riedle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 428,
+   "depart": [
+    48.11735,
+    7.68632
+   ]
+  },
+  {
+   "id": "osm-17665291",
+   "nom": "Zeiger - Hörnlebrunnen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 961,
+   "terrain": 1,
+   "depart": [
+    47.78098,
+    7.83803
+   ]
+  }
+ ]
+}

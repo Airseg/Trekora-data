@@ -1,0 +1,19 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-20260661",
+   "nom": "Le chemin des Druydes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5,
+   "altMax": 251,
+   "depart": [
+    46.86939,
+    3.36692
+   ]
+  }
+ ]
+}

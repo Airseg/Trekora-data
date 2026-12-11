@@ -1,0 +1,19 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-17475849",
+   "nom": "Entre Mare et Dunes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.1,
+   "altMax": 139,
+   "depart": [
+    49.63718,
+    -1.84422
+   ]
+  }
+ ]
+}

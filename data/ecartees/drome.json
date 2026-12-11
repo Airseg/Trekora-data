@@ -1,0 +1,178 @@
+{
+ "regles": 1,
+ "total": 13,
+ "randos": [
+  {
+   "id": "osm-5266706",
+   "nom": "Bel-Air",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 501,
+   "depart": [
+    44.23764,
+    5.18995
+   ]
+  },
+  {
+   "id": "osm-16772970",
+   "nom": "Bétoulet - Léouze",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 487,
+   "depart": [
+    44.50371,
+    4.55005
+   ]
+  },
+  {
+   "id": "osm-15782137",
+   "nom": "Le belvédère et le château de Chabrières",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.8,
+   "altMax": 287,
+   "depart": [
+    44.31803,
+    4.76048
+   ]
+  },
+  {
+   "id": "osm-18655371",
+   "nom": "Le Sentier des pichouns",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 1211,
+   "depart": [
+    44.13462,
+    5.30034
+   ]
+  },
+  {
+   "id": "osm-18804690",
+   "nom": "Mont Rosier - Montagut",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 389,
+   "depart": [
+    44.53461,
+    4.64297
+   ]
+  },
+  {
+   "id": "osm-3920730",
+   "nom": "Parcours des Princes Nassau",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.2,
+   "altMax": 99,
+   "depart": [
+    44.13656,
+    4.80453
+   ]
+  },
+  {
+   "id": "osm-3922950",
+   "nom": "Parcours romain",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.4,
+   "altMax": 99,
+   "depart": [
+    44.13304,
+    4.8093
+   ]
+  },
+  {
+   "id": "osm-17011229",
+   "nom": "Pins de Saint-Montan - La Mourade",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 363,
+   "depart": [
+    44.41127,
+    4.58492
+   ]
+  },
+  {
+   "id": "osm-17075322",
+   "nom": "Plaine du Feuillet - Plaine des Catalans",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 221,
+   "depart": [
+    44.31777,
+    4.56183
+   ]
+  },
+  {
+   "id": "osm-17895776",
+   "nom": "Sentier de la Sabranenque (PR 28)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.8,
+   "altMax": 259,
+   "depart": [
+    44.16675,
+    4.576
+   ]
+  },
+  {
+   "id": "osm-15740158",
+   "nom": "Tour des Baronnies provençales",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 120.5,
+   "altMax": 1302,
+   "terrain": 2,
+   "depart": [
+    44.43458,
+    5.35335
+   ]
+  },
+  {
+   "id": "osm-13890221",
+   "nom": "Tour du Massif d'Uchaux",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 43,
+   "altMax": 257,
+   "terrain": 2,
+   "depart": [
+    44.23961,
+    4.71427
+   ]
+  },
+  {
+   "id": "osm-11326735",
+   "nom": "Valbonne (PR 29)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 16.1,
+   "altMax": 345,
+   "depart": [
+    44.23873,
+    4.55303
+   ]
+  }
+ ]
+}

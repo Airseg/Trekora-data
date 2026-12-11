@@ -1,0 +1,601 @@
+{
+ "regles": 1,
+ "total": 45,
+ "randos": [
+  {
+   "id": "osm-16742568",
+   "nom": "? - Plat des Laires",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 1358,
+   "depart": [
+    44.63189,
+    4.04354
+   ]
+  },
+  {
+   "id": "osm-15576180",
+   "nom": "Bertras - Combe de Bonne Fille",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.2,
+   "altMax": 352,
+   "depart": [
+    44.40226,
+    4.33221
+   ]
+  },
+  {
+   "id": "osm-17531598",
+   "nom": "Chapelet - Croix de Chaumiène",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 1300,
+   "depart": [
+    44.70895,
+    4.1267
+   ]
+  },
+  {
+   "id": "osm-2958984",
+   "nom": "Chemin de Malevrère",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 1699,
+   "terrain": 2,
+   "depart": [
+    44.42601,
+    3.73919
+   ]
+  },
+  {
+   "id": "osm-17045578",
+   "nom": "Claud de Goudaud - Malbosc",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 331,
+   "depart": [
+    44.35584,
+    4.51342
+   ]
+  },
+  {
+   "id": "osm-16560914",
+   "nom": "Col du Merle - Col de Sucheyre",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 1232,
+   "depart": [
+    44.60988,
+    4.18555
+   ]
+  },
+  {
+   "id": "osm-16560091",
+   "nom": "Col du Merle - Le Pissas",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 1206,
+   "terrain": 2,
+   "depart": [
+    44.59985,
+    4.20957
+   ]
+  },
+  {
+   "id": "osm-16909176",
+   "nom": "Croix de Chaumiène - Cocu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 1410,
+   "depart": [
+    44.69164,
+    4.11132
+   ]
+  },
+  {
+   "id": "osm-14212722",
+   "nom": "Croix de l'Houme - La Chéoune",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 559,
+   "depart": [
+    44.64009,
+    4.45129
+   ]
+  },
+  {
+   "id": "osm-16560911",
+   "nom": "Cros de l'Aygue - Rocher des Barres",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.8,
+   "altMax": 1409,
+   "depart": [
+    44.61252,
+    4.16892
+   ]
+  },
+  {
+   "id": "osm-17593597",
+   "nom": "Fargebelle - Les Plaines",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 877,
+   "depart": [
+    44.66498,
+    4.21883
+   ]
+  },
+  {
+   "id": "osm-17743767",
+   "nom": "Fontfreyde - Col de Barbejo",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 1220,
+   "depart": [
+    44.64861,
+    4.19739
+   ]
+  },
+  {
+   "id": "osm-16773552",
+   "nom": "L'Abri des Dames - Louvatoux",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 510,
+   "depart": [
+    44.46515,
+    4.5194
+   ]
+  },
+  {
+   "id": "osm-16563513",
+   "nom": "La Grangette - Méjean",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 1440,
+   "terrain": 2,
+   "depart": [
+    44.61171,
+    4.1113
+   ]
+  },
+  {
+   "id": "osm-16855845",
+   "nom": "La Gravenne - Le Ranc Qualiou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 901,
+   "depart": [
+    44.69473,
+    4.21376
+   ]
+  },
+  {
+   "id": "osm-14010979",
+   "nom": "La Hâle - Le Gras",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 257,
+   "depart": [
+    44.49105,
+    4.34003
+   ]
+  },
+  {
+   "id": "osm-14069267",
+   "nom": "Le Charnier - Montagu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 383,
+   "depart": [
+    44.50292,
+    4.45419
+   ]
+  },
+  {
+   "id": "osm-16008005",
+   "nom": "Le Cros - Ranc de Bal",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 746,
+   "depart": [
+    44.58164,
+    4.23354
+   ]
+  },
+  {
+   "id": "osm-16909177",
+   "nom": "Le Fénadou - Croix de Chaumiène",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 1349,
+   "depart": [
+    44.69631,
+    4.17103
+   ]
+  },
+  {
+   "id": "osm-17984678",
+   "nom": "Le menhir, les Concluses (PR 27)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.9,
+   "altMax": 304,
+   "depart": [
+    44.18619,
+    4.40967
+   ]
+  },
+  {
+   "id": "osm-16897346",
+   "nom": "Le Passadou - Col d'Abraham",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 1314,
+   "terrain": 2,
+   "depart": [
+    44.65745,
+    4.11621
+   ]
+  },
+  {
+   "id": "osm-16897344",
+   "nom": "Le Passadou - Rocher des Taillades",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 1447,
+   "depart": [
+    44.65745,
+    4.11621
+   ]
+  },
+  {
+   "id": "osm-13808852",
+   "nom": "Le Pont du Tarn (23)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 20.2,
+   "altMax": 1371,
+   "terrain": 1,
+   "depart": [
+    44.36392,
+    3.74531
+   ]
+  },
+  {
+   "id": "osm-16786058",
+   "nom": "Le Ranc Qualiou - Le Fénadou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 1046,
+   "depart": [
+    44.69631,
+    4.17103
+   ]
+  },
+  {
+   "id": "osm-15534985",
+   "nom": "Les Costes - Pas des Pigeons",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 463,
+   "depart": [
+    44.40037,
+    4.33698
+   ]
+  },
+  {
+   "id": "osm-15913379",
+   "nom": "Les Costes 1 - Col d'Eyrole",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 663,
+   "depart": [
+    44.40537,
+    4.4953
+   ]
+  },
+  {
+   "id": "osm-21231989",
+   "nom": "Les dolmens de la grande Pallières",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 442,
+   "terrain": 2,
+   "depart": [
+    44.04855,
+    3.95244
+   ]
+  },
+  {
+   "id": "osm-16757711",
+   "nom": "Les Mourades - L'Abri des Dames",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 390,
+   "depart": [
+    44.47092,
+    4.48384
+   ]
+  },
+  {
+   "id": "osm-17743768",
+   "nom": "Les Plaines - Fontfreyde",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 1032,
+   "depart": [
+    44.65669,
+    4.21734
+   ]
+  },
+  {
+   "id": "osm-13713230",
+   "nom": "Les Puechs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.6,
+   "altMax": 433,
+   "terrain": 1,
+   "depart": [
+    44.11155,
+    3.94216
+   ]
+  },
+  {
+   "id": "osm-15576177",
+   "nom": "Notre-Dame des Songes - Plot de la Molle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 362,
+   "depart": [
+    44.3825,
+    4.29618
+   ]
+  },
+  {
+   "id": "osm-15534984",
+   "nom": "Pas des Pigeons - Col de la Cize",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 549,
+   "terrain": 3,
+   "depart": [
+    44.38072,
+    4.31149
+   ]
+  },
+  {
+   "id": "osm-14980607",
+   "nom": "Pertus de Fabria - Le Charnier",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 315,
+   "depart": [
+    44.48384,
+    4.44443
+   ]
+  },
+  {
+   "id": "osm-17075316",
+   "nom": "Plaine du Cayre - Claud de Goudaud",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 293,
+   "depart": [
+    44.35229,
+    4.54467
+   ]
+  },
+  {
+   "id": "osm-16008006",
+   "nom": "Ranc de Bal - Rabié",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 765,
+   "depart": [
+    44.58313,
+    4.24763
+   ]
+  },
+  {
+   "id": "osm-17895776",
+   "nom": "Sentier de la Sabranenque (PR 28)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.8,
+   "altMax": 259,
+   "depart": [
+    44.16675,
+    4.576
+   ]
+  },
+  {
+   "id": "osm-9900520",
+   "nom": "Sentier de Mas Camargues",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 1401,
+   "terrain": 2,
+   "depart": [
+    44.3956,
+    3.82215
+   ]
+  },
+  {
+   "id": "osm-16704030",
+   "nom": "Serpentière - Colombou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 456,
+   "depart": [
+    44.35981,
+    4.29081
+   ]
+  },
+  {
+   "id": "osm-14063158",
+   "nom": "Serre Juillet - Serre de Rimbaud",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 379,
+   "depart": [
+    44.46783,
+    4.38684
+   ]
+  },
+  {
+   "id": "osm-15536351",
+   "nom": "Sicouzac - Col de la Cize",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 465,
+   "depart": [
+    44.37713,
+    4.32205
+   ]
+  },
+  {
+   "id": "osm-15536350",
+   "nom": "Sicouzac - Pas des Pigeons",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 453,
+   "depart": [
+    44.39139,
+    4.32663
+   ]
+  },
+  {
+   "id": "dest-node-4996347151",
+   "nom": "Signal de Ventalon depuis Jalcreste",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.9,
+   "altMax": 1350,
+   "depart": [
+    44.28094,
+    3.78761
+   ]
+  },
+  {
+   "id": "osm-14076068",
+   "nom": "Tête de Crespi - Clos de Vernet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 417,
+   "depart": [
+    44.5279,
+    4.47001
+   ]
+  },
+  {
+   "id": "osm-11326735",
+   "nom": "Valbonne (PR 29)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 16.1,
+   "altMax": 345,
+   "depart": [
+    44.23873,
+    4.55303
+   ]
+  },
+  {
+   "id": "osm-15612200",
+   "nom": "Valos - Montagu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 390,
+   "depart": [
+    44.49548,
+    4.46424
+   ]
+  }
+ ]
+}

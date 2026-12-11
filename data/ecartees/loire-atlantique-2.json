@@ -1,0 +1,205 @@
+{
+ "regles": 1,
+ "total": 15,
+ "randos": [
+  {
+   "id": "osm-6459322",
+   "nom": "149",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.9,
+   "altMax": 32,
+   "depart": [
+    47.02042,
+    -1.77434
+   ]
+  },
+  {
+   "id": "osm-7370871",
+   "nom": "Autour du Bourg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8,
+   "altMax": 21,
+   "depart": [
+    47.10758,
+    -1.9469
+   ]
+  },
+  {
+   "id": "osm-2927887",
+   "nom": "Chemin Côtier",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 12.3,
+   "altMax": 32,
+   "depart": [
+    47.25381,
+    -2.33708
+   ]
+  },
+  {
+   "id": "osm-7087733",
+   "nom": "Circuit des Templiers",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 22.3,
+   "altMax": 26,
+   "depart": [
+    47.1028,
+    -1.86555
+   ]
+  },
+  {
+   "id": "osm-18734784",
+   "nom": "Circuit des Vignes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.6,
+   "altMax": 32,
+   "depart": [
+    47.53226,
+    -2.44479
+   ]
+  },
+  {
+   "id": "osm-6728984",
+   "nom": "La pointe de Merquel (La pointe de Merquel)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.1,
+   "altMax": 10,
+   "terrain": 1,
+   "depart": [
+    47.40864,
+    -2.46444
+   ]
+  },
+  {
+   "id": "osm-6180440",
+   "nom": "Le Pont de l'Essart",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.1,
+   "altMax": 9,
+   "depart": [
+    46.99498,
+    -1.81613
+   ]
+  },
+  {
+   "id": "osm-6180014",
+   "nom": "Les Ajoncs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.5,
+   "altMax": 38,
+   "depart": [
+    47.02069,
+    -1.8501
+   ]
+  },
+  {
+   "id": "osm-6184833",
+   "nom": "Les Hauts du Treil",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.1,
+   "altMax": 27,
+   "depart": [
+    47.00342,
+    -1.82265
+   ]
+  },
+  {
+   "id": "osm-6352467",
+   "nom": "Les Landas",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.4,
+   "altMax": 20,
+   "depart": [
+    47.10868,
+    -1.73508
+   ]
+  },
+  {
+   "id": "osm-4021937",
+   "nom": "Les Portes de l'île",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.1,
+   "altMax": 11,
+   "depart": [
+    46.9372,
+    -2.16661
+   ]
+  },
+  {
+   "id": "osm-6737459",
+   "nom": "Promenade de l'Estuaire",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.5,
+   "altMax": 10,
+   "depart": [
+    47.28904,
+    -2.02715
+   ]
+  },
+  {
+   "id": "osm-20624034",
+   "nom": "Sentier de la Chapelle de Planté (11)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.6,
+   "altMax": 38,
+   "depart": [
+    47.46332,
+    -1.92705
+   ]
+  },
+  {
+   "id": "osm-2924075",
+   "nom": "Sur les traces de Monsieur Hulot",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet",
+    "terrain militaire"
+   ],
+   "km": 19.5,
+   "altMax": 47,
+   "depart": [
+    47.23774,
+    -2.28911
+   ]
+  },
+  {
+   "id": "osm-5304510",
+   "nom": "Tour du Lac",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.8,
+   "altMax": 15,
+   "depart": [
+    47.53826,
+    -1.8824
+   ]
+  }
+ ]
+}

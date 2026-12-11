@@ -1,0 +1,71 @@
+{
+ "regles": 1,
+ "total": 5,
+ "randos": [
+  {
+   "id": "osm-15622079",
+   "nom": "De Mornant à Riverie",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 708,
+   "depart": [
+    45.61855,
+    4.67622
+   ]
+  },
+  {
+   "id": "osm-7415763",
+   "nom": "La Voie Romaine",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.7,
+   "altMax": 794,
+   "depart": [
+    45.73826,
+    4.65518
+   ]
+  },
+  {
+   "id": "osm-11164949",
+   "nom": "Les Carrières (1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.6,
+   "altMax": 291,
+   "depart": [
+    45.91314,
+    4.70127
+   ]
+  },
+  {
+   "id": "osm-18224356",
+   "nom": "Parcours Corniche de la Saône",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2,
+   "altMax": 223,
+   "depart": [
+    45.7716,
+    4.81666
+   ]
+  },
+  {
+   "id": "osm-18146869",
+   "nom": "Parcours de la Grande Côte",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.7,
+   "altMax": 251,
+   "depart": [
+    45.77421,
+    4.83123
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "regles": 1,
+ "total": 25,
+ "randos": [
+  {
+   "id": "osm-14904318",
+   "nom": "Balcon du Téléphérique",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.7,
+   "altMax": 1256,
+   "terrain": 1,
+   "depart": [
+    46.14409,
+    6.19117
+   ]
+  },
+  {
+   "id": "osm-7411016",
+   "nom": "Chemin du Foron",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 22.8,
+   "altMax": 574,
+   "terrain": 1,
+   "depart": [
+    46.2559,
+    6.3046
+   ]
+  },
+  {
+   "id": "osm-14957404",
+   "nom": "Chemin du Funiculaire",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.7,
+   "altMax": 1098,
+   "terrain": 2,
+   "depart": [
+    46.16019,
+    6.20648
+   ]
+  },
+  {
+   "id": "osm-1215093",
+   "nom": "Corsier - Gy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.2,
+   "altMax": 455,
+   "depart": [
+    46.25263,
+    6.25819
+   ]
+  },
+  {
+   "id": "osm-1215098",
+   "nom": "Corsier Port - Les Bouchilles",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.2,
+   "altMax": 428,
+   "depart": [
+    46.25946,
+    6.21967
+   ]
+  },
+  {
+   "id": "osm-1215089",
+   "nom": "Gy - Les Longerayes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.6,
+   "altMax": 477,
+   "depart": [
+    46.25263,
+    6.25819
+   ]
+  },
+  {
+   "id": "osm-1214730",
+   "nom": "Jussy l'Eglise - Les Blessonniers",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.9,
+   "altMax": 476,
+   "depart": [
+    46.23564,
+    6.26582
+   ]
+  },
+  {
+   "id": "osm-6878170",
+   "nom": "La Bresse Comtoise",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 105.7,
+   "altMax": 426,
+   "depart": [
+    46.79557,
+    5.60892
+   ]
+  },
+  {
+   "id": "osm-8057196",
+   "nom": "La Chaux Sèche",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.9,
+   "altMax": 1237,
+   "depart": [
+    46.53791,
+    6.13095
+   ]
+  },
+  {
+   "id": "osm-6685629",
+   "nom": "La Colonne (2)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 906,
+   "terrain": 2,
+   "depart": [
+    46.15845,
+    5.61879
+   ]
+  },
+  {
+   "id": "osm-8062162",
+   "nom": "La Dôle",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 1675,
+   "terrain": 1,
+   "depart": [
+    46.4259,
+    6.09948
+   ]
+  },
+  {
+   "id": "osm-10695325",
+   "nom": "La Ronde des Deux Villages (8)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 968,
+   "depart": [
+    46.8233,
+    6.30829
+   ]
+  },
+  {
+   "id": "osm-6685631",
+   "nom": "Les Balcons du Lac de Nantua (5)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 28,
+   "altMax": 1126,
+   "terrain": 2,
+   "depart": [
+    46.17079,
+    5.57617
+   ]
+  },
+  {
+   "id": "osm-14980808",
+   "nom": "Paysages Franco-Suisses",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.8,
+   "altMax": 480,
+   "depart": [
+    46.14308,
+    6.0626
+   ]
+  },
+  {
+   "id": "osm-7505679",
+   "nom": "Randonnée la Vierge de Diesse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.1,
+   "altMax": 744,
+   "depart": [
+    46.28452,
+    5.60684
+   ]
+  },
+  {
+   "id": "osm-17552897",
+   "nom": "Sentier du Berger des Vaches",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.8,
+   "altMax": 961,
+   "depart": [
+    46.81037,
+    6.25097
+   ]
+  },
+  {
+   "id": "osm-21361163",
+   "nom": "Sentier du Rhône (101)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 20.3,
+   "altMax": 432,
+   "depart": [
+    46.17841,
+    6.00024
+   ]
+  },
+  {
+   "id": "osm-17552449",
+   "nom": "Sentier du Village de Bonevaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 1046,
+   "depart": [
+    46.80757,
+    6.18353
+   ]
+  },
+  {
+   "id": "osm-6391596",
+   "nom": "Tour de la Haute Bienne (THB)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 102.5,
+   "altMax": 1309,
+   "terrain": 2,
+   "depart": [
+    46.39084,
+    5.86427
+   ]
+  },
+  {
+   "id": "osm-4752534",
+   "nom": "Tour de Saint-Amand",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.6,
+   "altMax": 914,
+   "terrain": 1,
+   "depart": [
+    46.21724,
+    5.69434
+   ]
+  },
+  {
+   "id": "osm-5160647",
+   "nom": "Tour du Crêt Torcet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.4,
+   "altMax": 972,
+   "terrain": 1,
+   "depart": [
+    46.16834,
+    5.66134
+   ]
+  },
+  {
+   "id": "osm-15019343",
+   "nom": "Tour du Haut Jura Sud",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 95.8,
+   "altMax": 1318,
+   "terrain": 2,
+   "depart": [
+    46.37028,
+    5.95349
+   ]
+  },
+  {
+   "id": "osm-6247442",
+   "nom": "Tour du Lac de Vouglans",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 83.3,
+   "altMax": 648,
+   "terrain": 1,
+   "depart": [
+    46.46266,
+    5.68633
+   ]
+  },
+  {
+   "id": "osm-15005324",
+   "nom": "Une boucle à saute frontière",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8,
+   "altMax": 431,
+   "depart": [
+    46.13751,
+    6.01067
+   ]
+  },
+  {
+   "id": "osm-1230525",
+   "nom": "Veyrier - Grande Tuillière",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.5,
+   "altMax": 427,
+   "depart": [
+    46.16723,
+    6.18682
+   ]
+  }
+ ]
+}

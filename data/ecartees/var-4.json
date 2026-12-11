@@ -1,0 +1,624 @@
+{
+ "regles": 1,
+ "total": 46,
+ "randos": [
+  {
+   "id": "osm-6105302",
+   "nom": "(Sentier marron)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 806,
+   "terrain": 2,
+   "depart": [
+    43.52931,
+    5.56921
+   ]
+  },
+  {
+   "id": "osm-21153120",
+   "nom": "Balade de la Pierre",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.9,
+   "altMax": 586,
+   "depart": [
+    43.90923,
+    5.71687
+   ]
+  },
+  {
+   "id": "osm-21153116",
+   "nom": "Balade de Montjustin à Céreste",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 570,
+   "depart": [
+    43.85472,
+    5.6244
+   ]
+  },
+  {
+   "id": "osm-21153119",
+   "nom": "Balade du Gué du Reculon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.5,
+   "altMax": 587,
+   "depart": [
+    43.90734,
+    5.71557
+   ]
+  },
+  {
+   "id": "osm-21153114",
+   "nom": "Balade du Roure",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.6,
+   "altMax": 653,
+   "depart": [
+    43.91062,
+    5.71272
+   ]
+  },
+  {
+   "id": "dest-node-338805769",
+   "nom": "Baou de Vespres depuis La Torque",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 5.1,
+   "altMax": 1010,
+   "terrain": 5,
+   "depart": [
+    43.525,
+    5.63267
+   ]
+  },
+  {
+   "id": "osm-21157471",
+   "nom": "Belvédère de Vachères",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 18.8,
+   "altMax": 868,
+   "terrain": 2,
+   "depart": [
+    43.93148,
+    5.63681
+   ]
+  },
+  {
+   "id": "osm-21157457",
+   "nom": "Boucle de Palus",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.1,
+   "altMax": 942,
+   "depart": [
+    43.99058,
+    6.22374
+   ]
+  },
+  {
+   "id": "osm-21170797",
+   "nom": "Chemin de Revest à Saint-Michel",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.5,
+   "altMax": 819,
+   "depart": [
+    43.97133,
+    5.67119
+   ]
+  },
+  {
+   "id": "osm-21183611",
+   "nom": "Crête de l'Ourbes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 23.9,
+   "altMax": 1212,
+   "terrain": 2,
+   "depart": [
+    43.83822,
+    6.21708
+   ]
+  },
+  {
+   "id": "osm-21183614",
+   "nom": "Des pigeonniers de Limans au hameau des Ybourgues",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 812,
+   "depart": [
+    43.98539,
+    5.72944
+   ]
+  },
+  {
+   "id": "osm-16054737",
+   "nom": "Du poteau RE 09 au poteau RE 10 (RE09-RE10)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 585,
+   "depart": [
+    43.40861,
+    5.64074
+   ]
+  },
+  {
+   "id": "osm-19820227",
+   "nom": "ETx2 - Les Marres (ETx2 - Les Marres)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.6,
+   "altMax": 631,
+   "depart": [
+    43.40571,
+    5.46838
+   ]
+  },
+  {
+   "id": "osm-21200095",
+   "nom": "Glacière des Buissières",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3,
+   "altMax": 580,
+   "depart": [
+    43.96868,
+    5.88901
+   ]
+  },
+  {
+   "id": "osm-21200100",
+   "nom": "Grotte de la Baume Bonne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4,
+   "altMax": 480,
+   "depart": [
+    43.69786,
+    6.03869
+   ]
+  },
+  {
+   "id": "osm-21212171",
+   "nom": "Gubian par le Chastellas",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.3,
+   "altMax": 873,
+   "depart": [
+    44.01606,
+    5.68213
+   ]
+  },
+  {
+   "id": "osm-21212164",
+   "nom": "Lac de Sainte-Croix par le chemin de Quinson",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.4,
+   "altMax": 578,
+   "depart": [
+    43.84344,
+    6.21919
+   ]
+  },
+  {
+   "id": "osm-21212165",
+   "nom": "Le Castillon par les Baumes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 824,
+   "depart": [
+    43.84665,
+    6.22259
+   ]
+  },
+  {
+   "id": "osm-9512858",
+   "nom": "Le mont du Marseillais",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.9,
+   "altMax": 629,
+   "terrain": 2,
+   "depart": [
+    43.35891,
+    5.57478
+   ]
+  },
+  {
+   "id": "osm-9505047",
+   "nom": "Le Regagnas",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 712,
+   "depart": [
+    43.39908,
+    5.66351
+   ]
+  },
+  {
+   "id": "osm-21212149",
+   "nom": "Liaison Sainte Croix à Lauze - Vachères",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 847,
+   "depart": [
+    43.90773,
+    5.61587
+   ]
+  },
+  {
+   "id": "osm-21183575",
+   "nom": "Mariaudis",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 14.9,
+   "altMax": 793,
+   "depart": [
+    43.95948,
+    5.78077
+   ]
+  },
+  {
+   "id": "osm-21188376",
+   "nom": "Mariaudis",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.5,
+   "altMax": 734,
+   "depart": [
+    43.95948,
+    5.78077
+   ]
+  },
+  {
+   "id": "osm-21188361",
+   "nom": "Notre-Dame sur Verdon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.5,
+   "altMax": 482,
+   "depart": [
+    43.72215,
+    6.06447
+   ]
+  },
+  {
+   "id": "osm-6288807",
+   "nom": "Petit Tour de la Montagne de Lure",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 60.8,
+   "altMax": 1427,
+   "terrain": 1,
+   "depart": [
+    44.13369,
+    5.65983
+   ]
+  },
+  {
+   "id": "osm-21188363",
+   "nom": "Plaine de Millarettes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.8,
+   "altMax": 633,
+   "depart": [
+    43.81648,
+    6.0918
+   ]
+  },
+  {
+   "id": "osm-21212176",
+   "nom": "Plateau de Majargues",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 903,
+   "depart": [
+    43.9854,
+    5.73013
+   ]
+  },
+  {
+   "id": "osm-21188359",
+   "nom": "Pont romain - Chapelle Saint-André",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.6,
+   "altMax": 894,
+   "terrain": 1,
+   "depart": [
+    43.9548,
+    6.2535
+   ]
+  },
+  {
+   "id": "osm-21188395",
+   "nom": "Prieuré de Carluc",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 7.5,
+   "altMax": 461,
+   "depart": [
+    43.85738,
+    5.59405
+   ]
+  },
+  {
+   "id": "osm-21188364",
+   "nom": "Promenade du Verdon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.1,
+   "altMax": 319,
+   "depart": [
+    43.75598,
+    5.89107
+   ]
+  },
+  {
+   "id": "osm-9382806",
+   "nom": "Sentier de grande randonnée 2013 (GR Pays 2013)",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 154.3,
+   "altMax": 870,
+   "terrain": 4,
+   "depart": [
+    43.37642,
+    5.35873
+   ]
+  },
+  {
+   "id": "osm-5809991",
+   "nom": "Sentier de l'Imbut",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.3,
+   "altMax": 791,
+   "terrain": 3,
+   "depart": [
+    43.73777,
+    6.34459
+   ]
+  },
+  {
+   "id": "osm-6721794",
+   "nom": "Sentier de Véris",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 9.7,
+   "altMax": 686,
+   "depart": [
+    43.73294,
+    6.17695
+   ]
+  },
+  {
+   "id": "osm-6105306",
+   "nom": "Sentier des deux aiguilles (9)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.9,
+   "altMax": 925,
+   "terrain": 4,
+   "depart": [
+    43.52104,
+    5.59025
+   ]
+  },
+  {
+   "id": "osm-5809993",
+   "nom": "Sentier du Bastidon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.8,
+   "altMax": 1381,
+   "terrain": 2,
+   "depart": [
+    43.78588,
+    6.30044
+   ]
+  },
+  {
+   "id": "osm-21200172",
+   "nom": "Sommet du Chiran par les Chauvets (1 905 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 1903,
+   "terrain": 1,
+   "depart": [
+    43.863,
+    6.3255
+   ]
+  },
+  {
+   "id": "osm-21219657",
+   "nom": "Sommet du Pavillon (1 625 m) depuis Courchon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 1473,
+   "terrain": 1,
+   "depart": [
+    43.84954,
+    6.24725
+   ]
+  },
+  {
+   "id": "osm-21196448",
+   "nom": "Tour de Barbin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.3,
+   "altMax": 1453,
+   "depart": [
+    43.78041,
+    6.34286
+   ]
+  },
+  {
+   "id": "osm-21196425",
+   "nom": "Tour de Cabane",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 776,
+   "depart": [
+    43.99706,
+    5.84081
+   ]
+  },
+  {
+   "id": "osm-6309175",
+   "nom": "Tour de Chénerilles (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.8,
+   "altMax": 835,
+   "depart": [
+    44.0403,
+    6.04211
+   ]
+  },
+  {
+   "id": "osm-21196466",
+   "nom": "Tour de Reillanne - Villemus",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 23,
+   "altMax": 673,
+   "depart": [
+    43.87874,
+    5.70202
+   ]
+  },
+  {
+   "id": "osm-21196437",
+   "nom": "Tour des Vignes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5,
+   "altMax": 508,
+   "depart": [
+    43.93627,
+    5.83833
+   ]
+  },
+  {
+   "id": "osm-11301315",
+   "nom": "Tour du lac d'Esparron",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 66.2,
+   "altMax": 575,
+   "terrain": 2,
+   "depart": [
+    43.69,
+    5.92423
+   ]
+  },
+  {
+   "id": "osm-13131484",
+   "nom": "Tour du Pâty",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 769,
+   "depart": [
+    43.98955,
+    5.71987
+   ]
+  },
+  {
+   "id": "osm-21196487",
+   "nom": "Tour du Village",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.8,
+   "altMax": 613,
+   "depart": [
+    43.97165,
+    5.6731
+   ]
+  },
+  {
+   "id": "osm-21196427",
+   "nom": "Vieux Montlaux",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.7,
+   "altMax": 716,
+   "depart": [
+    44.04561,
+    5.84502
+   ]
+  }
+ ]
+}

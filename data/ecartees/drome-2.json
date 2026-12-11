@@ -1,0 +1,60 @@
+{
+ "regles": 1,
+ "total": 4,
+ "randos": [
+  {
+   "id": "osm-19918225",
+   "nom": "Au Fil de la Bourne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 33.5,
+   "altMax": 1063,
+   "terrain": 2,
+   "depart": [
+    45.06015,
+    5.2462
+   ]
+  },
+  {
+   "id": "dest-way-121149696",
+   "nom": "Étang des Meuniers depuis Thodure",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.4,
+   "altMax": 506,
+   "depart": [
+    45.31793,
+    5.16936
+   ]
+  },
+  {
+   "id": "osm-15741503",
+   "nom": "Sentier Pilat",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5,
+   "altMax": 946,
+   "depart": [
+    45.43005,
+    4.59545
+   ]
+  },
+  {
+   "id": "osm-17671352",
+   "nom": "Tour des Monts du Matin",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 68.8,
+   "altMax": 1292,
+   "terrain": 2,
+   "depart": [
+    45.06015,
+    5.2462
+   ]
+  }
+ ]
+}

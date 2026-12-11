@@ -1,7 +1,8 @@
 name: Tri des photos par analyse d'image
 
-# Regarde chaque photo d'une zone (modèle CLIP) et retire celles qu'on ne verra pas en marchant :
-# stations de ski, gens, voitures, routes, maisons, bâtiments, avions, intérieurs…
+# Regarde chaque photo d'une zone (CLIP ViT-L/14 + modèle appris sur les refus de Romane + beauté, netteté,
+# couleurs) et retire celles qu'on ne verra pas en marchant ou qui ne donnent pas envie.
+# apprendre = 1 : (ré)apprend le modèle sur data/photos-refusees.json au lieu de trier une zone.
 # Lancé automatiquement après les photos Mapillary d'une zone.
 on:
   workflow_dispatch:
@@ -13,6 +14,10 @@ on:
         description: Numéro du passage (laisser 1)
         required: false
         default: '1'
+      apprendre:
+        description: '1 = apprendre le tri sur les photos refusées par Romane (zone ignorée)'
+        required: false
+        default: '0'
       essai:
         description: '1 = seulement afficher les photos écartées, sans rien modifier'
         required: false
@@ -29,7 +34,7 @@ concurrency:
 jobs:
   tri:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: ${{ inputs.apprendre == '1' && 330 || 120 }}
     env:
       DOSSIER: data
       ESSAI: ${{ inputs.essai }}
@@ -48,18 +53,30 @@ jobs:
           path: |
             /tmp/hf
             ~/.cache/pip
-          key: clip-vit-b32-v1
+          key: clip-vit-l14-v2
       - name: Installer
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "transformers<5" pillow requests
+          pip install -q "transformers<5" pillow requests numpy scikit-learn
+      - name: Apprendre sur les photos refusées
+        if: inputs.apprendre == '1'
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+        run: |
+          python -u scripts/apprendre-tri.py
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          git add scripts/modele-refus.json rapport
+          git commit -q -m "Tri des photos : modèle appris sur les refus de Romane"
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 15; done
       - name: Analyser les photos
+        if: inputs.apprendre != '1'
         env:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
         id: tri
         run: python -u scripts/tri-images.py "${{ inputs.zone }}"
       - name: Enregistrer
-        if: inputs.essai != '1'
+        if: inputs.essai != '1' && inputs.apprendre != '1'
         run: |
           cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
           cp "data/tri/${{ inputs.zone }}.json" /tmp/tri.json
@@ -80,7 +97,7 @@ jobs:
           done
           exit 1
       - name: Passage suivant
-        if: steps.tri.outputs.incomplet == 'oui' && inputs.essai != '1' && inputs.passe < 6
+        if: steps.tri.outputs.incomplet == 'oui' && inputs.essai != '1' && inputs.apprendre != '1' && inputs.passe < 8
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run tri.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"

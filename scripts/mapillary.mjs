@@ -6,6 +6,7 @@
 
 import { appendFileSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
+import { refusee } from './filtre-photos.mjs';
 
 const zone = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'data'}/randos-${zone}.json`;
@@ -127,6 +128,7 @@ for (const [i, r] of randos.entries()) {
 
   const cands = [];
   for (const im of vus.values()) {
+    if (refusee(`mly:${im.id}`)) continue; // refusée à la main par Romane
     if (im.is_pano || /spherical|equirect|fisheye/i.test(im.camera_type ?? '')) continue; // photos 360° : illisibles en vignette
     if (im.width && im.height && im.height > im.width) continue; // paysage = format horizontal
     const date = im.captured_at ? new Date(im.captured_at) : null;

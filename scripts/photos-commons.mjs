@@ -4,7 +4,7 @@
 // Modifie assets/data/randos-<region>.json (champ photo).
 
 import { readFile, writeFile } from 'node:fs/promises';
-import { pasUnPaysage, photoDouteuse } from './filtre-photos.mjs';
+import { pasUnPaysage, photoDouteuse, refusee } from './filtre-photos.mjs';
 
 const region = process.argv[2] ?? 'grenoble';
 const fichier = `${process.env.DOSSIER ?? 'assets/data'}/randos-${region}.json`;
@@ -80,9 +80,9 @@ for (const [i, r] of randos.entries()) {
   // Destination (fin de l'aller) pour les randos « destination », milieu du tracé sinon.
   const p = r.id.startsWith('dest-') ? r.trace.at(-1) : r.trace[Math.floor(r.trace.length / 2)];
   const cles = mots(r.nom.split(' depuis ')[0]);
-  let pages = await chercher(p[0], p[1], 1500);
+  // Romane (11 déc.) : la photo doit montrer ce qu'on voit sur CETTE rando : plus de recherche à 5 km.
+  const pages = await chercher(p[0], p[1], 600);
   if (pages === null) continue;
-  if (pages.length < 3) pages = pages.concat((await chercher(p[0], p[1], 5000)) ?? []);
   let meilleure = null;
   let score = -Infinity;
   for (const pg of pages) {
@@ -90,6 +90,9 @@ for (const [i, r] of randos.entries()) {
     if (!ii || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (ii.width < 1000 || ii.width < ii.height * 1.15) continue; // paysage, assez grande
     if (pasUnPaysage(pg.title, pg.categories)) continue; // pas de gros plans, objets, gens
+    const c0 = pg.coordinates?.[0];
+    if (!c0 || refusee(ii.thumburl ?? ii.url)) continue;
+    if (!r.trace.some((t) => Math.hypot((t[0] - c0.lat) * 111, (t[1] - c0.lon) * 78) < 0.5)) continue; // près du chemin
     const titre = sansAccent(pg.title);
     let s = cles.filter((m) => titre.includes(m)).length * 3;
     const c = pg.coordinates?.[0];

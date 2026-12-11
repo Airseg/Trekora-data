@@ -1,0 +1,98 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-21166008",
+   "nom": "Au cœur des deux vallées",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.2,
+   "altMax": 114,
+   "depart": [
+    49.73902,
+    0.39271
+   ]
+  },
+  {
+   "id": "osm-6466215",
+   "nom": "Circuit d'Ectot-les-Baons - Relais du Gal",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.1,
+   "altMax": 150,
+   "depart": [
+    49.64076,
+    0.80567
+   ]
+  },
+  {
+   "id": "osm-21369802",
+   "nom": "Circuit des Chênes (39)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.3,
+   "altMax": 109,
+   "depart": [
+    49.6826,
+    0.20535
+   ]
+  },
+  {
+   "id": "osm-20337367",
+   "nom": "La Basse Vallée de la Durdent",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 15,
+   "depart": [
+    49.83472,
+    0.62633
+   ]
+  },
+  {
+   "id": "osm-15422175",
+   "nom": "La Valleuse D'Antifer (37)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 108,
+   "depart": [
+    49.68858,
+    0.16796
+   ]
+  },
+  {
+   "id": "osm-6488550",
+   "nom": "La voie romaine (59)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.4,
+   "altMax": 159,
+   "depart": [
+    49.67588,
+    0.78411
+   ]
+  },
+  {
+   "id": "osm-14399400",
+   "nom": "Le vert buisson (11)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9,
+   "altMax": 131,
+   "depart": [
+    49.66661,
+    0.69305
+   ]
+  }
+ ]
+}

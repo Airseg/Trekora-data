@@ -1,0 +1,112 @@
+{
+ "regles": 1,
+ "total": 8,
+ "randos": [
+  {
+   "id": "osm-20702603",
+   "nom": "Autour du Mont Touleur",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 534,
+   "depart": [
+    46.90256,
+    3.97708
+   ]
+  },
+  {
+   "id": "osm-2013308",
+   "nom": "La Fontaine de Saint-Émilien (71409_circuit_pr6.xy)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 468,
+   "depart": [
+    46.91397,
+    4.47031
+   ]
+  },
+  {
+   "id": "osm-2019671",
+   "nom": "La Ronde des Mineurs (RM)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 19.3,
+   "altMax": 615,
+   "depart": [
+    46.96686,
+    4.05237
+   ]
+  },
+  {
+   "id": "osm-2018987",
+   "nom": "Le Jeu et les Moulins (JM)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 11,
+   "altMax": 394,
+   "depart": [
+    46.89012,
+    4.08878
+   ]
+  },
+  {
+   "id": "osm-3878591",
+   "nom": "Sentier Bibracte - Alésia",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 118.3,
+   "altMax": 784,
+   "terrain": 1,
+   "depart": [
+    47.53861,
+    4.49081
+   ]
+  },
+  {
+   "id": "osm-7548880",
+   "nom": "Sur les traces de Vercingétorix",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 405,
+   "depart": [
+    47.52349,
+    4.51179
+   ]
+  },
+  {
+   "id": "osm-12818967",
+   "nom": "Tour de L'Avallonnais (TAV)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 172.7,
+   "altMax": 460,
+   "depart": [
+    47.56161,
+    3.63293
+   ]
+  },
+  {
+   "id": "osm-7554322",
+   "nom": "Tour des Roches de Saffres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.7,
+   "altMax": 512,
+   "depart": [
+    47.3974,
+    4.54151
+   ]
+  }
+ ]
+}

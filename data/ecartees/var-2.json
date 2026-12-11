@@ -1,0 +1,73 @@
+{
+ "regles": 1,
+ "total": 5,
+ "randos": [
+  {
+   "id": "osm-19801579",
+   "nom": "Le sentier du Littoral – Bormes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.2,
+   "altMax": 40,
+   "terrain": 1,
+   "depart": [
+    43.13787,
+    6.37744
+   ]
+  },
+  {
+   "id": "osm-19791368",
+   "nom": "Le sentier du Littoral – Cap Blanc",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 20.7,
+   "altMax": 53,
+   "terrain": 2,
+   "depart": [
+    43.11764,
+    6.24978
+   ]
+  },
+  {
+   "id": "osm-21706107",
+   "nom": "Sentier du littoral – Rayol-Canadel",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.2,
+   "altMax": 70,
+   "depart": [
+    43.15855,
+    6.46299
+   ]
+  },
+  {
+   "id": "osm-19808490",
+   "nom": "Sentier du Littoral Itineraires - Les Issambres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.4,
+   "altMax": 9,
+   "depart": [
+    43.34918,
+    6.71454
+   ]
+  },
+  {
+   "id": "osm-16417148",
+   "nom": "Sentier nature",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 127,
+   "depart": [
+    43.02189,
+    6.43943
+   ]
+  }
+ ]
+}

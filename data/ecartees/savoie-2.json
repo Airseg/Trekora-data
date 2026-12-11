@@ -1,0 +1,2720 @@
+{
+ "regles": 1,
+ "total": 192,
+ "randos": [
+  {
+   "id": "osm-19530133",
+   "nom": "? - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2142,
+   "depart": [
+    44.98716,
+    6.51136
+   ]
+  },
+  {
+   "id": "osm-19530130",
+   "nom": "? - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 2171,
+   "depart": [
+    45.02529,
+    6.47488
+   ]
+  },
+  {
+   "id": "dest-way-1450901776",
+   "nom": "Abri du glacier de Chavière depuis Plan-Bouchet",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 10.6,
+   "altMax": 3134,
+   "depart": [
+    45.24644,
+    6.57
+   ]
+  },
+  {
+   "id": "dest-node-11646993702",
+   "nom": "Aiguille d'Argentière depuis Colomban Noir",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.8,
+   "altMax": 3237,
+   "terrain": 5,
+   "depart": [
+    45.07607,
+    6.41184
+   ]
+  },
+  {
+   "id": "dest-node-11646994199",
+   "nom": "Aiguille Noire depuis La Jargette",
+   "raisons": [
+    "terrain militaire",
+    "terrain T6"
+   ],
+   "km": 7.6,
+   "altMax": 2869,
+   "terrain": 6,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-node-848261179",
+   "nom": "Ailefroide Orientale depuis Ailefroide",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3847 m"
+   ],
+   "km": 21.5,
+   "altMax": 3847,
+   "terrain": 5,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-way-233400056",
+   "nom": "Ancien Refuge du Sélé Refuge d'Hiver depuis Ailefroide",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.8,
+   "altMax": 2625,
+   "terrain": 5,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-node-11926210585",
+   "nom": "Anticima Levanna Orientale depuis Casa Bianca",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3537 m"
+   ],
+   "km": 15.1,
+   "altMax": 3537,
+   "terrain": 5,
+   "depart": [
+    45.36415,
+    7.2223
+   ]
+  },
+  {
+   "id": "dest-node-7227623527",
+   "nom": "Arêtes de la Bruyère depuis Le Lauzet",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 9.5,
+   "altMax": 2611,
+   "terrain": 6,
+   "depart": [
+    45.02319,
+    6.45605
+   ]
+  },
+  {
+   "id": "osm-12163430",
+   "nom": "B10 - Lancheton (B10)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 2549,
+   "terrain": 3,
+   "depart": [
+    45.30988,
+    6.42118
+   ]
+  },
+  {
+   "id": "osm-19099209",
+   "nom": "Bergerie de Péas - Platenq La Charpenelle",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 2295,
+   "terrain": 2,
+   "depart": [
+    44.78393,
+    6.79304
+   ]
+  },
+  {
+   "id": "osm-19300328",
+   "nom": "Bergerie Haute de Péas - La Cuche",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 2352,
+   "terrain": 2,
+   "depart": [
+    44.80116,
+    6.79599
+   ]
+  },
+  {
+   "id": "osm-19102390",
+   "nom": "Bergerie sous Roche - Col d'Urine",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2525,
+   "terrain": 2,
+   "depart": [
+    44.79415,
+    7.0041
+   ]
+  },
+  {
+   "id": "osm-19517553",
+   "nom": "Bonjurian - Les Albrands",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.1,
+   "altMax": 1478,
+   "terrain": 1,
+   "depart": [
+    44.7927,
+    6.47827
+   ]
+  },
+  {
+   "id": "dest-node-913722944",
+   "nom": "Bosse de Sialouze depuis Ailefroide",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.4,
+   "altMax": 3229,
+   "terrain": 5,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "osm-19853121",
+   "nom": "Boucle de Crève-Tête (B15)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.5,
+   "altMax": 2332,
+   "terrain": 2,
+   "depart": [
+    45.4614,
+    6.4443
+   ]
+  },
+  {
+   "id": "osm-19855818",
+   "nom": "Boucle des cascades (B14)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.6,
+   "altMax": 1921,
+   "depart": [
+    45.45418,
+    6.4391
+   ]
+  },
+  {
+   "id": "osm-19420672",
+   "nom": "Cabane des Douaniers - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 2340,
+   "depart": [
+    44.89508,
+    6.72798
+   ]
+  },
+  {
+   "id": "osm-19420673",
+   "nom": "Cabane des Douaniers - Le Chenaillet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2645,
+   "terrain": 2,
+   "depart": [
+    44.89508,
+    6.72798
+   ]
+  },
+  {
+   "id": "dest-way-171758923",
+   "nom": "Cabane du Querelay depuis Montgenèvre",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.3,
+   "altMax": 2382,
+   "terrain": 2,
+   "depart": [
+    44.92863,
+    6.71931
+   ]
+  },
+  {
+   "id": "osm-19352165",
+   "nom": "Chalets de Biaune - La Replate",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 2324,
+   "depart": [
+    45.04759,
+    6.54997
+   ]
+  },
+  {
+   "id": "osm-16490407",
+   "nom": "Circuit des Sallanches",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 2551,
+   "depart": [
+    45.19405,
+    6.41024
+   ]
+  },
+  {
+   "id": "osm-18895537",
+   "nom": "Clapeyto - Lacs Marion",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 2515,
+   "terrain": 2,
+   "depart": [
+    44.78292,
+    6.67442
+   ]
+  },
+  {
+   "id": "osm-19065715",
+   "nom": "Clos d'Âne - Clot des Vaches",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2436,
+   "terrain": 2,
+   "depart": [
+    45.02904,
+    6.48488
+   ]
+  },
+  {
+   "id": "osm-19065714",
+   "nom": "Clos d'Âne - Lac de la Ponsonnière",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2569,
+   "terrain": 2,
+   "depart": [
+    45.0394,
+    6.47768
+   ]
+  },
+  {
+   "id": "osm-19527573",
+   "nom": "Clot de la Selle - Près du Vallon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 2341,
+   "terrain": 2,
+   "depart": [
+    44.98887,
+    6.5287
+   ]
+  },
+  {
+   "id": "osm-19065712",
+   "nom": "Clot des Vaches - Col du Chardonnet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 2638,
+   "terrain": 2,
+   "depart": [
+    45.02813,
+    6.49476
+   ]
+  },
+  {
+   "id": "osm-19530257",
+   "nom": "Col d'Arsine - Lac de la Douche",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.8,
+   "altMax": 2352,
+   "terrain": 2,
+   "depart": [
+    44.97613,
+    6.44811
+   ]
+  },
+  {
+   "id": "osm-19845738",
+   "nom": "Col de Barteaux - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 2614,
+   "terrain": 3,
+   "depart": [
+    44.95854,
+    6.62526
+   ]
+  },
+  {
+   "id": "osm-19074471",
+   "nom": "Col de Dormillouse - Chalet des Acles",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 2444,
+   "terrain": 2,
+   "depart": [
+    45.01037,
+    6.69569
+   ]
+  },
+  {
+   "id": "osm-19070332",
+   "nom": "Col de l'Oule - Point Côte",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.8,
+   "altMax": 2547,
+   "terrain": 2,
+   "depart": [
+    45.00793,
+    6.60699
+   ]
+  },
+  {
+   "id": "osm-21143292",
+   "nom": "Col de la Mayt - Serre-Bessey",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 2708,
+   "terrain": 2,
+   "depart": [
+    44.83764,
+    6.94724
+   ]
+  },
+  {
+   "id": "dest-node-494227916",
+   "nom": "Col de la Temple depuis Pré de Madame Carle",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 16.4,
+   "altMax": 3297,
+   "terrain": 5,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "osm-19300327",
+   "nom": "Col de Péas - Bergerie Haute de Péas",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 2630,
+   "terrain": 1,
+   "depart": [
+    44.81509,
+    6.80395
+   ]
+  },
+  {
+   "id": "osm-19098250",
+   "nom": "Col de Péas - Ravin des Chalmettes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2630,
+   "terrain": 2,
+   "depart": [
+    44.81509,
+    6.80395
+   ]
+  },
+  {
+   "id": "osm-19097738",
+   "nom": "Col de Rasis - Col du Malrif",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 2924,
+   "terrain": 3,
+   "depart": [
+    44.83284,
+    6.87306
+   ]
+  },
+  {
+   "id": "osm-19065664",
+   "nom": "Col de Roche Noire - Ruisseau du Raisin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2679,
+   "depart": [
+    45.02277,
+    6.52823
+   ]
+  },
+  {
+   "id": "osm-19065693",
+   "nom": "Col de Roche Noire - Vallon de la Moulette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 2677,
+   "depart": [
+    44.9948,
+    6.53244
+   ]
+  },
+  {
+   "id": "osm-19534949",
+   "nom": "Col de Vallouise - Cime de la Condamine",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2939,
+   "terrain": 3,
+   "depart": [
+    44.88156,
+    6.52396
+   ]
+  },
+  {
+   "id": "osm-19534948",
+   "nom": "Col de Vallouise - Col de la Trancoulette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 2586,
+   "terrain": 2,
+   "depart": [
+    44.88156,
+    6.52396
+   ]
+  },
+  {
+   "id": "osm-19072404",
+   "nom": "Col des Acles - Oratoire St-Roch",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 2268,
+   "terrain": 2,
+   "depart": [
+    45.02086,
+    6.69672
+   ]
+  },
+  {
+   "id": "osm-13605681",
+   "nom": "Col des Méandes - Lac du Peyron",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2721,
+   "terrain": 2,
+   "depart": [
+    45.10713,
+    6.57819
+   ]
+  },
+  {
+   "id": "osm-19070717",
+   "nom": "Col des Muandes - Vallon du Diner",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 2834,
+   "terrain": 3,
+   "depart": [
+    45.09796,
+    6.5501
+   ]
+  },
+  {
+   "id": "osm-19094688",
+   "nom": "Col des Thures - La Montette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 2805,
+   "terrain": 3,
+   "depart": [
+    44.83758,
+    6.94294
+   ]
+  },
+  {
+   "id": "osm-19093083",
+   "nom": "Col du Chaberton - Mont Chaberton",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 3110,
+   "terrain": 2,
+   "depart": [
+    44.97249,
+    6.74251
+   ]
+  },
+  {
+   "id": "osm-19065663",
+   "nom": "Col du Chardonnet - Ruisseau du Raisin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 2639,
+   "depart": [
+    45.02277,
+    6.52823
+   ]
+  },
+  {
+   "id": "osm-19352172",
+   "nom": "Col du Vallon - Maison des Chamois",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 2644,
+   "terrain": 3,
+   "depart": [
+    45.08416,
+    6.60259
+   ]
+  },
+  {
+   "id": "osm-19394695",
+   "nom": "Col Saint Martin - Le Grand Clot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 2658,
+   "terrain": 2,
+   "depart": [
+    44.83461,
+    6.96566
+   ]
+  },
+  {
+   "id": "osm-19898447",
+   "nom": "Collet du Roseyt - Crêtes des Eaux Pendantes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 2542,
+   "terrain": 2,
+   "depart": [
+    44.79375,
+    6.69253
+   ]
+  },
+  {
+   "id": "osm-19381797",
+   "nom": "Côte Pacard - Le Grand Lac",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 2302,
+   "terrain": 3,
+   "depart": [
+    45.03949,
+    6.47352
+   ]
+  },
+  {
+   "id": "dest-node-1942457849",
+   "nom": "Croce del col della Resta depuis Malciaussia",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 13.3,
+   "altMax": 3260,
+   "terrain": 4,
+   "depart": [
+    45.20818,
+    7.14399
+   ]
+  },
+  {
+   "id": "osm-14382025",
+   "nom": "Croix d'Albiez en boucle (14)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 1994,
+   "depart": [
+    45.23639,
+    6.3854
+   ]
+  },
+  {
+   "id": "osm-19845737",
+   "nom": "Croix du Pied - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 2565,
+   "terrain": 2,
+   "depart": [
+    44.94704,
+    6.62995
+   ]
+  },
+  {
+   "id": "dest-node-11646993705",
+   "nom": "Dent Parrachée depuis Parking du Plan d'amont",
+   "raisons": [
+    "altitude 3697 m"
+   ],
+   "km": 15.1,
+   "altMax": 3697,
+   "terrain": 2,
+   "depart": [
+    45.25459,
+    6.72317
+   ]
+  },
+  {
+   "id": "dest-node-2446765111",
+   "nom": "Denti del Collerin / Dents du Colerin depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 15,
+   "altMax": 3321,
+   "terrain": 6,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "osm-19097719",
+   "nom": "Déversoir Lac du Grand Laus - Les Bertins",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 2542,
+   "terrain": 2,
+   "depart": [
+    44.81989,
+    6.87347
+   ]
+  },
+  {
+   "id": "osm-18908308",
+   "nom": "Déversoir Lac du Grand Laus - Ravin des Cougnets",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2542,
+   "terrain": 2,
+   "depart": [
+    44.80862,
+    6.8662
+   ]
+  },
+  {
+   "id": "dest-node-613109396",
+   "nom": "Dôme de Chasseforêt depuis Les Prioux",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3586 m"
+   ],
+   "km": 19.2,
+   "altMax": 3586,
+   "terrain": 6,
+   "depart": [
+    45.34524,
+    6.70047
+   ]
+  },
+  {
+   "id": "dest-node-613124864",
+   "nom": "Dôme des Sonnailles depuis Les Prioux",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.5,
+   "altMax": 3361,
+   "terrain": 5,
+   "depart": [
+    45.34524,
+    6.70047
+   ]
+  },
+  {
+   "id": "osm-12076708",
+   "nom": "Eldorado ! Le Pas de la Cavale par Champoléon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 2737,
+   "terrain": 2,
+   "depart": [
+    44.76447,
+    6.32884
+   ]
+  },
+  {
+   "id": "dest-node-11646993708",
+   "nom": "Grand Perron des Encombres depuis Parking de la Saussaz",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.7,
+   "altMax": 2824,
+   "terrain": 2,
+   "depart": [
+    45.28332,
+    6.47237
+   ]
+  },
+  {
+   "id": "dest-node-11646993734",
+   "nom": "L'Albaron depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3638 m"
+   ],
+   "km": 17,
+   "altMax": 3638,
+   "terrain": 5,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "osm-19070579",
+   "nom": "L'Arisan - Pont du Moutet",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 2.4,
+   "altMax": 2150,
+   "terrain": 1,
+   "depart": [
+    45.06074,
+    6.52231
+   ]
+  },
+  {
+   "id": "osm-19341470",
+   "nom": "La Côta Bella - Puy Freyssinet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 2207,
+   "depart": [
+    44.98057,
+    6.5473
+   ]
+  },
+  {
+   "id": "dest-node-2446780924",
+   "nom": "La Croix Rousse / Punta Croce Rossa depuis Losera",
+   "raisons": [
+    "altitude 3566 m"
+   ],
+   "km": 18.8,
+   "altMax": 3566,
+   "terrain": 3,
+   "depart": [
+    45.21987,
+    7.18921
+   ]
+  },
+  {
+   "id": "osm-13607060",
+   "nom": "La Fonderie - Col de la Vallée Étroite",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.8,
+   "altMax": 2435,
+   "terrain": 2,
+   "depart": [
+    45.08382,
+    6.60919
+   ]
+  },
+  {
+   "id": "osm-21157129",
+   "nom": "La Levée - Ancien Canal",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 2007,
+   "depart": [
+    44.82723,
+    6.94113
+   ]
+  },
+  {
+   "id": "osm-19352166",
+   "nom": "La Replate - Les Chaumes",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 2402,
+   "terrain": 2,
+   "depart": [
+    45.0626,
+    6.54513
+   ]
+  },
+  {
+   "id": "osm-19070074",
+   "nom": "La Tailla - Lac Long",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2388,
+   "depart": [
+    45.07896,
+    6.52057
+   ]
+  },
+  {
+   "id": "osm-12357833",
+   "nom": "La Viroun dë Pârant",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.5,
+   "altMax": 1403,
+   "terrain": 2,
+   "depart": [
+    44.95,
+    7.11639
+   ]
+  },
+  {
+   "id": "dest-way-81080718",
+   "nom": "Lac Bri depuis Parking La Chenalette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 16,
+   "altMax": 2505,
+   "terrain": 2,
+   "depart": [
+    45.16183,
+    6.49436
+   ]
+  },
+  {
+   "id": "dest-way-235142885",
+   "nom": "Lac Caspi depuis Parking La Chenalette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13.3,
+   "altMax": 2435,
+   "terrain": 2,
+   "depart": [
+    45.16183,
+    6.49436
+   ]
+  },
+  {
+   "id": "dest-way-918234332",
+   "nom": "Lac Chardonnet depuis Pas de la Galline",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14,
+   "altMax": 2621,
+   "terrain": 2,
+   "depart": [
+    45.06938,
+    6.62622
+   ]
+  },
+  {
+   "id": "dest-way-170432480",
+   "nom": "Lac Cornu depuis Parking La Chenalette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15,
+   "altMax": 2448,
+   "terrain": 2,
+   "depart": [
+    45.16183,
+    6.49436
+   ]
+  },
+  {
+   "id": "dest-way-170272281",
+   "nom": "Lac Curtalès depuis Parking La Chenalette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.4,
+   "altMax": 2443,
+   "terrain": 2,
+   "depart": [
+    45.16183,
+    6.49436
+   ]
+  },
+  {
+   "id": "dest-way-42793179",
+   "nom": "Lac de la Clarée depuis La Jargette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.1,
+   "altMax": 2493,
+   "terrain": 3,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-way-81079494",
+   "nom": "Lac de la Cula depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.9,
+   "altMax": 2449,
+   "terrain": 2,
+   "depart": [
+    45.05955,
+    6.52625
+   ]
+  },
+  {
+   "id": "dest-way-81079512",
+   "nom": "Lac de la Ponsonnière depuis La Jargette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.1,
+   "altMax": 2613,
+   "terrain": 2,
+   "depart": [
+    45.08257,
+    6.45344
+   ]
+  },
+  {
+   "id": "osm-19263588",
+   "nom": "Lac de Souliers - Ravin des Tegneytes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 2490,
+   "depart": [
+    44.79294,
+    6.76513
+   ]
+  },
+  {
+   "id": "osm-19070578",
+   "nom": "Lac des Béraudes - Pont du Moutet",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 1.9,
+   "altMax": 2504,
+   "terrain": 2,
+   "depart": [
+    45.05858,
+    6.50454
+   ]
+  },
+  {
+   "id": "dest-way-81079548",
+   "nom": "Lac des Béraudes depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5,
+   "altMax": 2506,
+   "terrain": 2,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-81079611",
+   "nom": "Lac des Cerces depuis La Jargette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.9,
+   "altMax": 2415,
+   "terrain": 2,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-way-244141302",
+   "nom": "Lac des Crouserocs depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.2,
+   "altMax": 2776,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-1504166650",
+   "nom": "Lac des Glaces depuis Passage Sainte-Marguerite",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.7,
+   "altMax": 3167,
+   "terrain": 3,
+   "depart": [
+    45.1295,
+    6.60799
+   ]
+  },
+  {
+   "id": "dest-way-81080714",
+   "nom": "Lac des Glaciers depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 16.8,
+   "altMax": 2798,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-81079519",
+   "nom": "Lac des Muandes depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.4,
+   "altMax": 2588,
+   "terrain": 2,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-1450902160",
+   "nom": "Lac du Col de Thorens depuis Plan-Bouchet",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 11,
+   "altMax": 3260,
+   "terrain": 5,
+   "depart": [
+    45.24644,
+    6.57
+   ]
+  },
+  {
+   "id": "dest-way-81079601",
+   "nom": "Lac du Grand Ban depuis La Jargette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.3,
+   "altMax": 2493,
+   "terrain": 3,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "osm-18895488",
+   "nom": "Lac du Lauzon - Vallon de Combe Bonne",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 2282,
+   "depart": [
+    44.77219,
+    6.7197
+   ]
+  },
+  {
+   "id": "dest-way-1504166651",
+   "nom": "Lac du Mont Thabor depuis Passage Sainte-Marguerite",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.7,
+   "altMax": 3167,
+   "terrain": 3,
+   "depart": [
+    45.1295,
+    6.60799
+   ]
+  },
+  {
+   "id": "osm-13607479",
+   "nom": "Lac du Peyron - Col de la Vallée Étroite",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 2481,
+   "terrain": 2,
+   "depart": [
+    45.10866,
+    6.5912
+   ]
+  },
+  {
+   "id": "dest-way-81079559",
+   "nom": "Lac Long depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.6,
+   "altMax": 2389,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "osm-13605583",
+   "nom": "Lac Rond - Refuge des Drayères",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 2.1,
+   "altMax": 2445,
+   "terrain": 2,
+   "depart": [
+    45.08178,
+    6.50806
+   ]
+  },
+  {
+   "id": "dest-way-81079553",
+   "nom": "Lac Rouge depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.8,
+   "altMax": 2607,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-169627193",
+   "nom": "Lac sans Nom depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.9,
+   "altMax": 2716,
+   "terrain": 3,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-1098816055",
+   "nom": "Lac Sorcier depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.1,
+   "altMax": 2772,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-81080719",
+   "nom": "Lac Source depuis Parking La Chenalette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17.6,
+   "altMax": 2694,
+   "terrain": 2,
+   "depart": [
+    45.16183,
+    6.49436
+   ]
+  },
+  {
+   "id": "dest-way-81079466",
+   "nom": "Lacs de la Grande Tempête depuis Pas de la Galline",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14,
+   "altMax": 2544,
+   "terrain": 2,
+   "depart": [
+    45.06938,
+    6.62622
+   ]
+  },
+  {
+   "id": "dest-way-81079557",
+   "nom": "Lacs de la Madeleine depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.1,
+   "altMax": 2638,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "osm-19352167",
+   "nom": "Laval - Les Chaumes",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.1,
+   "altMax": 2406,
+   "terrain": 2,
+   "depart": [
+    45.06094,
+    6.52425
+   ]
+  },
+  {
+   "id": "osm-21143343",
+   "nom": "Le Canal Neuf - Les Bertins",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 2065,
+   "depart": [
+    44.79981,
+    6.90475
+   ]
+  },
+  {
+   "id": "osm-19533722",
+   "nom": "Le glacier Lombard depuis le lac du Goléon (CA18)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 3114,
+   "terrain": 3,
+   "depart": [
+    45.08127,
+    6.35648
+   ]
+  },
+  {
+   "id": "osm-19093081",
+   "nom": "Le Grand Balcon - Station du Chalvet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 2573,
+   "terrain": 2,
+   "depart": [
+    44.94922,
+    6.70856
+   ]
+  },
+  {
+   "id": "dest-node-26863522",
+   "nom": "Le Grand Galibier depuis Refuge du Galibier",
+   "raisons": [
+    "terrain militaire",
+    "terrain T5"
+   ],
+   "km": 8.2,
+   "altMax": 3228,
+   "terrain": 5,
+   "depart": [
+    45.06035,
+    6.41158
+   ]
+  },
+  {
+   "id": "dest-way-44534069",
+   "nom": "Le Grand Lac depuis Le Lauzet",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8.5,
+   "altMax": 2302,
+   "terrain": 3,
+   "depart": [
+    45.02319,
+    6.45605
+   ]
+  },
+  {
+   "id": "osm-19395131",
+   "nom": "Le Lombard - Ravin des Cougnets",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 2298,
+   "depart": [
+    44.80358,
+    6.85099
+   ]
+  },
+  {
+   "id": "osm-11291087",
+   "nom": "Le Monolithe",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 1928,
+   "terrain": 2,
+   "depart": [
+    45.24624,
+    6.75296
+   ]
+  },
+  {
+   "id": "dest-node-1767369421",
+   "nom": "Le Petit Perron depuis Parking de la Saussaz",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.6,
+   "altMax": 2699,
+   "terrain": 2,
+   "depart": [
+    45.28332,
+    6.47237
+   ]
+  },
+  {
+   "id": "osm-19341341",
+   "nom": "Le Rocher des Chiens - Près du Vallon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2122,
+   "depart": [
+    44.98604,
+    6.51141
+   ]
+  },
+  {
+   "id": "osm-16490617",
+   "nom": "Le sentier du Gros Mélèze",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 1937,
+   "depart": [
+    45.19631,
+    6.4061
+   ]
+  },
+  {
+   "id": "osm-19517546",
+   "nom": "Les Clausas - Col de Pré Rouge",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 2005,
+   "depart": [
+    44.79706,
+    6.51352
+   ]
+  },
+  {
+   "id": "osm-19520478",
+   "nom": "Les Lauzes - Col des Lauzes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 1845,
+   "depart": [
+    44.78053,
+    6.5219
+   ]
+  },
+  {
+   "id": "osm-19550126",
+   "nom": "Mont de la Chambre au départ de Val Thorens (7bis)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 2787,
+   "terrain": 2,
+   "depart": [
+    45.29928,
+    6.57694
+   ]
+  },
+  {
+   "id": "dest-node-345609932",
+   "nom": "Mont Pelvoux - Pointe Durand depuis Ailefroide",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3932 m"
+   ],
+   "km": 21.3,
+   "altMax": 3932,
+   "terrain": 6,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-node-345609936",
+   "nom": "Mont Pelvoux - Pointe Puiseux depuis Ailefroide",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3943 m"
+   ],
+   "km": 20.5,
+   "altMax": 3943,
+   "terrain": 6,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-node-376785728",
+   "nom": "Mont Thabor depuis Passage Sainte-Marguerite",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.5,
+   "altMax": 3178,
+   "terrain": 3,
+   "depart": [
+    45.1295,
+    6.60799
+   ]
+  },
+  {
+   "id": "dest-node-2446751231",
+   "nom": "Monte Collerin / Pointe du Colerin depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 13.8,
+   "altMax": 3475,
+   "terrain": 5,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "dest-node-393768511",
+   "nom": "Monte Niblè / Pointe Ferrand depuis lä Sléttä",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 10.6,
+   "altMax": 3365,
+   "terrain": 4,
+   "depart": [
+    45.11503,
+    6.89853
+   ]
+  },
+  {
+   "id": "dest-node-699806197",
+   "nom": "Neige de Marie - Rocce Rosse depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 15.8,
+   "altMax": 3375,
+   "terrain": 5,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "dest-node-11073685409",
+   "nom": "Pas du Lac Blanc depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.5,
+   "altMax": 2973,
+   "terrain": 3,
+   "depart": [
+    45.05955,
+    6.52625
+   ]
+  },
+  {
+   "id": "osm-19070329",
+   "nom": "Passerelle de Cristol - Chalets de Buffère",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 2141,
+   "terrain": 2,
+   "depart": [
+    45.01312,
+    6.57184
+   ]
+  },
+  {
+   "id": "osm-19070328",
+   "nom": "Passerelle de Cristol - Porte de Cristol",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 2480,
+   "terrain": 2,
+   "depart": [
+    45.00491,
+    6.59711
+   ]
+  },
+  {
+   "id": "dest-node-345609942",
+   "nom": "Petit Pelvoux depuis Ailefroide",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3818 m"
+   ],
+   "km": 21.6,
+   "altMax": 3818,
+   "terrain": 6,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-node-1650614399",
+   "nom": "Peyretier depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5,
+   "altMax": 2415,
+   "terrain": 2,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-node-389502739",
+   "nom": "Pic Coolidge depuis Pré de Madame Carle",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3775 m"
+   ],
+   "km": 19.1,
+   "altMax": 3775,
+   "terrain": 5,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "dest-node-2514926471",
+   "nom": "Pic de l'Aigle depuis La Jargette",
+   "raisons": [
+    "terrain militaire",
+    "terrain T5"
+   ],
+   "km": 5.9,
+   "altMax": 2776,
+   "terrain": 5,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-node-26864239",
+   "nom": "Pic de Rochebrune depuis Col d'Izoard",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.5,
+   "altMax": 3320,
+   "terrain": 5,
+   "depart": [
+    44.81995,
+    6.73528
+   ]
+  },
+  {
+   "id": "dest-node-7264765427",
+   "nom": "Pic du Glacier d'Arsine depuis Pré de Madame Carle",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 15.5,
+   "altMax": 3364,
+   "terrain": 6,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "dest-node-8603257045",
+   "nom": "Pic du Lac Blanc depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 9.6,
+   "altMax": 2980.84,
+   "terrain": 3,
+   "depart": [
+    45.05955,
+    6.52625
+   ]
+  },
+  {
+   "id": "dest-node-7165666285",
+   "nom": "Pic Tuckett depuis Pré de Madame Carle",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3568 m"
+   ],
+   "km": 14.8,
+   "altMax": 3568,
+   "terrain": 5,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "osm-18895492",
+   "nom": "Pied La Garduère - Vallon de Combe Bonne",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 1933,
+   "terrain": 3,
+   "depart": [
+    44.76148,
+    6.71505
+   ]
+  },
+  {
+   "id": "osm-19070331",
+   "nom": "Point Côte - Ravin du Longet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 2092,
+   "terrain": 2,
+   "depart": [
+    45.00793,
+    6.60699
+   ]
+  },
+  {
+   "id": "dest-node-8997084464",
+   "nom": "Pointe de Bellecôte depuis Belvédère des barrages",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.2,
+   "altMax": 3140,
+   "terrain": 5,
+   "depart": [
+    45.24537,
+    6.72766
+   ]
+  },
+  {
+   "id": "dest-node-4962614093",
+   "nom": "Pointe de la Fournache depuis Parking du Plan d'amont",
+   "raisons": [
+    "altitude 3642 m"
+   ],
+   "km": 14.6,
+   "altMax": 3642,
+   "terrain": 2,
+   "depart": [
+    45.25459,
+    6.72317
+   ]
+  },
+  {
+   "id": "dest-node-1942428973",
+   "nom": "Pointe de la Haie depuis Fontainettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.5,
+   "altMax": 3499,
+   "terrain": 5,
+   "depart": [
+    45.24025,
+    6.95155
+   ]
+  },
+  {
+   "id": "dest-node-392506941",
+   "nom": "Pointe de la Réchasse depuis Parking des Fontanettes",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 19,
+   "altMax": 3212,
+   "terrain": 4,
+   "depart": [
+    45.3816,
+    6.73596
+   ]
+  },
+  {
+   "id": "dest-node-7405717408",
+   "nom": "Pointe de la Tête Noire ou de la Mandette depuis Col du Galibier",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 3.5,
+   "altMax": 2842,
+   "terrain": 2,
+   "depart": [
+    45.06419,
+    6.40771
+   ]
+  },
+  {
+   "id": "dest-node-4021101520",
+   "nom": "Pointe de Longe Côte depuis Mollard chez Nous",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.1,
+   "altMax": 3104,
+   "terrain": 5,
+   "depart": [
+    45.21406,
+    6.76513
+   ]
+  },
+  {
+   "id": "dest-node-2508369145",
+   "nom": "Pointe de Ronce depuis Col du Mont Cenis",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3612 m"
+   ],
+   "km": 16.8,
+   "altMax": 3612,
+   "terrain": 5,
+   "depart": [
+    45.27107,
+    6.89956
+   ]
+  },
+  {
+   "id": "dest-node-4745880365",
+   "nom": "Pointe des Angelières depuis Passage Sainte-Marguerite",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 15.4,
+   "altMax": 3060,
+   "terrain": 3,
+   "depart": [
+    45.1295,
+    6.60799
+   ]
+  },
+  {
+   "id": "dest-node-1766088777",
+   "nom": "Pointe des Cerces depuis La Jargette",
+   "raisons": [
+    "terrain militaire",
+    "terrain T5"
+   ],
+   "km": 10.2,
+   "altMax": 3098,
+   "terrain": 5,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-node-1942443821",
+   "nom": "Pointe du Chapeau depuis Fontainettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.2,
+   "altMax": 3499,
+   "terrain": 5,
+   "depart": [
+    45.24025,
+    6.95155
+   ]
+  },
+  {
+   "id": "dest-node-7925857673",
+   "nom": "Pointe du Grand Vallon depuis Plan du Lac",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.8,
+   "altMax": 3136,
+   "terrain": 5,
+   "depart": [
+    45.32755,
+    6.82965
+   ]
+  },
+  {
+   "id": "dest-node-1695058512",
+   "nom": "Pointe du Lamet depuis Fontainettes",
+   "raisons": [
+    "terrain T5",
+    "altitude 3504 m"
+   ],
+   "km": 10.7,
+   "altMax": 3504,
+   "terrain": 5,
+   "depart": [
+    45.24025,
+    6.95155
+   ]
+  },
+  {
+   "id": "dest-node-4088826616",
+   "nom": "Pointe du Rascrouset depuis Entre les Aygues",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10,
+   "altMax": 3082,
+   "terrain": 5,
+   "depart": [
+    44.83178,
+    6.40839
+   ]
+  },
+  {
+   "id": "dest-node-2462648778",
+   "nom": "Pointe du Ribon depuis Malciaussia",
+   "raisons": [
+    "glacier",
+    "altitude 3529 m"
+   ],
+   "km": 16.8,
+   "altMax": 3529,
+   "terrain": 4,
+   "depart": [
+    45.20818,
+    7.14399
+   ]
+  },
+  {
+   "id": "dest-node-3319801646",
+   "nom": "Pointe du Vieux depuis Col du Mont Cenis",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3610 m"
+   ],
+   "km": 19.3,
+   "altMax": 3610,
+   "terrain": 5,
+   "depart": [
+    45.27107,
+    6.89956
+   ]
+  },
+  {
+   "id": "dest-node-2693377571",
+   "nom": "Pointe Girard / Punta Girard depuis Casa Bianca",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 16.8,
+   "altMax": 3262,
+   "terrain": 5,
+   "depart": [
+    45.36415,
+    7.2223
+   ]
+  },
+  {
+   "id": "osm-13605680",
+   "nom": "Prat du Plan - Vallon du Diner",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.1,
+   "altMax": 2604,
+   "terrain": 3,
+   "depart": [
+    45.10331,
+    6.58048
+   ]
+  },
+  {
+   "id": "dest-node-2446765666",
+   "nom": "Punta Adami depuis Giasset",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 13.9,
+   "altMax": 3170,
+   "terrain": 2,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "dest-node-1527341099",
+   "nom": "Punta Charrà / Sommet du Charra depuis Château Beaulard",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.2,
+   "altMax": 2844,
+   "terrain": 5,
+   "depart": [
+    45.03146,
+    6.7724
+   ]
+  },
+  {
+   "id": "dest-node-11926144058",
+   "nom": "Punta Maria depuis Giasset",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.5,
+   "altMax": 3302,
+   "terrain": 5,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "osm-21166178",
+   "nom": "Ravin des Oules - ?",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.7,
+   "altMax": 2044,
+   "depart": [
+    44.83393,
+    6.75338
+   ]
+  },
+  {
+   "id": "osm-19118735",
+   "nom": "Ravin du Bouchet - Col de Valpréveyre",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 2734,
+   "terrain": 2,
+   "depart": [
+    44.81425,
+    7.01168
+   ]
+  },
+  {
+   "id": "osm-19066933",
+   "nom": "Refuge des Drayères - Seuil des Rochilles",
+   "raisons": [
+    "terrain militaire",
+    "départ isolé"
+   ],
+   "km": 2.7,
+   "altMax": 2458,
+   "terrain": 2,
+   "depart": [
+    45.08488,
+    6.48592
+   ]
+  },
+  {
+   "id": "dest-way-120461411",
+   "nom": "Refuge des Drayères depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 6.3,
+   "altMax": 2176,
+   "terrain": 1,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-way-149470306",
+   "nom": "Refuge des Écrins depuis Pré de Madame Carle",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 16.5,
+   "altMax": 3170,
+   "terrain": 5,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "dest-way-498299600",
+   "nom": "Refuge des Rochilles depuis La Jargette",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 2.9,
+   "altMax": 2420,
+   "terrain": 2,
+   "depart": [
+    45.08303,
+    6.45346
+   ]
+  },
+  {
+   "id": "dest-way-238656381",
+   "nom": "Refuge du Sélé depuis Ailefroide",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.7,
+   "altMax": 2506,
+   "terrain": 5,
+   "depart": [
+    44.88343,
+    6.44259
+   ]
+  },
+  {
+   "id": "dest-node-960548740",
+   "nom": "Rocciamelone depuis Alpe Costa Rossa",
+   "raisons": [
+    "altitude 3538 m"
+   ],
+   "km": 10.1,
+   "altMax": 3538,
+   "terrain": 3,
+   "depart": [
+    45.17609,
+    7.0755
+   ]
+  },
+  {
+   "id": "dest-node-7372325188",
+   "nom": "Roche des Marches depuis Valmeinier Station",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.1,
+   "altMax": 2919,
+   "terrain": 5,
+   "depart": [
+    45.17243,
+    6.49812
+   ]
+  },
+  {
+   "id": "dest-node-376786141",
+   "nom": "Roche du Chardonnet depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.3,
+   "altMax": 2950,
+   "terrain": 3,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "dest-node-376784574",
+   "nom": "Roche du Lac depuis Valmeinier Station",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.7,
+   "altMax": 2789,
+   "terrain": 5,
+   "depart": [
+    45.17243,
+    6.49812
+   ]
+  },
+  {
+   "id": "dest-node-11646994034",
+   "nom": "Roche Faurio depuis Pré de Madame Carle",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3730 m"
+   ],
+   "km": 21.6,
+   "altMax": 3730,
+   "terrain": 6,
+   "depart": [
+    44.91691,
+    6.41702
+   ]
+  },
+  {
+   "id": "dest-node-376784812",
+   "nom": "Roche Noire depuis Valmeinier Station",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.5,
+   "altMax": 3067,
+   "terrain": 5,
+   "depart": [
+    45.17243,
+    6.49812
+   ]
+  },
+  {
+   "id": "dest-node-1650614402",
+   "nom": "Rocher de la Grande Tempête depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13.2,
+   "altMax": 3002,
+   "terrain": 4,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "osm-21177860",
+   "nom": "Route militaire - Le Janus",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 2529,
+   "depart": [
+    44.89831,
+    6.71065
+   ]
+  },
+  {
+   "id": "osm-19845739",
+   "nom": "Route militaire - Les Savoyes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 2145,
+   "depart": [
+    44.9933,
+    6.64962
+   ]
+  },
+  {
+   "id": "osm-19845740",
+   "nom": "Route militaire - Route militaire",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 2302,
+   "depart": [
+    44.97797,
+    6.6367
+   ]
+  },
+  {
+   "id": "osm-12129400",
+   "nom": "S08 - Du chalet de l'Alpettaz au chalet des Brunes (S08)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 2027,
+   "depart": [
+    45.32675,
+    6.38705
+   ]
+  },
+  {
+   "id": "dest-node-11930295223",
+   "nom": "Segnale Baretti depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3604 m"
+   ],
+   "km": 14.6,
+   "altMax": 3604,
+   "terrain": 6,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "osm-19534781",
+   "nom": "Sente des Grimpeurs - Vallon de la Moulette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 2412,
+   "terrain": 2,
+   "depart": [
+    44.98608,
+    6.55793
+   ]
+  },
+  {
+   "id": "osm-11292833",
+   "nom": "Sentier Balcon de la Turra à la Loza",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 2467,
+   "terrain": 2,
+   "depart": [
+    45.2538,
+    6.75854
+   ]
+  },
+  {
+   "id": "osm-4638958",
+   "nom": "Sentier des 2000 (S2000)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 31.5,
+   "altMax": 2296,
+   "terrain": 4,
+   "depart": [
+    45.16871,
+    7.05366
+   ]
+  },
+  {
+   "id": "osm-19540860",
+   "nom": "Sentier du col du Bonnet du Prêtre (43)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 2460,
+   "depart": [
+    45.33416,
+    6.46718
+   ]
+  },
+  {
+   "id": "osm-8726450",
+   "nom": "Sentiero degli Alpini (215)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 2864,
+   "terrain": 3,
+   "depart": [
+    44.98401,
+    6.96677
+   ]
+  },
+  {
+   "id": "osm-8431661",
+   "nom": "Sentiero Duca degli Abruzzi",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.7,
+   "altMax": 2646,
+   "terrain": 3,
+   "depart": [
+    45.37559,
+    7.18392
+   ]
+  },
+  {
+   "id": "dest-node-14445541418",
+   "nom": "Signal de l'Iseran (Pointe Est) depuis Parking Ski d'été",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 5.2,
+   "altMax": 3239,
+   "terrain": 5,
+   "depart": [
+    45.42255,
+    7.03883
+   ]
+  },
+  {
+   "id": "dest-node-6422616569",
+   "nom": "Signal de l'Iseran (Pointe Ouest) depuis Parking Ski d'été",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4.4,
+   "altMax": 3237,
+   "terrain": 5,
+   "depart": [
+    45.42255,
+    7.03883
+   ]
+  },
+  {
+   "id": "dest-node-1942450998",
+   "nom": "Signal du Grand Mont Cenis depuis Fontainettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.1,
+   "altMax": 3377,
+   "terrain": 5,
+   "depart": [
+    45.24025,
+    6.95155
+   ]
+  },
+  {
+   "id": "dest-node-3319857110",
+   "nom": "Signal du Lamet depuis Fontainettes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10,
+   "altMax": 3480,
+   "terrain": 5,
+   "depart": [
+    45.24025,
+    6.95155
+   ]
+  },
+  {
+   "id": "dest-node-26864647",
+   "nom": "Signal du Petit Mont Cenis depuis La Côte",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.6,
+   "altMax": 3163,
+   "terrain": 5,
+   "depart": [
+    45.22013,
+    6.8839
+   ]
+  },
+  {
+   "id": "dest-node-7405717407",
+   "nom": "Sommet Est depuis Refuge du Galibier",
+   "raisons": [
+    "terrain militaire",
+    "terrain T5"
+   ],
+   "km": 7.5,
+   "altMax": 3219,
+   "terrain": 5,
+   "depart": [
+    45.06035,
+    6.41158
+   ]
+  },
+  {
+   "id": "osm-19527572",
+   "nom": "Source de la Moulette - La Côta Bella",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.1,
+   "altMax": 2207,
+   "depart": [
+    44.98905,
+    6.52976
+   ]
+  },
+  {
+   "id": "dest-node-1376698275",
+   "nom": "Tête de la Cassille depuis Aux Fontaines",
+   "raisons": [
+    "terrain militaire",
+    "terrain T5"
+   ],
+   "km": 9.1,
+   "altMax": 3069,
+   "terrain": 5,
+   "depart": [
+    45.05924,
+    6.52557
+   ]
+  },
+  {
+   "id": "osm-16528061",
+   "nom": "Tour des Aiguilles d'Arves (étape 4) (TAA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 2703,
+   "terrain": 3,
+   "depart": [
+    45.0865,
+    6.26004
+   ]
+  },
+  {
+   "id": "osm-16528099",
+   "nom": "Tour des Aiguilles d'Arves (étape 5) (TAA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 2868,
+   "terrain": 3,
+   "depart": [
+    45.08118,
+    6.35661
+   ]
+  },
+  {
+   "id": "osm-11376368",
+   "nom": "Tour du Mont Thabor",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 65.8,
+   "altMax": 2786,
+   "terrain": 3,
+   "depart": [
+    45.02094,
+    6.58383
+   ]
+  },
+  {
+   "id": "osm-11376369",
+   "nom": "Tour du Mont Thabor Variante",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 17.9,
+   "altMax": 2536,
+   "terrain": 2,
+   "depart": [
+    45.18557,
+    6.48384
+   ]
+  },
+  {
+   "id": "osm-16528130",
+   "nom": "Tour du Pays des Aiguilles d'Arves (variante) (TPAA)",
+   "raisons": [
+    "glacier",
+    "départ isolé",
+    "terrain T5"
+   ],
+   "km": 1.8,
+   "altMax": 2918,
+   "terrain": 5,
+   "depart": [
+    45.14416,
+    6.34382
+   ]
+  },
+  {
+   "id": "dest-node-26863007",
+   "nom": "Uia di Ciamarella depuis Giasset",
+   "raisons": [
+    "glacier",
+    "altitude 3676 m"
+   ],
+   "km": 14.3,
+   "altMax": 3676,
+   "terrain": 4,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  },
+  {
+   "id": "dest-node-11646993733",
+   "nom": "Uja di Bessanese / Bessanèse depuis Giasset",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3594 m"
+   ],
+   "km": 14.8,
+   "altMax": 3594,
+   "terrain": 6,
+   "depart": [
+    45.30618,
+    7.16533
+   ]
+  }
+ ]
+}

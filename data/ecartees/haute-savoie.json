@@ -1,0 +1,1572 @@
+{
+ "regles": 1,
+ "total": 109,
+ "randos": [
+  {
+   "id": "osm-5370328",
+   "nom": "Aiguille Croche (RW21)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 23,
+   "altMax": 2511,
+   "terrain": 3,
+   "depart": [
+    45.80097,
+    6.72043
+   ]
+  },
+  {
+   "id": "dest-node-366260714",
+   "nom": "Aiguille de Bionnassay depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 4052 m"
+   ],
+   "km": 15.8,
+   "altMax": 4052,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-node-26862459",
+   "nom": "Aiguille de la Grande Sassière depuis Plan de la Casetta",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3747 m"
+   ],
+   "km": 11.8,
+   "altMax": 3747,
+   "terrain": 5,
+   "depart": [
+    45.48666,
+    6.96826
+   ]
+  },
+  {
+   "id": "dest-node-7473491775",
+   "nom": "Aiguille de la Nova depuis Treicol",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 12.2,
+   "altMax": 2893,
+   "terrain": 6,
+   "depart": [
+    45.65977,
+    6.63541
+   ]
+  },
+  {
+   "id": "dest-node-26862463",
+   "nom": "Aiguille de Tré-la-Tête Centrale Sud-Est depuis Lex Blanche",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3930 m"
+   ],
+   "km": 19,
+   "altMax": 3930,
+   "terrain": 6,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-node-2427826282",
+   "nom": "Aiguille de Tré-la-Tête Orientale depuis Lex Blanche",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3892 m"
+   ],
+   "km": 18.5,
+   "altMax": 3892,
+   "terrain": 6,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-node-1438494348",
+   "nom": "Aiguille du Goûter depuis Parking du Crozat",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3863 m"
+   ],
+   "km": 21.6,
+   "altMax": 3863,
+   "terrain": 5,
+   "depart": [
+    45.86827,
+    6.76136
+   ]
+  },
+  {
+   "id": "dest-node-8394948816",
+   "nom": "Aiguille du Midi des Grands depuis Le Tour",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 11.9,
+   "altMax": 3302,
+   "terrain": 5,
+   "depart": [
+    46.00081,
+    6.9484
+   ]
+  },
+  {
+   "id": "dest-node-290497885",
+   "nom": "Aiguille du Tour depuis Le Tour",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3542 m"
+   ],
+   "km": 14.9,
+   "altMax": 3542,
+   "terrain": 6,
+   "depart": [
+    46.00081,
+    6.9484
+   ]
+  },
+  {
+   "id": "dest-node-367945312",
+   "nom": "Aiguille Noire de Peuterey depuis Lassy Damon",
+   "raisons": [
+    "terrain T6",
+    "altitude 3772 m"
+   ],
+   "km": 12.1,
+   "altMax": 3772,
+   "terrain": 6,
+   "depart": [
+    45.80699,
+    6.93129
+   ]
+  },
+  {
+   "id": "dest-node-290497888",
+   "nom": "Aiguille Purtscheller depuis Le Tour",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 14.1,
+   "altMax": 3478,
+   "terrain": 5,
+   "depart": [
+    46.00081,
+    6.9484
+   ]
+  },
+  {
+   "id": "osm-9865106",
+   "nom": "Alta Via n. 2 della Valle d'Aosta - Tappa 4 (AV2)",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 16,
+   "altMax": 2852,
+   "terrain": 6,
+   "depart": [
+    45.67549,
+    6.986
+   ]
+  },
+  {
+   "id": "osm-20085742",
+   "nom": "Ancien projet de tracé de la N202",
+   "raisons": [
+    "via ferrata ou escalade",
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 2295,
+   "terrain": 3,
+   "depart": [
+    45.69147,
+    6.6914
+   ]
+  },
+  {
+   "id": "dest-node-2787779741",
+   "nom": "Anticima Di Entrelor depuis Le Breuil",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 13.2,
+   "altMax": 3391,
+   "terrain": 5,
+   "depart": [
+    45.52434,
+    7.20078
+   ]
+  },
+  {
+   "id": "dest-node-3318683268",
+   "nom": "Anticima Punta Basei depuis Alpe Riva",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 10.2,
+   "altMax": 3255,
+   "terrain": 5,
+   "depart": [
+    45.48559,
+    7.14388
+   ]
+  },
+  {
+   "id": "osm-12904473",
+   "nom": "Area pic-nic Plan Veny - Rifugio Monzino (16)",
+   "raisons": [
+    "via ferrata ou escalade",
+    "terrain T6"
+   ],
+   "km": 3.8,
+   "altMax": 2594,
+   "terrain": 6,
+   "depart": [
+    45.79103,
+    6.90901
+   ]
+  },
+  {
+   "id": "dest-way-1197121607",
+   "nom": "Bivacco Edoardo Camardella depuis Bonne",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 14.7,
+   "altMax": 3342,
+   "terrain": 5,
+   "depart": [
+    45.62302,
+    7.05803
+   ]
+  },
+  {
+   "id": "dest-way-373618450",
+   "nom": "Bivacco Giusto Gervasutti al Fréboudze depuis Parcheggio Lavachey",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.6,
+   "altMax": 2874,
+   "terrain": 5,
+   "depart": [
+    45.85237,
+    7.02489
+   ]
+  },
+  {
+   "id": "osm-19853121",
+   "nom": "Boucle de Crève-Tête (B15)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.5,
+   "altMax": 2332,
+   "terrain": 2,
+   "depart": [
+    45.4614,
+    6.4443
+   ]
+  },
+  {
+   "id": "osm-19806240",
+   "nom": "Boucle de la Belle Balade",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.3,
+   "altMax": 1430,
+   "depart": [
+    45.46026,
+    6.43767
+   ]
+  },
+  {
+   "id": "osm-19855818",
+   "nom": "Boucle des cascades (B14)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.6,
+   "altMax": 1921,
+   "depart": [
+    45.45418,
+    6.4391
+   ]
+  },
+  {
+   "id": "osm-18022061",
+   "nom": "Boucle du Petit Pâtre",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 1914,
+   "terrain": 2,
+   "depart": [
+    45.92088,
+    6.57379
+   ]
+  },
+  {
+   "id": "osm-19608453",
+   "nom": "Champlong dessus > L'Emmena",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.9,
+   "altMax": 2241,
+   "terrain": 2,
+   "depart": [
+    45.92939,
+    7.18739
+   ]
+  },
+  {
+   "id": "osm-1421400",
+   "nom": "Chemin pédestre de montagne, région Martigny",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.5,
+   "altMax": 791,
+   "terrain": 2,
+   "depart": [
+    46.16876,
+    7.01645
+   ]
+  },
+  {
+   "id": "osm-1070297",
+   "nom": "Chemins pédestre de montagne, région Orsières",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.6,
+   "altMax": 2539,
+   "terrain": 4,
+   "depart": [
+    46.02233,
+    7.19268
+   ]
+  },
+  {
+   "id": "osm-1586359",
+   "nom": "Chemins pédestre, commune de Sembrancher",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 31.4,
+   "altMax": 2003,
+   "terrain": 4,
+   "depart": [
+    46.07628,
+    7.15881
+   ]
+  },
+  {
+   "id": "dest-node-963399591",
+   "nom": "Cima di Entrelor depuis Le Breuil",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 13.5,
+   "altMax": 3425,
+   "terrain": 5,
+   "depart": [
+    45.52434,
+    7.20078
+   ]
+  },
+  {
+   "id": "osm-16218739",
+   "nom": "Circuit du Ragairon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.8,
+   "altMax": 1583,
+   "depart": [
+    45.56239,
+    6.75797
+   ]
+  },
+  {
+   "id": "osm-17206954",
+   "nom": "Col de l'Arc (B3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.4,
+   "altMax": 1882,
+   "terrain": 2,
+   "depart": [
+    45.55597,
+    6.44176
+   ]
+  },
+  {
+   "id": "osm-19607124",
+   "nom": "Col des Chevaux > Col du Bastillon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 2739,
+   "terrain": 3,
+   "depart": [
+    45.88156,
+    7.16954
+   ]
+  },
+  {
+   "id": "dest-node-857445641",
+   "nom": "Dômes de Miage (2nd dôme) depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3664 m"
+   ],
+   "km": 17.1,
+   "altMax": 3664,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-node-857445639",
+   "nom": "Dômes de Miage (5ème dôme) depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3672 m"
+   ],
+   "km": 15.6,
+   "altMax": 3672,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-node-367945330",
+   "nom": "Dômes de Miage depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 3673 m"
+   ],
+   "km": 16.2,
+   "altMax": 3673,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "osm-286419",
+   "nom": "Erra d'en Haut-Le Clou",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.4,
+   "altMax": 1910,
+   "terrain": 2,
+   "depart": [
+    46.00444,
+    7.21318
+   ]
+  },
+  {
+   "id": "dest-node-420263460",
+   "nom": "Fontanabran depuis Col de la Gueulaz",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.6,
+   "altMax": 2703,
+   "terrain": 5,
+   "depart": [
+    46.06889,
+    6.93848
+   ]
+  },
+  {
+   "id": "dest-node-2920150234",
+   "nom": "Gelaz depuis Les Teppes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.1,
+   "altMax": 1823,
+   "depart": [
+    45.45928,
+    6.44394
+   ]
+  },
+  {
+   "id": "dest-node-2381820212",
+   "nom": "Grand Assaly depuis La Joux",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 16.4,
+   "altMax": 3173,
+   "terrain": 5,
+   "depart": [
+    45.68998,
+    6.96067
+   ]
+  },
+  {
+   "id": "osm-17876649",
+   "nom": "Grand Tour de Tarentaise - 1. Traversée du col du Petit-Saint-Bernard -> L'Archeboc (GTT)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 17,
+   "altMax": 2533,
+   "terrain": 3,
+   "depart": [
+    45.67173,
+    6.87603
+   ]
+  },
+  {
+   "id": "osm-17877712",
+   "nom": "Grand Tour de Tarentaise - 1. Val d'Isère -> Col du Palet (GTT)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.8,
+   "altMax": 2652,
+   "terrain": 2,
+   "depart": [
+    45.45356,
+    6.9722
+   ]
+  },
+  {
+   "id": "dest-node-26863024",
+   "nom": "Grandes Jorasses / Pointe Walker depuis Planpincieux",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 4208 m"
+   ],
+   "km": 13.5,
+   "altMax": 4208,
+   "terrain": 6,
+   "depart": [
+    45.83097,
+    6.98616
+   ]
+  },
+  {
+   "id": "osm-3885772",
+   "nom": "HRG, Haute Route des Glacier (HRG)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 3092,
+   "terrain": 4,
+   "depart": [
+    45.51558,
+    7.08445
+   ]
+  },
+  {
+   "id": "osm-19577367",
+   "nom": "L'Adray > Le Catogne",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3.5,
+   "altMax": 2565,
+   "terrain": 5,
+   "depart": [
+    46.03204,
+    7.11615
+   ]
+  },
+  {
+   "id": "dest-node-2787779745",
+   "nom": "l'Aouillie depuis Le Breuil",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 14.4,
+   "altMax": 3445,
+   "terrain": 5,
+   "depart": [
+    45.52434,
+    7.20078
+   ]
+  },
+  {
+   "id": "dest-node-3044330131",
+   "nom": "La Cathédrale depuis Les Fontaines",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.4,
+   "altMax": 2531,
+   "terrain": 5,
+   "depart": [
+    46.03788,
+    6.77501
+   ]
+  },
+  {
+   "id": "dest-node-11478925918",
+   "nom": "La Petite Torchère depuis La Cluiseraz",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.4,
+   "altMax": 2100,
+   "depart": [
+    45.91434,
+    6.47338
+   ]
+  },
+  {
+   "id": "dest-way-247248507",
+   "nom": "Lac de Fontanabran depuis Col de la Gueulaz",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.8,
+   "altMax": 2600,
+   "terrain": 5,
+   "depart": [
+    46.06889,
+    6.93848
+   ]
+  },
+  {
+   "id": "dest-way-623566759",
+   "nom": "Lac de la Neuva depuis Les Chapieux",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 11.4,
+   "altMax": 2437,
+   "terrain": 6,
+   "depart": [
+    45.69414,
+    6.71715
+   ]
+  },
+  {
+   "id": "osm-15594624",
+   "nom": "Lac de Lessy par Paradis",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.2,
+   "altMax": 1847,
+   "terrain": 3,
+   "depart": [
+    45.98529,
+    6.41853
+   ]
+  },
+  {
+   "id": "dest-way-123432862",
+   "nom": "Lac du Petit depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.1,
+   "altMax": 2407,
+   "terrain": 3,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "dest-way-231668351",
+   "nom": "Lac du Plan du Buet depuis Les Fontaines",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 19.1,
+   "altMax": 2553,
+   "terrain": 5,
+   "depart": [
+    46.03788,
+    6.77501
+   ]
+  },
+  {
+   "id": "dest-way-123432860",
+   "nom": "Lac Longet depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.3,
+   "altMax": 2381,
+   "terrain": 3,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "dest-way-32558483",
+   "nom": "Lac Noir depuis Le Chenalet",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4.4,
+   "altMax": 2021,
+   "terrain": 5,
+   "depart": [
+    45.54381,
+    6.35518
+   ]
+  },
+  {
+   "id": "dest-way-123432866",
+   "nom": "Lac Verdet depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.3,
+   "altMax": 2381,
+   "terrain": 3,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "osm-19607126",
+   "nom": "Lacs de Fenêtre > Fenêtre de Ferret",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 2619,
+   "terrain": 2,
+   "depart": [
+    45.87603,
+    7.14526
+   ]
+  },
+  {
+   "id": "dest-way-136200180",
+   "nom": "Lacs Neufs depuis La Joux",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.4,
+   "altMax": 2565,
+   "terrain": 5,
+   "depart": [
+    45.68998,
+    6.96067
+   ]
+  },
+  {
+   "id": "dest-way-123432855",
+   "nom": "Laghi De Tachuy depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.8,
+   "altMax": 2680,
+   "terrain": 3,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "dest-way-123853068",
+   "nom": "Lago dei Seracchi depuis La Joux",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.5,
+   "altMax": 2401,
+   "terrain": 5,
+   "depart": [
+    45.68998,
+    6.96067
+   ]
+  },
+  {
+   "id": "dest-node-469385677",
+   "nom": "Le Marteau depuis Les Mollays",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.4,
+   "altMax": 2289,
+   "terrain": 5,
+   "depart": [
+    45.9514,
+    6.76413
+   ]
+  },
+  {
+   "id": "osm-15578937",
+   "nom": "Le Refuge de la Bombardellaz par le Lac de Tardevant",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.2,
+   "altMax": 2115,
+   "terrain": 2,
+   "depart": [
+    45.93136,
+    6.51092
+   ]
+  },
+  {
+   "id": "osm-9936779",
+   "nom": "Les Frasses",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.3,
+   "altMax": 2077,
+   "depart": [
+    45.52905,
+    6.69232
+   ]
+  },
+  {
+   "id": "osm-6517771",
+   "nom": "Massif de Tournette-Aravis (GRP MTA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 114.3,
+   "altMax": 2015,
+   "terrain": 4,
+   "depart": [
+    45.95986,
+    6.38737
+   ]
+  },
+  {
+   "id": "dest-node-3226123802",
+   "nom": "Mont Cormet depuis Villair Damon",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 15.6,
+   "altMax": 2861,
+   "terrain": 5,
+   "depart": [
+    45.796,
+    6.98235
+   ]
+  },
+  {
+   "id": "dest-node-11478789906",
+   "nom": "Montagne de Tête depuis Les Teppes",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.8,
+   "altMax": 1823,
+   "depart": [
+    45.45928,
+    6.44394
+   ]
+  },
+  {
+   "id": "dest-node-8681658959",
+   "nom": "Monte Colmet-Cima Nord depuis Colle San Carlo",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 14.6,
+   "altMax": 3020,
+   "terrain": 6,
+   "depart": [
+    45.74293,
+    6.98937
+   ]
+  },
+  {
+   "id": "dest-way-1050512331",
+   "nom": "Passerelle de Balme depuis La Cluiseraz",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.9,
+   "altMax": 2472,
+   "depart": [
+    45.91434,
+    6.47338
+   ]
+  },
+  {
+   "id": "dest-way-123432835",
+   "nom": "Petit Lac du Petit depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 10.6,
+   "altMax": 2404,
+   "terrain": 3,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "dest-node-367510882",
+   "nom": "Petit Mont Blanc depuis Lex Blanche",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 15.1,
+   "altMax": 3431,
+   "terrain": 6,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-node-7875868426",
+   "nom": "Pic de Vache Rouge depuis Le Planay",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.3,
+   "altMax": 2379,
+   "terrain": 5,
+   "depart": [
+    45.67272,
+    6.53916
+   ]
+  },
+  {
+   "id": "dest-node-857445692",
+   "nom": "Piton des Italiens depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 4041 m"
+   ],
+   "km": 17.9,
+   "altMax": 4041,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-node-26864343",
+   "nom": "Pointe de la Grande Journée depuis Le Châtelard",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.1,
+   "altMax": 2460,
+   "terrain": 5,
+   "depart": [
+    45.6408,
+    6.4891
+   ]
+  },
+  {
+   "id": "dest-node-7746915596",
+   "nom": "Pointe de Ressassat depuis Les Envesses",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 12.1,
+   "altMax": 2220,
+   "terrain": 5,
+   "depart": [
+    46.06181,
+    6.75645
+   ]
+  },
+  {
+   "id": "dest-node-343471260",
+   "nom": "Pointe des Arbennes depuis Les Planes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.9,
+   "altMax": 2460,
+   "terrain": 5,
+   "depart": [
+    45.96276,
+    6.60005
+   ]
+  },
+  {
+   "id": "dest-node-4375568482",
+   "nom": "Pointe des Charmont Sud depuis Lex Blanche",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.1,
+   "altMax": 2967,
+   "terrain": 5,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-node-7259190608",
+   "nom": "Pointe des Charmonts Centrale depuis Lex Blanche",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 17.1,
+   "altMax": 2962,
+   "terrain": 5,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-node-4198265748",
+   "nom": "Pointe du Dérochoir depuis Les Mollays",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.8,
+   "altMax": 2411,
+   "terrain": 5,
+   "depart": [
+    45.9514,
+    6.76413
+   ]
+  },
+  {
+   "id": "dest-node-366139259",
+   "nom": "Pointe du Génévrier depuis Les Fontaines",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 21.2,
+   "altMax": 2870,
+   "terrain": 5,
+   "depart": [
+    46.03788,
+    6.77501
+   ]
+  },
+  {
+   "id": "dest-node-10992799308",
+   "nom": "Pointe Ronde depuis PC",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 14.2,
+   "altMax": 2655,
+   "terrain": 5,
+   "depart": [
+    46.05538,
+    6.99388
+   ]
+  },
+  {
+   "id": "dest-node-5819009077",
+   "nom": "Pointe Walker / Punta Walker depuis Planpincieux",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 4203 m"
+   ],
+   "km": 13.7,
+   "altMax": 4203,
+   "terrain": 6,
+   "depart": [
+    45.83097,
+    6.98616
+   ]
+  },
+  {
+   "id": "osm-3157570",
+   "nom": "Pont Combal - Bivacco Rainetto (14)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 3018,
+   "terrain": 4,
+   "depart": [
+    45.78559,
+    6.84016
+   ]
+  },
+  {
+   "id": "osm-21094004",
+   "nom": "Prise d'eau de Saleina -> Cabane d'Orny",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 2787,
+   "terrain": 3,
+   "depart": [
+    45.98547,
+    7.09472
+   ]
+  },
+  {
+   "id": "dest-node-482415677",
+   "nom": "Punta Violetta depuis Percetti",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 6.2,
+   "altMax": 3031,
+   "terrain": 5,
+   "depart": [
+    45.47402,
+    7.14924
+   ]
+  },
+  {
+   "id": "dest-node-3829476357",
+   "nom": "Pyramides Calcaires - Punta Sud depuis Lex Blanche",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 6.4,
+   "altMax": 2691,
+   "terrain": 5,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "osm-19457246",
+   "nom": "Randonnée en forêt sur les hauteurs de Grignon",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 1096,
+   "depart": [
+    45.6502,
+    6.40785
+   ]
+  },
+  {
+   "id": "dest-way-301191616",
+   "nom": "Refuge d'hiver de Tête Rousse depuis Parking du Crozat",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 18.4,
+   "altMax": 3170,
+   "terrain": 3,
+   "depart": [
+    45.86827,
+    6.76136
+   ]
+  },
+  {
+   "id": "dest-way-246399018",
+   "nom": "Refuge de Tête Rousse depuis Parking du Crozat",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 18.5,
+   "altMax": 3170,
+   "terrain": 3,
+   "depart": [
+    45.86827,
+    6.76136
+   ]
+  },
+  {
+   "id": "dest-way-246399016",
+   "nom": "Refuge du Goûter depuis Parking du Crozat",
+   "raisons": [
+    "glacier",
+    "terrain T5",
+    "altitude 3828 m"
+   ],
+   "km": 21.6,
+   "altMax": 3828,
+   "terrain": 5,
+   "depart": [
+    45.86827,
+    6.76136
+   ]
+  },
+  {
+   "id": "dest-way-75225360",
+   "nom": "Refuge du Grenairon depuis Les Fontaines",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.6,
+   "altMax": 1950,
+   "terrain": 5,
+   "depart": [
+    46.03788,
+    6.77501
+   ]
+  },
+  {
+   "id": "dest-way-175715515",
+   "nom": "Refuge du Ruitor depuis La Savonne",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.9,
+   "altMax": 2038,
+   "terrain": 2,
+   "depart": [
+    45.62065,
+    6.91932
+   ]
+  },
+  {
+   "id": "dest-way-303225740",
+   "nom": "Refuge Durier depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 12.9,
+   "altMax": 3364,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-way-117546967",
+   "nom": "Refuge Vallot depuis Miage d'en Haut",
+   "raisons": [
+    "glacier",
+    "terrain T6",
+    "altitude 4354 m"
+   ],
+   "km": 21.8,
+   "altMax": 4354,
+   "terrain": 6,
+   "depart": [
+    45.83864,
+    6.75832
+   ]
+  },
+  {
+   "id": "dest-way-77455428",
+   "nom": "Rifugio Francesco Gonella depuis Lex Blanche",
+   "raisons": [
+    "via ferrata ou escalade",
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 20.7,
+   "altMax": 3049,
+   "terrain": 6,
+   "depart": [
+    45.76713,
+    6.83712
+   ]
+  },
+  {
+   "id": "dest-way-148453152",
+   "nom": "Rifugio Monzino depuis Freney",
+   "raisons": [
+    "via ferrata ou escalade",
+    "terrain T6"
+   ],
+   "km": 6.9,
+   "altMax": 2487,
+   "terrain": 6,
+   "depart": [
+    45.79114,
+    6.90732
+   ]
+  },
+  {
+   "id": "osm-19517021",
+   "nom": "Sentier de l'Homme Cairn",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.8,
+   "altMax": 2178,
+   "depart": [
+    45.5508,
+    6.78771
+   ]
+  },
+  {
+   "id": "dest-node-8383664288",
+   "nom": "Signal Reilly depuis Le Tour",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 9.8,
+   "altMax": 2903,
+   "terrain": 5,
+   "depart": [
+    46.00081,
+    6.9484
+   ]
+  },
+  {
+   "id": "dest-node-482416139",
+   "nom": "Testa del Grand Etret depuis Le Breuil",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 14.5,
+   "altMax": 3193,
+   "terrain": 4,
+   "depart": [
+    45.52434,
+    7.20078
+   ]
+  },
+  {
+   "id": "dest-node-2758091343",
+   "nom": "Testa del Rutor depuis Bonne",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 15.9,
+   "altMax": 3486,
+   "terrain": 5,
+   "depart": [
+    45.62302,
+    7.05803
+   ]
+  },
+  {
+   "id": "dest-node-473228789",
+   "nom": "Tête Blanche depuis Le Tour",
+   "raisons": [
+    "glacier",
+    "terrain T6"
+   ],
+   "km": 15.5,
+   "altMax": 3421,
+   "terrain": 6,
+   "depart": [
+    46.00081,
+    6.9484
+   ]
+  },
+  {
+   "id": "dest-node-343471264",
+   "nom": "Tête de la Forclaz depuis Les Planes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.9,
+   "altMax": 2434,
+   "terrain": 5,
+   "depart": [
+    45.96276,
+    6.60005
+   ]
+  },
+  {
+   "id": "osm-302332",
+   "nom": "Tour de la Vallée du Trient",
+   "raisons": [
+    "départ isolé",
+    "terrain T5"
+   ],
+   "km": 66.3,
+   "altMax": 2639,
+   "terrain": 5,
+   "depart": [
+    46.05898,
+    6.90717
+   ]
+  },
+  {
+   "id": "osm-6580909",
+   "nom": "Tour de Truc de Tsanteleina (13C)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 2655,
+   "terrain": 2,
+   "depart": [
+    45.5156,
+    7.08434
+   ]
+  },
+  {
+   "id": "osm-6524929",
+   "nom": "Tour des Dents Blanches (GRP TDB)",
+   "raisons": [
+    "via ferrata ou escalade"
+   ],
+   "km": 45.6,
+   "altMax": 2531,
+   "terrain": 4,
+   "depart": [
+    46.14969,
+    6.8361
+   ]
+  },
+  {
+   "id": "osm-302402",
+   "nom": "Tour des Dents du Midi (pierre.liorit@laposte.net)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 47.1,
+   "altMax": 2477,
+   "terrain": 3,
+   "depart": [
+    46.18599,
+    6.99944
+   ]
+  },
+  {
+   "id": "osm-2598922",
+   "nom": "Tour du Beaufortain",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 98.7,
+   "altMax": 2666,
+   "terrain": 4,
+   "depart": [
+    45.64191,
+    6.57536
+   ]
+  },
+  {
+   "id": "osm-9678362",
+   "nom": "Tour du Mont Blanc - Itinéraire principal (TMB-IP)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 166,
+   "altMax": 2529,
+   "terrain": 4,
+   "depart": [
+    45.96199,
+    6.88624
+   ]
+  },
+  {
+   "id": "osm-9678375",
+   "nom": "Tour du Mont Blanc - Variante de la Tête Bernarda",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 2556,
+   "terrain": 2,
+   "depart": [
+    45.81045,
+    6.97967
+   ]
+  },
+  {
+   "id": "osm-9678501",
+   "nom": "Tour du Mont Blanc - Variante du Tour",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.2,
+   "altMax": 2206,
+   "terrain": 2,
+   "depart": [
+    45.99696,
+    6.92641
+   ]
+  },
+  {
+   "id": "osm-49178",
+   "nom": "Tour du Val de Bagnes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 96.5,
+   "altMax": 2538,
+   "terrain": 4,
+   "depart": [
+    46.07258,
+    7.20992
+   ]
+  },
+  {
+   "id": "osm-301813",
+   "nom": "Tour du Vallon de Van",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9,
+   "altMax": 1778,
+   "terrain": 2,
+   "depart": [
+    46.14027,
+    7.01529
+   ]
+  },
+  {
+   "id": "osm-18012046",
+   "nom": "Vallée de Cœur - Col de Niard",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.3,
+   "altMax": 1923,
+   "terrain": 2,
+   "depart": [
+    45.93387,
+    6.57954
+   ]
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "regles": 1,
+ "total": 18,
+ "randos": [
+  {
+   "id": "osm-11085459",
+   "nom": "Baisse de Peira Cava (52)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 1620,
+   "terrain": 1,
+   "depart": [
+    43.95409,
+    7.38271
+   ]
+  },
+  {
+   "id": "osm-13499662",
+   "nom": "Château de Roquebrune (46)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 228,
+   "depart": [
+    43.7577,
+    7.46659
+   ]
+  },
+  {
+   "id": "osm-11144374",
+   "nom": "Cime de Marta (57)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.9,
+   "altMax": 2135,
+   "terrain": 2,
+   "depart": [
+    44.03304,
+    7.61961
+   ]
+  },
+  {
+   "id": "osm-11085396",
+   "nom": "Circuit de Béasse (50)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.7,
+   "altMax": 1425,
+   "terrain": 2,
+   "depart": [
+    43.92797,
+    7.34306
+   ]
+  },
+  {
+   "id": "osm-11144494",
+   "nom": "Circuit de la Déa (59)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15,
+   "altMax": 1935,
+   "terrain": 1,
+   "depart": [
+    43.95829,
+    7.47153
+   ]
+  },
+  {
+   "id": "osm-11118008",
+   "nom": "Circuit de la Maluna (51)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.8,
+   "altMax": 1839,
+   "terrain": 1,
+   "depart": [
+    44.01894,
+    7.26491
+   ]
+  },
+  {
+   "id": "osm-11085354",
+   "nom": "Circuit du Grand Braus (48)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 1262,
+   "terrain": 1,
+   "depart": [
+    43.88817,
+    7.38231
+   ]
+  },
+  {
+   "id": "osm-1143915",
+   "nom": "Colla Sgora - Colle Scarassan (AV03)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 1505,
+   "terrain": 1,
+   "depart": [
+    43.90457,
+    7.56218
+   ]
+  },
+  {
+   "id": "osm-1143918",
+   "nom": "Colle Scarassan - Sella d'Agnaira (AV04)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.8,
+   "altMax": 1909,
+   "terrain": 2,
+   "depart": [
+    43.95304,
+    7.61155
+   ]
+  },
+  {
+   "id": "osm-11068775",
+   "nom": "Forêt de la Maïris (41)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.7,
+   "altMax": 1578,
+   "terrain": 1,
+   "depart": [
+    43.94797,
+    7.33172
+   ]
+  },
+  {
+   "id": "osm-11086103",
+   "nom": "Hameaux de Bergue (56)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.9,
+   "altMax": 940,
+   "terrain": 1,
+   "depart": [
+    44.00283,
+    7.55372
+   ]
+  },
+  {
+   "id": "osm-18472770",
+   "nom": "Lou Camin Nissart",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 44.8,
+   "altMax": 664,
+   "terrain": 1,
+   "depart": [
+    43.70088,
+    7.28014
+   ]
+  },
+  {
+   "id": "osm-13506585",
+   "nom": "Mont Carpano (02)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.2,
+   "altMax": 772,
+   "terrain": 2,
+   "depart": [
+    43.80721,
+    7.503
+   ]
+  },
+  {
+   "id": "dest-node-334635373",
+   "nom": "Mont Grai / Monte Grai depuis Colla Melosa",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4.4,
+   "altMax": 2013,
+   "terrain": 5,
+   "depart": [
+    43.99074,
+    7.68409
+   ]
+  },
+  {
+   "id": "osm-11650906",
+   "nom": "Parcours Princesse Grace (PPG)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.4,
+   "altMax": 128,
+   "depart": [
+    43.72824,
+    7.41494
+   ]
+  },
+  {
+   "id": "osm-1143926",
+   "nom": "Sella d'Agnaira - Sella della Valletta (AV05)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.4,
+   "altMax": 2160,
+   "terrain": 2,
+   "depart": [
+    43.99525,
+    7.66649
+   ]
+  },
+  {
+   "id": "osm-3694154",
+   "nom": "Sentiero degli Alpini (S.Alp)",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 1742,
+   "terrain": 3,
+   "depart": [
+    43.99347,
+    7.67102
+   ]
+  },
+  {
+   "id": "osm-2634991",
+   "nom": "Sentiero per Rifugio Allavena, Colla Melosa",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 4,
+   "altMax": 1997,
+   "terrain": 5,
+   "depart": [
+    43.99525,
+    7.66649
+   ]
+  }
+ ]
+}

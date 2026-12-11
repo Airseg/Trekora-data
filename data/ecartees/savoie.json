@@ -1,0 +1,574 @@
+{
+ "regles": 1,
+ "total": 41,
+ "randos": [
+  {
+   "id": "osm-14904318",
+   "nom": "Balcon du Téléphérique",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.7,
+   "altMax": 1256,
+   "terrain": 1,
+   "depart": [
+    46.14409,
+    6.19117
+   ]
+  },
+  {
+   "id": "osm-16234528",
+   "nom": "Balcon du Valromey",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 107.3,
+   "altMax": 1529,
+   "terrain": 4,
+   "depart": [
+    45.85239,
+    5.77654
+   ]
+  },
+  {
+   "id": "osm-12431837",
+   "nom": "Boucle du Chaos du Chéran",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.8,
+   "altMax": 575,
+   "depart": [
+    45.77312,
+    6.04179
+   ]
+  },
+  {
+   "id": "dest-node-1174683242",
+   "nom": "Cascade du Ruisseau de la Côte Droite depuis Col du Petit Pertuis",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 3,
+   "altMax": 1031,
+   "terrain": 5,
+   "depart": [
+    45.78541,
+    5.59133
+   ]
+  },
+  {
+   "id": "osm-14957404",
+   "nom": "Chemin du Funiculaire",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.7,
+   "altMax": 1098,
+   "terrain": 2,
+   "depart": [
+    46.16019,
+    6.20648
+   ]
+  },
+  {
+   "id": "osm-16395059",
+   "nom": "Colombier par la Fullie et le Col de la Cochette",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 2043,
+   "terrain": 2,
+   "depart": [
+    45.63234,
+    6.1377
+   ]
+  },
+  {
+   "id": "dest-node-13432326766",
+   "nom": "Crêt de l'Ébat depuis Le Chesnet",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.3,
+   "altMax": 1737,
+   "terrain": 5,
+   "depart": [
+    46.02141,
+    6.32364
+   ]
+  },
+  {
+   "id": "osm-16322563",
+   "nom": "Croix du Nivolet depuis Lovettaz",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.6,
+   "altMax": 1546,
+   "terrain": 4,
+   "depart": [
+    45.59907,
+    5.97499
+   ]
+  },
+  {
+   "id": "osm-19349037",
+   "nom": "Étang de Grésy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.7,
+   "altMax": 295,
+   "depart": [
+    45.58677,
+    6.24885
+   ]
+  },
+  {
+   "id": "osm-15513056",
+   "nom": "Grand Tour du Lachat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.2,
+   "altMax": 1277,
+   "terrain": 2,
+   "depart": [
+    45.91684,
+    6.21084
+   ]
+  },
+  {
+   "id": "osm-18206113",
+   "nom": "La Boucle de l'Oreille",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.7,
+   "altMax": 1147,
+   "depart": [
+    46.03895,
+    5.70153
+   ]
+  },
+  {
+   "id": "osm-16365005",
+   "nom": "La Galoppaz par la Combe Servenne",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 10.1,
+   "altMax": 1680,
+   "terrain": 2,
+   "depart": [
+    45.58083,
+    6.06202
+   ]
+  },
+  {
+   "id": "osm-12431795",
+   "nom": "La Tournette",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 21.2,
+   "altMax": 2351,
+   "terrain": 4,
+   "depart": [
+    45.82709,
+    6.28615
+   ]
+  },
+  {
+   "id": "osm-17326098",
+   "nom": "le Colombier depuis Munet (MU)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 1530,
+   "terrain": 3,
+   "depart": [
+    45.88907,
+    5.73322
+   ]
+  },
+  {
+   "id": "osm-18209351",
+   "nom": "Le lac d'Armaille",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.9,
+   "altMax": 377,
+   "terrain": 1,
+   "depart": [
+    45.74583,
+    5.65559
+   ]
+  },
+  {
+   "id": "dest-node-943035002",
+   "nom": "Le Pichu depuis Bramafan",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 11.6,
+   "altMax": 1162,
+   "terrain": 5,
+   "depart": [
+    45.48861,
+    6.2987
+   ]
+  },
+  {
+   "id": "osm-18031619",
+   "nom": "le Sentier des Alpages (SA)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 1420,
+   "terrain": 2,
+   "depart": [
+    45.88199,
+    5.75255
+   ]
+  },
+  {
+   "id": "osm-18206097",
+   "nom": "Le Tour de Retord",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17.6,
+   "altMax": 1344,
+   "terrain": 1,
+   "depart": [
+    46.04061,
+    5.72348
+   ]
+  },
+  {
+   "id": "osm-6685631",
+   "nom": "Les Balcons du Lac de Nantua (5)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 28,
+   "altMax": 1126,
+   "terrain": 2,
+   "depart": [
+    46.17079,
+    5.57617
+   ]
+  },
+  {
+   "id": "osm-6517771",
+   "nom": "Massif de Tournette-Aravis (GRP MTA)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 114.3,
+   "altMax": 2015,
+   "terrain": 4,
+   "depart": [
+    45.95986,
+    6.38737
+   ]
+  },
+  {
+   "id": "osm-15543806",
+   "nom": "Montagne du Lachat",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 1652,
+   "terrain": 2,
+   "depart": [
+    45.91056,
+    6.33651
+   ]
+  },
+  {
+   "id": "osm-15005477",
+   "nom": "Paysages et récoltes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.1,
+   "altMax": 722,
+   "depart": [
+    46.08415,
+    5.99915
+   ]
+  },
+  {
+   "id": "osm-14980808",
+   "nom": "Paysages Franco-Suisses",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.8,
+   "altMax": 480,
+   "depart": [
+    46.14308,
+    6.0626
+   ]
+  },
+  {
+   "id": "osm-16365057",
+   "nom": "Pointe de Chaurionde",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.7,
+   "altMax": 2171,
+   "terrain": 2,
+   "depart": [
+    45.64587,
+    6.23723
+   ]
+  },
+  {
+   "id": "dest-node-5037448477",
+   "nom": "Pointe de Cruessajran depuis Parking Planchard",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.4,
+   "altMax": 2027,
+   "terrain": 5,
+   "depart": [
+    45.73708,
+    6.32388
+   ]
+  },
+  {
+   "id": "dest-node-11478964549",
+   "nom": "Pointe de la Deuva depuis Les Combes",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.9,
+   "altMax": 1713,
+   "terrain": 5,
+   "depart": [
+    45.71358,
+    6.31575
+   ]
+  },
+  {
+   "id": "dest-node-4223520909",
+   "nom": "Pointe de la Lentille depuis Le Mas Duclos",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 5.5,
+   "altMax": 1353,
+   "depart": [
+    45.51491,
+    5.91284
+   ]
+  },
+  {
+   "id": "dest-node-526560248",
+   "nom": "Pointe de Sous-Dîne depuis Le Chesnet",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.5,
+   "altMax": 1954,
+   "terrain": 5,
+   "depart": [
+    46.02141,
+    6.32364
+   ]
+  },
+  {
+   "id": "dest-node-1802062218",
+   "nom": "Roche Parnal depuis Le Chesnet",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7,
+   "altMax": 1902,
+   "terrain": 5,
+   "depart": [
+    46.02141,
+    6.32364
+   ]
+  },
+  {
+   "id": "osm-19523239",
+   "nom": "Sentier d'interprétation du Lac de Virieu",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.7,
+   "altMax": 256,
+   "depart": [
+    45.82937,
+    5.64092
+   ]
+  },
+  {
+   "id": "osm-9678201",
+   "nom": "Sentier de Colliard",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.9,
+   "altMax": 1030,
+   "depart": [
+    46.14213,
+    5.63369
+   ]
+  },
+  {
+   "id": "osm-8867308",
+   "nom": "Sentier du Maquis de Retord",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.7,
+   "altMax": 1190,
+   "depart": [
+    45.99709,
+    5.69217
+   ]
+  },
+  {
+   "id": "osm-14901433",
+   "nom": "Sentier géologique de la grotte d'Orjobet",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 10.6,
+   "altMax": 1308,
+   "terrain": 6,
+   "depart": [
+    46.13017,
+    6.17002
+   ]
+  },
+  {
+   "id": "dest-node-7589957740",
+   "nom": "Seuil #2 depuis Vers l'Église",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.4,
+   "altMax": 437,
+   "depart": [
+    46.11278,
+    6.33334
+   ]
+  },
+  {
+   "id": "osm-3817498",
+   "nom": "Tour de Chartreuse (GRP TC)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 108.8,
+   "altMax": 1903,
+   "terrain": 3,
+   "depart": [
+    45.25987,
+    5.77725
+   ]
+  },
+  {
+   "id": "osm-2795160",
+   "nom": "Tour du Lac d'Annecy (GRP TLA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 84.8,
+   "altMax": 1696,
+   "terrain": 3,
+   "depart": [
+    45.89018,
+    6.13265
+   ]
+  },
+  {
+   "id": "osm-19587040",
+   "nom": "Tour du Pays de Lhuis et d'Izieu",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 87.5,
+   "altMax": 1216,
+   "terrain": 2,
+   "depart": [
+    45.80637,
+    5.45523
+   ]
+  },
+  {
+   "id": "osm-20254527",
+   "nom": "Trail 6 (6)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 828,
+   "terrain": 2,
+   "depart": [
+    45.76753,
+    5.88364
+   ]
+  },
+  {
+   "id": "osm-2535650",
+   "nom": "Traversée de la Chartreuse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 88.2,
+   "altMax": 1903,
+   "terrain": 2,
+   "depart": [
+    45.57118,
+    5.91933
+   ]
+  },
+  {
+   "id": "osm-15005324",
+   "nom": "Une boucle à saute frontière",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 8,
+   "altMax": 431,
+   "depart": [
+    46.13751,
+    6.01067
+   ]
+  },
+  {
+   "id": "osm-15003659",
+   "nom": "Via Romana",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 7.5,
+   "altMax": 695,
+   "depart": [
+    46.10364,
+    6.0359
+   ]
+  }
+ ]
+}

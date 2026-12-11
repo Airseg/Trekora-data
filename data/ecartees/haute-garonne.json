@@ -1,0 +1,86 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-4270572",
+   "nom": "boucle des cuestas (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.9,
+   "altMax": 307,
+   "depart": [
+    43.39497,
+    1.84214
+   ]
+  },
+  {
+   "id": "osm-14523919",
+   "nom": "Boucle Razengues Roquelaure",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.3,
+   "altMax": 226,
+   "depart": [
+    43.64236,
+    0.99934
+   ]
+  },
+  {
+   "id": "osm-14505684",
+   "nom": "Chemin de la mouche",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 225,
+   "depart": [
+    43.6409,
+    0.99215
+   ]
+  },
+  {
+   "id": "osm-8328495",
+   "nom": "En passant par les Agals",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8,
+   "altMax": 250,
+   "terrain": 1,
+   "depart": [
+    43.39022,
+    1.68367
+   ]
+  },
+  {
+   "id": "osm-14724915",
+   "nom": "Lamasquère : Balade de l'Houssat",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.7,
+   "altMax": 186,
+   "depart": [
+    43.48316,
+    1.24405
+   ]
+  },
+  {
+   "id": "osm-1686414",
+   "nom": "Sentier Saint-Louis (N°2)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 278,
+   "depart": [
+    43.60151,
+    1.17986
+   ]
+  }
+ ]
+}

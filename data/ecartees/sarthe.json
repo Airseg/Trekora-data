@@ -1,0 +1,281 @@
+{
+ "regles": 1,
+ "total": 21,
+ "randos": [
+  {
+   "id": "osm-19041748",
+   "nom": "Au fil de l'Aune (E3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 19.1,
+   "altMax": 119,
+   "depart": [
+    47.82357,
+    0.27867
+   ]
+  },
+  {
+   "id": "osm-16510434",
+   "nom": "Chemin casthéopolitain",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.5,
+   "altMax": 126,
+   "depart": [
+    47.7232,
+    0.63588
+   ]
+  },
+  {
+   "id": "osm-20388229",
+   "nom": "Chemins d'art",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.5,
+   "altMax": 152,
+   "depart": [
+    48.0186,
+    0.5712
+   ]
+  },
+  {
+   "id": "osm-2216933",
+   "nom": "Circuit de Carnuta à Bercé",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 175,
+   "depart": [
+    47.7934,
+    0.3969
+   ]
+  },
+  {
+   "id": "osm-16941646",
+   "nom": "Circuit de la Borde-Giraudière",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.4,
+   "altMax": 157,
+   "depart": [
+    47.96806,
+    0.84168
+   ]
+  },
+  {
+   "id": "osm-16941627",
+   "nom": "Circuit de la Bouchardière",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.2,
+   "altMax": 159,
+   "depart": [
+    47.9677,
+    0.8417
+   ]
+  },
+  {
+   "id": "osm-17350644",
+   "nom": "Circuit des Orchidées - Nouzilly",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 20,
+   "altMax": 143,
+   "depart": [
+    47.53924,
+    0.75412
+   ]
+  },
+  {
+   "id": "osm-19191124",
+   "nom": "Circuit Fontenailles – Prâle (E1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.6,
+   "altMax": 114,
+   "depart": [
+    47.82357,
+    0.27867
+   ]
+  },
+  {
+   "id": "osm-20357076",
+   "nom": "Circuit L'Épine (T1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.5,
+   "altMax": 94,
+   "depart": [
+    47.88806,
+    0.27023
+   ]
+  },
+  {
+   "id": "osm-17503977",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.1,
+   "altMax": 167,
+   "depart": [
+    47.58662,
+    0.77749
+   ]
+  },
+  {
+   "id": "osm-20072774",
+   "nom": "Circuit rouge",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.1,
+   "altMax": 102,
+   "depart": [
+    48.12712,
+    0.27663
+   ]
+  },
+  {
+   "id": "osm-17785215",
+   "nom": "De la Maulne à la Fare - Château-la-Vallière (41)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 25.8,
+   "altMax": 119,
+   "depart": [
+    47.54589,
+    0.24188
+   ]
+  },
+  {
+   "id": "osm-19611104",
+   "nom": "Entre cultures et forêt (Va4)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 23.5,
+   "altMax": 120,
+   "depart": [
+    47.66736,
+    0.3112
+   ]
+  },
+  {
+   "id": "osm-21625612",
+   "nom": "J1 (J1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4,
+   "altMax": 163,
+   "depart": [
+    47.79062,
+    0.41285
+   ]
+  },
+  {
+   "id": "osm-21628780",
+   "nom": "J2 (J2)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8,
+   "altMax": 152,
+   "depart": [
+    47.77662,
+    0.41135
+   ]
+  },
+  {
+   "id": "osm-19608983",
+   "nom": "La grande boucle (Va1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 28.7,
+   "altMax": 120,
+   "depart": [
+    47.66736,
+    0.3112
+   ]
+  },
+  {
+   "id": "osm-19604188",
+   "nom": "Les Landes de Saulion (grande boucle) (M6)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.5,
+   "altMax": 88,
+   "depart": [
+    47.75993,
+    0.26629
+   ]
+  },
+  {
+   "id": "osm-17334976",
+   "nom": "Plateau de la Forêt - Beaumont-la-Ronce",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 152,
+   "depart": [
+    47.57448,
+    0.69928
+   ]
+  },
+  {
+   "id": "osm-19609044",
+   "nom": "Qu'elle est belle ma campagne (Va3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 19,
+   "altMax": 120,
+   "depart": [
+    47.66736,
+    0.3112
+   ]
+  },
+  {
+   "id": "osm-19608546",
+   "nom": "Sentiers retrouvés (M5)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.7,
+   "altMax": 129,
+   "depart": [
+    47.75635,
+    0.288
+   ]
+  },
+  {
+   "id": "osm-17334996",
+   "nom": "Vallée de la Choisille - Beaumont-la-Ronce",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.9,
+   "altMax": 142,
+   "depart": [
+    47.56399,
+    0.68393
+   ]
+  }
+ ]
+}

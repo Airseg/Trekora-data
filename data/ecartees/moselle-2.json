@@ -1,0 +1,341 @@
+{
+ "regles": 1,
+ "total": 25,
+ "randos": [
+  {
+   "id": "osm-20226539",
+   "nom": "Autour de l'Orme",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.7,
+   "altMax": 504,
+   "depart": [
+    48.27176,
+    6.74511
+   ]
+  },
+  {
+   "id": "osm-9534962",
+   "nom": "Boucle du Coquin",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.7,
+   "altMax": 722,
+   "terrain": 2,
+   "depart": [
+    48.43762,
+    6.97656
+   ]
+  },
+  {
+   "id": "osm-8545739",
+   "nom": "Boucle Nord",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 133.6,
+   "altMax": 806,
+   "terrain": 2,
+   "depart": [
+    48.37643,
+    6.85894
+   ]
+  },
+  {
+   "id": "osm-8545741",
+   "nom": "Circuit de la chapelle de Malfosse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 671,
+   "terrain": 2,
+   "depart": [
+    48.40646,
+    6.93891
+   ]
+  },
+  {
+   "id": "osm-15002018",
+   "nom": "Circuit de la goutte du Prince",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.6,
+   "altMax": 690,
+   "terrain": 1,
+   "depart": [
+    48.28761,
+    7.21844
+   ]
+  },
+  {
+   "id": "osm-15429909",
+   "nom": "Circuit de la Grande-Fosse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.2,
+   "altMax": 662,
+   "depart": [
+    48.31688,
+    7.0559
+   ]
+  },
+  {
+   "id": "osm-15409081",
+   "nom": "Circuit de la Vierge de la Corniche",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 565,
+   "terrain": 2,
+   "depart": [
+    48.41492,
+    6.91425
+   ]
+  },
+  {
+   "id": "osm-15354700",
+   "nom": "Circuit de Provenchères-sur-Fave",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.5,
+   "altMax": 519,
+   "depart": [
+    48.32092,
+    7.09642
+   ]
+  },
+  {
+   "id": "osm-16919840",
+   "nom": "Circuit des Trois Vierges",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.5,
+   "altMax": 320,
+   "depart": [
+    48.62693,
+    6.35126
+   ]
+  },
+  {
+   "id": "osm-19605286",
+   "nom": "Circuit des Verriers",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.6,
+   "altMax": 336,
+   "depart": [
+    48.45645,
+    6.6694
+   ]
+  },
+  {
+   "id": "osm-9534961",
+   "nom": "Circuit du Calvaire du Coquin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 789,
+   "depart": [
+    48.44109,
+    7.00311
+   ]
+  },
+  {
+   "id": "osm-13155235",
+   "nom": "Circulaire de la Cornée d'Argent (41)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.2,
+   "altMax": 251,
+   "depart": [
+    48.85664,
+    6.94
+   ]
+  },
+  {
+   "id": "osm-13154984",
+   "nom": "Circulaire du Cimetière gallo-romain de Walscheid (35)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 527,
+   "depart": [
+    48.64715,
+    7.17959
+   ]
+  },
+  {
+   "id": "osm-20193754",
+   "nom": "Circulaire du Haut du Bon Dieu",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 504,
+   "depart": [
+    48.57432,
+    7.09144
+   ]
+  },
+  {
+   "id": "osm-13155179",
+   "nom": "Circulaire Langatte (39)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.9,
+   "altMax": 272,
+   "depart": [
+    48.75332,
+    6.95338
+   ]
+  },
+  {
+   "id": "osm-13155284",
+   "nom": "Circulaires à Réchicourt-le-Château - Moussey (43)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.2,
+   "altMax": 268,
+   "depart": [
+    48.68045,
+    6.81762
+   ]
+  },
+  {
+   "id": "osm-13154816",
+   "nom": "La Baraque carrée - le Chemin des Bornes (29)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.8,
+   "altMax": 853,
+   "depart": [
+    48.53735,
+    7.18684
+   ]
+  },
+  {
+   "id": "osm-13046775",
+   "nom": "La Table de la Paie et le Jaegerhof (1)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 581,
+   "depart": [
+    48.64727,
+    7.21523
+   ]
+  },
+  {
+   "id": "osm-18020168",
+   "nom": "Les Sentiers des Géants : Roche Solaire 2",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.1,
+   "altMax": 850,
+   "depart": [
+    48.50817,
+    7.19016
+   ]
+  },
+  {
+   "id": "osm-13154871",
+   "nom": "Rocher du Calice (32)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 540,
+   "depart": [
+    48.60505,
+    7.14701
+   ]
+  },
+  {
+   "id": "osm-6648464",
+   "nom": "Saarwanderweg / Sentier de la Sarre",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 99.3,
+   "altMax": 814,
+   "terrain": 1,
+   "depart": [
+    48.50816,
+    7.14945
+   ]
+  },
+  {
+   "id": "osm-18004695",
+   "nom": "Sentier de la Poésie",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 614,
+   "depart": [
+    48.44859,
+    7.17137
+   ]
+  },
+  {
+   "id": "osm-17995136",
+   "nom": "Sentier de mémoire de la Roche Mère Henry",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 671,
+   "terrain": 2,
+   "depart": [
+    48.40299,
+    6.96046
+   ]
+  },
+  {
+   "id": "osm-8262852",
+   "nom": "Sentier des Ducs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 137.9,
+   "altMax": 896,
+   "terrain": 2,
+   "depart": [
+    48.24981,
+    7.35042
+   ]
+  },
+  {
+   "id": "osm-18020170",
+   "nom": "Sentiers des Géants : Roche Solaire 1",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 574,
+   "depart": [
+    48.50887,
+    7.20478
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "regles": 1,
+ "total": 1,
+ "randos": [
+  {
+   "id": "osm-15932098",
+   "nom": "Le Clos Chrétien (PR1)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.6,
+   "altMax": 435,
+   "depart": [
+    48.00076,
+    5.49571
+   ]
+  }
+ ]
+}

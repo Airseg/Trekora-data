@@ -1,0 +1,97 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-13510146",
+   "nom": "Balade de puits en lavoirs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 270,
+   "depart": [
+    44.39389,
+    1.56397
+   ]
+  },
+  {
+   "id": "osm-20591435",
+   "nom": "Boucle des Châtaigniers",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 288,
+   "depart": [
+    44.72772,
+    0.97633
+   ]
+  },
+  {
+   "id": "osm-16216191",
+   "nom": "Circuit de Planagrèze",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 443,
+   "depart": [
+    44.64175,
+    1.68657
+   ]
+  },
+  {
+   "id": "osm-16216678",
+   "nom": "De pierres et d'eau",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.9,
+   "altMax": 392,
+   "depart": [
+    44.42425,
+    1.86737
+   ]
+  },
+  {
+   "id": "osm-18049759",
+   "nom": "La promenade de l'eau et des fontaines (PR3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.5,
+   "altMax": 226,
+   "depart": [
+    44.25705,
+    1.13736
+   ]
+  },
+  {
+   "id": "osm-16183447",
+   "nom": "Le sentier d’Henri",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.7,
+   "altMax": 387,
+   "depart": [
+    44.73015,
+    1.67226
+   ]
+  },
+  {
+   "id": "osm-13532793",
+   "nom": "Les phosphatières du Cloup d'Aural",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 330,
+   "depart": [
+    44.36175,
+    1.68205
+   ]
+  }
+ ]
+}

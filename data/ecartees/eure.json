@@ -1,0 +1,58 @@
+{
+ "regles": 1,
+ "total": 4,
+ "randos": [
+  {
+   "id": "osm-8145067",
+   "nom": "Aux Portes du Pays d'Auge",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16,
+   "altMax": 167,
+   "depart": [
+    49.0194,
+    0.04707
+   ]
+  },
+  {
+   "id": "osm-6466215",
+   "nom": "Circuit d'Ectot-les-Baons - Relais du Gal",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.1,
+   "altMax": 150,
+   "depart": [
+    49.64076,
+    0.80567
+   ]
+  },
+  {
+   "id": "osm-5149992",
+   "nom": "La Ligne des Hêtres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.6,
+   "altMax": 128,
+   "depart": [
+    49.39772,
+    0.88343
+   ]
+  },
+  {
+   "id": "osm-6022737",
+   "nom": "Panorama sur l'Oudon",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.9,
+   "altMax": 198,
+   "depart": [
+    48.96765,
+    0.0748
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-19471038",
+   "nom": "Boucle 4 - Le Douaisis à pas de Géants",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 54.7,
+   "altMax": 72,
+   "terrain": 1,
+   "depart": [
+    50.39709,
+    3.07875
+   ]
+  },
+  {
+   "id": "osm-17652398",
+   "nom": "Boucle du Pays Solesmois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 49.9,
+   "altMax": 129,
+   "depart": [
+    50.2408,
+    3.44225
+   ]
+  },
+  {
+   "id": "osm-17675751",
+   "nom": "Circuit des Canaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 46,
+   "depart": [
+    50.2714,
+    3.1414
+   ]
+  },
+  {
+   "id": "osm-17653321",
+   "nom": "Circuit des Larris",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.1,
+   "altMax": 106,
+   "depart": [
+    50.26135,
+    3.51008
+   ]
+  },
+  {
+   "id": "osm-17698938",
+   "nom": "Sentier des Anciens Chemins",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.5,
+   "altMax": 131,
+   "depart": [
+    50.10928,
+    2.97428
+   ]
+  },
+  {
+   "id": "osm-17698939",
+   "nom": "Sentier du Ch'tiot Vélu",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 11.6,
+   "altMax": 131,
+   "depart": [
+    50.08859,
+    2.98071
+   ]
+  }
+ ]
+}

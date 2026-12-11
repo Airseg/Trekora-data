@@ -1,0 +1,330 @@
+{
+ "regles": 1,
+ "total": 23,
+ "randos": [
+  {
+   "id": "osm-7784135",
+   "nom": "Anello delle Malghe (319)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 16.8,
+   "altMax": 1633,
+   "terrain": 2,
+   "depart": [
+    44.09488,
+    7.77142
+   ]
+  },
+  {
+   "id": "dest-node-2440748617",
+   "nom": "Asta Sottana",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 17.2,
+   "altMax": 2850,
+   "terrain": 6,
+   "depart": [
+    44.22774,
+    7.30639
+   ]
+  },
+  {
+   "id": "dest-way-364379672",
+   "nom": "Bivacco Moncalieri depuis Vacherie de la Madone",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 15.4,
+   "altMax": 2830,
+   "terrain": 4,
+   "depart": [
+    44.09476,
+    7.35435
+   ]
+  },
+  {
+   "id": "dest-node-1113657468",
+   "nom": "Cima Brocan depuis Pian Della Casa del Re",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 10.2,
+   "altMax": 3054,
+   "terrain": 6,
+   "depart": [
+    44.16345,
+    7.27433
+   ]
+  },
+  {
+   "id": "dest-node-1118787533",
+   "nom": "Cima del Baus depuis Pian Della Casa del Re",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.8,
+   "altMax": 3067,
+   "terrain": 5,
+   "depart": [
+    44.16345,
+    7.27433
+   ]
+  },
+  {
+   "id": "dest-node-1921496207",
+   "nom": "Cima dell'Oriol depuis Terme di Valdieri",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 19.3,
+   "altMax": 2943,
+   "terrain": 5,
+   "depart": [
+    44.20901,
+    7.27425
+   ]
+  },
+  {
+   "id": "dest-node-2368276502",
+   "nom": "Cima di Serpentera sud depuis Pian Marchisio",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.4,
+   "altMax": 2344,
+   "terrain": 5,
+   "depart": [
+    44.20606,
+    7.72748
+   ]
+  },
+  {
+   "id": "dest-node-5167599999",
+   "nom": "Cima Genova depuis Pian Della Casa del Re",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 9.7,
+   "altMax": 3191,
+   "terrain": 5,
+   "depart": [
+    44.16345,
+    7.27433
+   ]
+  },
+  {
+   "id": "dest-node-2368332761",
+   "nom": "Cima Serpentera Nord depuis Pian Marchisio",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 8.3,
+   "altMax": 2358,
+   "terrain": 5,
+   "depart": [
+    44.20606,
+    7.72748
+   ]
+  },
+  {
+   "id": "dest-node-26862685",
+   "nom": "Cima Sud Argentera depuis Pian Della Casa del Re",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.4,
+   "altMax": 3297,
+   "terrain": 5,
+   "depart": [
+    44.16345,
+    7.27433
+   ]
+  },
+  {
+   "id": "dest-node-26863728",
+   "nom": "Cime du Gélas / Monte Gelàs depuis Vacherie de la Madone",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.9,
+   "altMax": 3143,
+   "terrain": 5,
+   "depart": [
+    44.09476,
+    7.35435
+   ]
+  },
+  {
+   "id": "dest-node-2303367994",
+   "nom": "Cime sud du Gélas depuis Vacherie de la Madone",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 10.7,
+   "altMax": 3134,
+   "terrain": 5,
+   "depart": [
+    44.09476,
+    7.35435
+   ]
+  },
+  {
+   "id": "osm-11117424",
+   "nom": "Circuit de Fenestre (45)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 2484,
+   "terrain": 2,
+   "depart": [
+    44.10147,
+    7.35985
+   ]
+  },
+  {
+   "id": "osm-11143976",
+   "nom": "Circuit de Fontanalbe (55)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.4,
+   "altMax": 2244,
+   "terrain": 2,
+   "depart": [
+    44.08541,
+    7.47251
+   ]
+  },
+  {
+   "id": "osm-11111397",
+   "nom": "Circuit de Trécolpas (42)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 2159,
+   "terrain": 2,
+   "depart": [
+    44.12629,
+    7.33201
+   ]
+  },
+  {
+   "id": "osm-11117541",
+   "nom": "Circuit des Adus (48)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.5,
+   "altMax": 2361,
+   "terrain": 2,
+   "depart": [
+    44.13668,
+    7.23344
+   ]
+  },
+  {
+   "id": "osm-11143930",
+   "nom": "Circuit des Forts (54)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 2214,
+   "terrain": 2,
+   "depart": [
+    44.13635,
+    7.58696
+   ]
+  },
+  {
+   "id": "dest-way-128910668",
+   "nom": "Lago della Maura depuis Vacherie de la Madone",
+   "raisons": [
+    "glacier"
+   ],
+   "km": 12,
+   "altMax": 2830,
+   "terrain": 4,
+   "depart": [
+    44.09476,
+    7.35435
+   ]
+  },
+  {
+   "id": "osm-11144617",
+   "nom": "Mont Bertrand (60)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.2,
+   "altMax": 2481,
+   "terrain": 2,
+   "depart": [
+    44.10011,
+    7.63448
+   ]
+  },
+  {
+   "id": "dest-node-1802874609",
+   "nom": "Monte Frisson depuis Palanfrè",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 13.5,
+   "altMax": 2637,
+   "terrain": 5,
+   "depart": [
+    44.19819,
+    7.49614
+   ]
+  },
+  {
+   "id": "dest-node-2402864724",
+   "nom": "Punta Roccati depuis Vacherie de la Madone",
+   "raisons": [
+    "glacier",
+    "terrain T5"
+   ],
+   "km": 10.3,
+   "altMax": 2830,
+   "terrain": 5,
+   "depart": [
+    44.09476,
+    7.35435
+   ]
+  },
+  {
+   "id": "dest-node-2368680897",
+   "nom": "Rocche de Gaudioline depuis Pian Marchisio",
+   "raisons": [
+    "terrain T5"
+   ],
+   "km": 7.9,
+   "altMax": 2344,
+   "terrain": 5,
+   "depart": [
+    44.20606,
+    7.72748
+   ]
+  },
+  {
+   "id": "osm-1143926",
+   "nom": "Sella d'Agnaira - Sella della Valletta (AV05)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.4,
+   "altMax": 2160,
+   "terrain": 2,
+   "depart": [
+    43.99525,
+    7.66649
+   ]
+  }
+ ]
+}

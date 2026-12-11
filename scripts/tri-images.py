@@ -76,7 +76,7 @@ def verdict(x):
 
 randos = json.load(open(FICHIER, encoding="utf-8"))
 cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
-cache = {k: v for k, v in cache.items() if v.get("v") == VERSION}
+cache = {k: v for k, v in cache.items() if v.get("v") == VERSION and v.get("s") == MODELE.get("seuil")}
 
 a_juger, titres = {}, {}
 for r in randos:
@@ -121,7 +121,7 @@ if a_juger:
                 continue
             for (k, _), x in zip(ok, juge.mesurer([im for _, im in ok])):
                 x["r"] = score_modele(x)
-                cache[k] = {"v": VERSION, **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncr"}}
+                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncr"}}
             if (i // 32) % 10 == 0:
                 print(f"  {min(i + 32, len(cles))}/{len(cles)} analysées ({int(time.time() - debut)} s)")
 

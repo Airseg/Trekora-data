@@ -1,0 +1,87 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "dest-way-81637571",
+   "nom": "Étang du Charlot depuis Le Grand Castélou",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.4,
+   "altMax": 2,
+   "depart": [
+    43.12515,
+    3.02454
+   ]
+  },
+  {
+   "id": "osm-20460401",
+   "nom": "La Boucle de Sainte-Lucie (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 38,
+   "terrain": 1,
+   "depart": [
+    43.04733,
+    3.05588
+   ]
+  },
+  {
+   "id": "osm-13485162",
+   "nom": "La Chapelle des Auzils",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.4,
+   "altMax": 202,
+   "terrain": 2,
+   "depart": [
+    43.14005,
+    3.09448
+   ]
+  },
+  {
+   "id": "osm-12755740",
+   "nom": "Les Éoliennes - Garrigue Haute",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.6,
+   "altMax": 114,
+   "depart": [
+    43.00458,
+    2.99916
+   ]
+  },
+  {
+   "id": "osm-15961784",
+   "nom": "Narbonne - Mont Caramel",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 27.3,
+   "altMax": 164,
+   "depart": [
+    43.32546,
+    2.89405
+   ]
+  },
+  {
+   "id": "osm-19651883",
+   "nom": "Sentier de découverte des Orpellières",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 5,
+   "depart": [
+    43.25377,
+    3.30547
+   ]
+  }
+ ]
+}

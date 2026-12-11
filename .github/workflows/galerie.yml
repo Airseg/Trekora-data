@@ -1,6 +1,7 @@
 name: Galerie de photos le long du tracé
 
-# Jusqu'à 6 photos libres (Wikimedia Commons) prises le long du chemin de chaque rando d'une zone.
+# Photos libres prises le long du chemin de chaque rando d'une zone (Wikimedia Commons à moins de 500 m,
+# Panoramax pris sur le sentier). La photo principale est choisie parmi elles (plus de recherche à 5 km).
 # Un passage dure au plus ~50 min ; s'il reste des randos, le workflow se relance seul (6 passages au plus).
 on:
   workflow_dispatch:
@@ -35,10 +36,6 @@ jobs:
           node-version: 22
       - name: Retirer les photos douteuses (espace, aérien, cartes…)
         run: node scripts/nettoyer-photos.mjs "${{ inputs.zone }}"
-      - name: Photo principale manquante
-        env:
-          PHOTOS_MAX_MIN: '10'
-        run: node scripts/photos-commons.mjs "${{ inputs.zone }}"
       - name: Photos le long du tracé
         id: galerie
         run: node scripts/galerie.mjs "${{ inputs.zone }}"

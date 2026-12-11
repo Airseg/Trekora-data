@@ -1,3 +1,33 @@
+import { readFileSync } from 'node:fs';
+
+// Photos refusées à la main par Romane (data/photos-refusees.json) : jamais remises, quelle que soit la source.
+let REFUS = new Set();
+try {
+  REFUS = new Set(JSON.parse(readFileSync(new URL('../data/photos-refusees.json', import.meta.url), 'utf8')).photos);
+} catch {}
+/** Clé d'une photo : nom du fichier Commons (sans « 1280px- »), ou « mly:<id> » / « pan:<id> » déjà formé. */
+export function clePhoto(urlOuCle = '') {
+  const s = String(urlOuCle);
+  if (/^(mly|pan):/.test(s)) return s;
+  const nom = s.split('?')[0].split('/').pop();
+  let d;
+  try { d = decodeURIComponent(nom); } catch { d = nom; }
+  return d.replace(/^File:/, '').replace(/^\d+px-/, '').replace(/ /g, '_');
+}
+export const refusee = (urlOuCle) => REFUS.has(clePhoto(urlOuCle));
+
+// Ce que Romane a refusé le 11 déc. : noir et blanc, dessins, documents, photos 360°, vieilles photos,
+// gros plans (pierres, bornes, pancartes, fleurs), bateaux, gens.
+const REFUS_11DEC = /\b(noir et blanc|black and white|black[- ]?white|b ?& ?w|n ?& ?b|monochrome|sepia|s[ée]pia|bw|nb|dessin|drawing|sketch|croquis|illustration|aquarelle|watercolou?r|lithographie|gravure|engraving|document|archives?|manuscrit|manuscript|brevet|patent|scan|scann[ée]e?|page|livre|book|journal|newspaper|carte ancienne|plan ancien|360|360°|sph[ée]rique|spherical|equirectangular|[ée]quirectangulaire|photosphere|photo ?sph[èe]re|insta360|ricoh theta|little planet|petite plan[èe]te|fisheye|fish[- ]eye|infrared|infrarouge|stone|stein|rocher grav[ée]|grenzstein|borne|boundary stone|marker|milestone|calvaire|wegkreuz|four [àa] pain|lavoir|bateau|boat|ship|navire|voilier|sailboat|yacht|ferry|barque|kayak|p[ée]niche|harbou?r|marina|people|child|children|kids|randonneurs|hikers?|grimpeur|climber|escalade|climbing|alpiniste|famille|amis|friends|team|[ée]quipe|bisons?|mus[ée]e|exposition|vieille photo|old photo|ancienne photo|vintage|histori(que|cal))\b/i;
+const REFUS_11DEC_CAT = /(Black and white|Monochrome|Sepia|Drawings|Sketches|Illustrations|Watercolou?r|Documents|Archives|Manuscripts|Patents|Scanned|Books|Newspapers|360° panoramas|Spherical panoramas|Equirectangular|Fisheye|Infrared|Stones|Boundary stones|Boundary markers|Milestones|Wayside crosses|Calvaries|Crosses|Fountains|Bread ovens|Lavoirs|Boats|Ships|Sailboats|Ferries|Harbors|Harbours|Ports|Marinas|Hikers|Climbers|Rock climbing|Men |Women |Children|Bison|Historical images|Old photographs|Photographs by decade|19\d\ds photographs|Geology|Rocks|Minerals|Petrography|Fossils)/i;
+
+/** Vrai pour ce que Romane a refusé (11 déc.) : à écarter dans toutes les galeries. */
+export function refusParTitre(titre = '', categories = []) {
+  const t = decoder(titre).replace(/^File:/, '').replace(/[_-]/g, ' ').replace(/\.[a-z]+$/i, '');
+  if (REFUS_11DEC.test(t)) return true;
+  return categories.some((c) => REFUS_11DEC_CAT.test(String(c?.title ?? c)));
+}
+
 // Tri des photos Wikimedia Commons : on écarte celles qui ne montrent pas le chemin vu par un randonneur
 // (vues de l'espace, satellite, aérien, cartes, cartes postales, tableaux, musées, intérieurs, portraits…).
 const MOTS = /\b(iss\d*|sts\d*|nasa|esa|view of (earth|france|switzerland|italy|the alps)|earth from|satellite|sentinel[- ]?\d?|landsat|copernicus|astronaut|orbit(al)?|from space|space station|aerial|a[ée]rien(ne)?|drone|dji|carte postale|postcard|lithograph|gravure|engraving|painting|tableau|peinture|mus[ée]e|museum|exhibition|exposition|int[ée]rieur|interior|portrait|selfie|logo|blason|coat of arms|map|carte|plan|panneau|sign|plaque|diagram|sch[ée]ma|profil|topo|gpx|cadastre|bus|train|gare|voiture|car|parking|autoroute|vitrail|stained)\b/i;
@@ -30,6 +60,7 @@ export function horsRando(titre = '', categories = []) {
 export function photoDouteuse(titre = '', auteur = '', categories = []) {
   const t = decoder(titre).replace(/[_-]/g, ' ');
   if (MOTS.test(t) || /\.(svg|png|gif|tiff?)$/i.test(t)) return true;
+  if (refusee(titre) || refusParTitre(titre, categories)) return true;
   if (horsRando(titre, categories)) return true;
   if (/nasa|space center|esa\b|earth science|remote sensing|astronaut/i.test(auteur)) return true;
   return categories.some((c) => CATEGORIES.test(String(c?.title ?? c)));

@@ -1,0 +1,631 @@
+{
+ "regles": 1,
+ "total": 46,
+ "randos": [
+  {
+   "id": "osm-10331556",
+   "nom": "Acter",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 15.9,
+   "altMax": 441,
+   "terrain": 1,
+   "depart": [
+    49.04933,
+    7.72152
+   ]
+  },
+  {
+   "id": "osm-10620938",
+   "nom": "Autour des Moines de Sturzelbronn",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.9,
+   "altMax": 374,
+   "depart": [
+    49.06215,
+    7.61804
+   ]
+  },
+  {
+   "id": "osm-16219470",
+   "nom": "Bienwald-Brunnenweg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.7,
+   "altMax": 127,
+   "terrain": 1,
+   "depart": [
+    49.06507,
+    8.19241
+   ]
+  },
+  {
+   "id": "osm-11105889",
+   "nom": "Biosphären-Erlebnisweg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 234,
+   "depart": [
+    49.09498,
+    7.72727
+   ]
+  },
+  {
+   "id": "osm-8752871",
+   "nom": "Blue ring",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 281,
+   "depart": [
+    49.00105,
+    7.42857
+   ]
+  },
+  {
+   "id": "osm-5670809",
+   "nom": "Brunnen- und Quellenweg (BQW)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 23.4,
+   "altMax": 281,
+   "depart": [
+    49.12478,
+    7.71362
+   ]
+  },
+  {
+   "id": "osm-13971563",
+   "nom": "Chemin des Châteaux forts d'Alsace (CCFA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 118.8,
+   "altMax": 541,
+   "terrain": 2,
+   "depart": [
+    48.84706,
+    7.34183
+   ]
+  },
+  {
+   "id": "osm-8813846",
+   "nom": "Circuit archéologique",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.7,
+   "altMax": 423,
+   "depart": [
+    49.01624,
+    7.37764
+   ]
+  },
+  {
+   "id": "osm-10952541",
+   "nom": "Circuit des calvaires n°1",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 348,
+   "depart": [
+    48.99315,
+    7.30691
+   ]
+  },
+  {
+   "id": "osm-10952543",
+   "nom": "Circuit des calvaires n°3",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.4,
+   "altMax": 377,
+   "depart": [
+    48.99315,
+    7.30691
+   ]
+  },
+  {
+   "id": "osm-8859426",
+   "nom": "Circuit du Falkenstein",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 333,
+   "terrain": 1,
+   "depart": [
+    49.01039,
+    7.55056
+   ]
+  },
+  {
+   "id": "osm-3083684",
+   "nom": "Circuit panoramique autour de Bitche",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 13,
+   "altMax": 408,
+   "terrain": 2,
+   "depart": [
+    49.06808,
+    7.42985
+   ]
+  },
+  {
+   "id": "osm-5643134",
+   "nom": "Dornröschen Rundwanderweg, Dörrenbach",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 501,
+   "depart": [
+    49.0848,
+    7.94322
+   ]
+  },
+  {
+   "id": "osm-10928020",
+   "nom": "Eulenfels-Tour",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 432,
+   "depart": [
+    49.10468,
+    7.5808
+   ]
+  },
+  {
+   "id": "osm-3080071",
+   "nom": "Felsenland Sagenweg",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 87.7,
+   "altMax": 548,
+   "terrain": 2,
+   "depart": [
+    49.15233,
+    7.78182
+   ]
+  },
+  {
+   "id": "osm-8894830",
+   "nom": "Green ring",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 326,
+   "depart": [
+    48.99064,
+    7.52459
+   ]
+  },
+  {
+   "id": "osm-16653583",
+   "nom": "Helmut-Kohl-Wanderweg",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.1,
+   "altMax": 371,
+   "depart": [
+    49.10837,
+    7.55084
+   ]
+  },
+  {
+   "id": "osm-5721919",
+   "nom": "Hirzeck-Gipfel-Steig (H)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.1,
+   "altMax": 444,
+   "depart": [
+    49.07814,
+    7.87027
+   ]
+  },
+  {
+   "id": "osm-5812677",
+   "nom": "Horbachkanzel-Runde (HKR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 324,
+   "terrain": 1,
+   "depart": [
+    49.09223,
+    7.66286
+   ]
+  },
+  {
+   "id": "osm-8766496",
+   "nom": "Internationaler Fernwanderweg Nahegau-Wasgau-Vogesen Staudernheim - Wingen an der Moder",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 43.5,
+   "altMax": 409,
+   "depart": [
+    48.9199,
+    7.38036
+   ]
+  },
+  {
+   "id": "osm-10958892",
+   "nom": "Lemberger Flößertour (LFT)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.6,
+   "altMax": 437,
+   "terrain": 1,
+   "depart": [
+    49.13897,
+    7.65739
+   ]
+  },
+  {
+   "id": "osm-4451150",
+   "nom": "Ludwigswinkel Rundweg 3 (3)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.9,
+   "altMax": 268,
+   "depart": [
+    49.0775,
+    7.66669
+   ]
+  },
+  {
+   "id": "osm-4462070",
+   "nom": "Ludwigswinkel Rundweg 6 (6)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.2,
+   "altMax": 368,
+   "depart": [
+    49.07531,
+    7.64497
+   ]
+  },
+  {
+   "id": "osm-8856497",
+   "nom": "Parcours circulaire du Pilgerfelsen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 407,
+   "depart": [
+    48.97848,
+    7.40294
+   ]
+  },
+  {
+   "id": "osm-133354",
+   "nom": "Pfälzerwald Gelb-Roter Balken",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 126.3,
+   "altMax": 262,
+   "terrain": 1,
+   "depart": [
+    49.41476,
+    8.0026
+   ]
+  },
+  {
+   "id": "osm-1140056",
+   "nom": "Pfälzerwald Grünes Dreieck",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 21.7,
+   "altMax": 341,
+   "terrain": 1,
+   "depart": [
+    49.19424,
+    7.62519
+   ]
+  },
+  {
+   "id": "osm-406527",
+   "nom": "Pfälzerwald Rot-Weißer Balken",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 120.1,
+   "altMax": 451,
+   "terrain": 2,
+   "depart": [
+    49.25259,
+    7.34597
+   ]
+  },
+  {
+   "id": "osm-128194",
+   "nom": "Pfälzerwald Roter Punkt",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 145.7,
+   "altMax": 418,
+   "terrain": 2,
+   "depart": [
+    49.02793,
+    7.82554
+   ]
+  },
+  {
+   "id": "osm-8902341",
+   "nom": "Red ring",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 302,
+   "depart": [
+    48.99064,
+    7.52459
+   ]
+  },
+  {
+   "id": "osm-6230428",
+   "nom": "Reißlerhof-Weg (RR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 352,
+   "depart": [
+    49.07499,
+    7.63007
+   ]
+  },
+  {
+   "id": "osm-2587839",
+   "nom": "Rotes Kreuz Nothweiler - Lembach",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 451,
+   "terrain": 1,
+   "depart": [
+    49.0626,
+    7.79502
+   ]
+  },
+  {
+   "id": "osm-6793784",
+   "nom": "Saar-Glan-Weg, Pfälzerwald Roter Punkt #4",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 87.6,
+   "altMax": 329,
+   "terrain": 2,
+   "depart": [
+    49.61401,
+    7.52614
+   ]
+  },
+  {
+   "id": "osm-180206",
+   "nom": "Saarland-Rundwanderweg Bliesgauschleife (SLB)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 39.1,
+   "altMax": 385,
+   "depart": [
+    49.16232,
+    7.14308
+   ]
+  },
+  {
+   "id": "osm-5660505",
+   "nom": "Schweigen-Rechtenbach - Rund ums Steinbühl",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 381,
+   "depart": [
+    49.07085,
+    7.93443
+   ]
+  },
+  {
+   "id": "osm-3083683",
+   "nom": "Sentier Ligne Maginot (LM)",
+   "raisons": [
+    "chemin privé",
+    "terrain militaire"
+   ],
+   "km": 104.6,
+   "altMax": 470,
+   "terrain": 2,
+   "depart": [
+    49.05896,
+    7.37218
+   ]
+  },
+  {
+   "id": "osm-9158816",
+   "nom": "Sentier paysager passe-frontière n°3",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 374,
+   "depart": [
+    49.04905,
+    7.61633
+   ]
+  },
+  {
+   "id": "osm-8726480",
+   "nom": "Soucht et ses abords n°2",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.4,
+   "altMax": 370,
+   "depart": [
+    48.9517,
+    7.32056
+   ]
+  },
+  {
+   "id": "osm-134082",
+   "nom": "Tres Tabernae trail",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 127.1,
+   "altMax": 428,
+   "terrain": 1,
+   "depart": [
+    49.09475,
+    8.26213
+   ]
+  },
+  {
+   "id": "osm-5992215",
+   "nom": "Vogel-Rundwanderweg Webenheim/Mimbach? (Vogel)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.9,
+   "altMax": 337,
+   "depart": [
+    49.22762,
+    7.27481
+   ]
+  },
+  {
+   "id": "osm-274428",
+   "nom": "Wanderweg Deutsche Weinstraße",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 96.4,
+   "altMax": 320,
+   "terrain": 1,
+   "depart": [
+    49.05306,
+    7.95672
+   ]
+  },
+  {
+   "id": "osm-6235766",
+   "nom": "Wegelnburg-Tour",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10,
+   "altMax": 548,
+   "terrain": 2,
+   "depart": [
+    49.06775,
+    7.79723
+   ]
+  },
+  {
+   "id": "osm-10074749",
+   "nom": "Westpfalz-Wanderweg Gelbes W (Burgen Wanderweg)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 110,
+   "altMax": 546,
+   "terrain": 2,
+   "depart": [
+    49.19646,
+    7.74873
+   ]
+  },
+  {
+   "id": "osm-10361029",
+   "nom": "Westpfalz-Wanderweg Grünes W (Wasgau-Wanderweg)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 109.5,
+   "altMax": 503,
+   "terrain": 2,
+   "depart": [
+    49.0747,
+    7.67552
+   ]
+  },
+  {
+   "id": "osm-5775775",
+   "nom": "Westpfalz-Wanderweg Oranges W (Saarpfalz-Wanderweg)",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 19.1,
+   "altMax": 365,
+   "terrain": 6,
+   "depart": [
+    49.24684,
+    7.2445
+   ]
+  },
+  {
+   "id": "osm-13601430",
+   "nom": "Westpfalz-Wanderweg Rotes W (Pirminius-Wanderweg)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 107.7,
+   "altMax": 449,
+   "terrain": 1,
+   "depart": [
+    49.29243,
+    7.53614
+   ]
+  },
+  {
+   "id": "osm-8757343",
+   "nom": "Yellow ring",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.8,
+   "altMax": 376,
+   "depart": [
+    48.97029,
+    7.33684
+   ]
+  }
+ ]
+}

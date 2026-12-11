@@ -1,0 +1,111 @@
+{
+ "regles": 1,
+ "total": 8,
+ "randos": [
+  {
+   "id": "osm-2784881",
+   "nom": "4 (PR 4)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.2,
+   "altMax": 203,
+   "depart": [
+    43.60825,
+    0.05371
+   ]
+  },
+  {
+   "id": "osm-17090028",
+   "nom": "Circuit de Gibret (4.5.2)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.8,
+   "altMax": 106,
+   "depart": [
+    43.71133,
+    -0.83634
+   ]
+  },
+  {
+   "id": "osm-19230949",
+   "nom": "Circuit des 3 fontaines",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.2,
+   "altMax": 132,
+   "depart": [
+    43.66753,
+    -0.5494
+   ]
+  },
+  {
+   "id": "osm-16778891",
+   "nom": "Lac du Grècq - Forêt de Laqueyre (Laqueyre CCLO41)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 176,
+   "depart": [
+    43.49592,
+    -0.77167
+   ]
+  },
+  {
+   "id": "osm-12469719",
+   "nom": "Les Trois Chapelles (CCLO-26)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.3,
+   "altMax": 227,
+   "depart": [
+    43.45386,
+    -0.59697
+   ]
+  },
+  {
+   "id": "osm-12435923",
+   "nom": "SAINT-CRICQ-CHALOSSE - CIRCUIT DE PÉDOUHAOUT",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 127,
+   "depart": [
+    43.64014,
+    -0.69092
+   ]
+  },
+  {
+   "id": "osm-15458261",
+   "nom": "Tour de la Haute Chalosse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 52.7,
+   "altMax": 120,
+   "terrain": 1,
+   "depart": [
+    43.73708,
+    -0.65545
+   ]
+  },
+  {
+   "id": "osm-15753197",
+   "nom": "Vallon du Lalaas (CCLO17)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7,
+   "altMax": 220,
+   "depart": [
+    43.40726,
+    -0.7354
+   ]
+  }
+ ]
+}

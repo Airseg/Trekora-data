@@ -1,0 +1,151 @@
+{
+ "regles": 1,
+ "total": 11,
+ "randos": [
+  {
+   "id": "osm-6189779",
+   "nom": "Boucle des Trois Châteaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 21.8,
+   "altMax": 548,
+   "depart": [
+    47.26917,
+    4.65819
+   ]
+  },
+  {
+   "id": "dest-node-11204163724",
+   "nom": "Chêne Chenu (dit Chêne du Rondelot)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.5,
+   "altMax": 207,
+   "depart": [
+    46.91302,
+    4.9077
+   ]
+  },
+  {
+   "id": "dest-node-8694885893",
+   "nom": "Chêne Eugène",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.7,
+   "altMax": 205,
+   "depart": [
+    46.91302,
+    4.9077
+   ]
+  },
+  {
+   "id": "osm-16108472",
+   "nom": "Circuit des Cents Fonts",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.2,
+   "altMax": 243,
+   "depart": [
+    47.2621,
+    5.04388
+   ]
+  },
+  {
+   "id": "osm-15607724",
+   "nom": "Circuit des sources",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.8,
+   "altMax": 463,
+   "depart": [
+    47.35986,
+    4.92954
+   ]
+  },
+  {
+   "id": "osm-16061176",
+   "nom": "Circuit du Martin-Pêcheur",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.2,
+   "altMax": 307,
+   "depart": [
+    47.32392,
+    5.03269
+   ]
+  },
+  {
+   "id": "dest-relation-13962456",
+   "nom": "Étang de Beauregard",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.6,
+   "altMax": 208,
+   "depart": [
+    46.91302,
+    4.9077
+   ]
+  },
+  {
+   "id": "dest-relation-14206442",
+   "nom": "Étang de Maizière",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.6,
+   "altMax": 205,
+   "depart": [
+    46.91302,
+    4.9077
+   ]
+  },
+  {
+   "id": "osm-16088260",
+   "nom": "Sentier des Combes (PR21)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 461,
+   "terrain": 2,
+   "depart": [
+    47.2729,
+    4.95227
+   ]
+  },
+  {
+   "id": "osm-6230913",
+   "nom": "Sentier des Roches",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.1,
+   "altMax": 547,
+   "terrain": 1,
+   "depart": [
+    46.99513,
+    4.70975
+   ]
+  },
+  {
+   "id": "osm-7554322",
+   "nom": "Tour des Roches de Saffres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.7,
+   "altMax": 512,
+   "depart": [
+    47.3974,
+    4.54151
+   ]
+  }
+ ]
+}

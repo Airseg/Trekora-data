@@ -211,6 +211,7 @@ class Juge:
                 "b": float(b),
                 "n": nettete(im),
                 "c": couleurs(im),
+                "a": im.width / max(1, im.height),
             })
         return out
 

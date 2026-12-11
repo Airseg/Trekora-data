@@ -1,0 +1,6814 @@
+{
+ "regles": 1,
+ "total": 499,
+ "randos": [
+  {
+   "id": "osm-17432721",
+   "nom": "À l'Ombre des Chênes Centenaires - Domaine de Candé - Monts",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 89,
+   "depart": [
+    47.30128,
+    0.66347
+   ]
+  },
+  {
+   "id": "osm-16864392",
+   "nom": "À travers-toi Vallères",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16,
+   "altMax": 93,
+   "depart": [
+    47.31354,
+    0.47596
+   ]
+  },
+  {
+   "id": "osm-17504061",
+   "nom": "Aller-retour vers la Grange de l'Île (8)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 1.9,
+   "altMax": 42,
+   "depart": [
+    47.30454,
+    0.34805
+   ]
+  },
+  {
+   "id": "dest-node-11082912318",
+   "nom": "Arbre remarquable depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.5,
+   "altMax": 99,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "osm-17562627",
+   "nom": "Au coeur des bois",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.1,
+   "altMax": 111,
+   "depart": [
+    47.21442,
+    0.83421
+   ]
+  },
+  {
+   "id": "osm-16876934",
+   "nom": "Au détour de la Vallée du Lys",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 100,
+   "depart": [
+    47.25973,
+    0.46418
+   ]
+  },
+  {
+   "id": "osm-17347475",
+   "nom": "Autour du Village - Nouzilly",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 143,
+   "depart": [
+    47.53411,
+    0.73603
+   ]
+  },
+  {
+   "id": "osm-17305903",
+   "nom": "Avon-les-Roches - Lavoirs et Collégiales des Roches Tranchelion",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 116,
+   "depart": [
+    47.15637,
+    0.4471
+   ]
+  },
+  {
+   "id": "osm-17604527",
+   "nom": "Azay - Chambourg- sur-Indre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 104,
+   "depart": [
+    47.21158,
+    0.94883
+   ]
+  },
+  {
+   "id": "osm-17347469",
+   "nom": "Balade de l'Étang - Nouzilly",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 135,
+   "depart": [
+    47.54005,
+    0.74501
+   ]
+  },
+  {
+   "id": "osm-16876860",
+   "nom": "Balade du Vieux Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.8,
+   "altMax": 42,
+   "depart": [
+    47.28323,
+    0.34098
+   ]
+  },
+  {
+   "id": "osm-17413564",
+   "nom": "Balade entre l'Esves et la Ligoire - Ligueil Boucle 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 123,
+   "depart": [
+    47.0471,
+    0.79707
+   ]
+  },
+  {
+   "id": "osm-17364613",
+   "nom": "Balades autour de l'Abbaye - Cormery",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.3,
+   "altMax": 76,
+   "depart": [
+    47.27026,
+    0.83308
+   ]
+  },
+  {
+   "id": "osm-16338515",
+   "nom": "Ballan-Miré Sentier de Bois Gibert (2)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 97,
+   "depart": [
+    47.3323,
+    0.61355
+   ]
+  },
+  {
+   "id": "osm-16338392",
+   "nom": "Ballan-Miré Sentier du Grand Moulin (1)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 88,
+   "depart": [
+    47.34305,
+    0.61553
+   ]
+  },
+  {
+   "id": "dest-node-14023071101",
+   "nom": "Bocage depuis La Coue du Pré",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.2,
+   "altMax": 31,
+   "depart": [
+    47.21296,
+    0.07856
+   ]
+  },
+  {
+   "id": "dest-way-1418279318",
+   "nom": "Boire de l'Aulne depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.6,
+   "altMax": 48,
+   "depart": [
+    47.36361,
+    0.52589
+   ]
+  },
+  {
+   "id": "dest-way-76397451",
+   "nom": "Boire du Bois de Plante depuis La Motte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.9,
+   "altMax": 49,
+   "depart": [
+    47.38604,
+    0.75463
+   ]
+  },
+  {
+   "id": "dest-way-1420186186",
+   "nom": "Boire Morin depuis Marais du Chatonnay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 44,
+   "depart": [
+    47.3501,
+    0.55036
+   ]
+  },
+  {
+   "id": "osm-17396407",
+   "nom": "Bois de Langeais (1)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 99,
+   "depart": [
+    47.32707,
+    0.39767
+   ]
+  },
+  {
+   "id": "osm-16865257",
+   "nom": "Bordebure et Gâtacier",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 91,
+   "depart": [
+    47.27324,
+    0.84767
+   ]
+  },
+  {
+   "id": "osm-17380359",
+   "nom": "Boucle 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.6,
+   "altMax": 125,
+   "depart": [
+    47.08223,
+    0.78279
+   ]
+  },
+  {
+   "id": "osm-17410935",
+   "nom": "Boucle 1 - Le Louroux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.7,
+   "altMax": 127,
+   "depart": [
+    47.14454,
+    0.77729
+   ]
+  },
+  {
+   "id": "osm-17367651",
+   "nom": "Boucle 1 Draché",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 103,
+   "depart": [
+    47.05277,
+    0.62842
+   ]
+  },
+  {
+   "id": "osm-17380334",
+   "nom": "Boucle 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 125,
+   "depart": [
+    47.08232,
+    0.79138
+   ]
+  },
+  {
+   "id": "osm-17410954",
+   "nom": "Boucle 2 - Le Louroux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.2,
+   "altMax": 115,
+   "depart": [
+    47.15891,
+    0.78494
+   ]
+  },
+  {
+   "id": "osm-17380364",
+   "nom": "Boucle 3",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 127,
+   "depart": [
+    47.08498,
+    0.78909
+   ]
+  },
+  {
+   "id": "osm-17352187",
+   "nom": "Boucle de Bournan",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14,
+   "altMax": 117,
+   "depart": [
+    47.08462,
+    0.72234
+   ]
+  },
+  {
+   "id": "osm-17371052",
+   "nom": "Boucle de l'Indre et de l'Échandron",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 92,
+   "depart": [
+    47.27377,
+    0.81352
+   ]
+  },
+  {
+   "id": "osm-17562097",
+   "nom": "Boucle de randonnée pédestre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21.8,
+   "altMax": 115,
+   "depart": [
+    47.06865,
+    0.67205
+   ]
+  },
+  {
+   "id": "osm-17545273",
+   "nom": "Boucle n°1 - Saint-Roch",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 97,
+   "depart": [
+    47.444,
+    0.57817
+   ]
+  },
+  {
+   "id": "osm-17545265",
+   "nom": "Boucle n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 105,
+   "depart": [
+    47.444,
+    0.57817
+   ]
+  },
+  {
+   "id": "osm-16367841",
+   "nom": "Bréhémont - Entre Indre et Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 42,
+   "depart": [
+    47.28914,
+    0.36045
+   ]
+  },
+  {
+   "id": "dest-node-12094011205",
+   "nom": "Cèdre de l'Atlas tricentenaire depuis Les Mistrais",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 84,
+   "depart": [
+    47.32752,
+    0.40257
+   ]
+  },
+  {
+   "id": "osm-17785436",
+   "nom": "Chantilly - Courcelles-de-Touraine (45)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.7,
+   "altMax": 116,
+   "depart": [
+    47.48045,
+    0.31357
+   ]
+  },
+  {
+   "id": "dest-node-6588852218",
+   "nom": "Châtaignier de Saint-Martin depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 88,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-node-7924972239",
+   "nom": "Châtaignier de Veigné depuis Parçay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.3,
+   "altMax": 91,
+   "depart": [
+    47.30426,
+    0.71561
+   ]
+  },
+  {
+   "id": "osm-17353192",
+   "nom": "Chaumussay - Entre Claise et coteaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 133,
+   "depart": [
+    46.87119,
+    0.86256
+   ]
+  },
+  {
+   "id": "dest-node-12291575836",
+   "nom": "Chêne du Congrès depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.5,
+   "altMax": 98,
+   "depart": [
+    47.23118,
+    0.91607
+   ]
+  },
+  {
+   "id": "osm-17824079",
+   "nom": "Chevrette - Bourgueil – Saint-Nicolas-de-Bourgueil (89)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 88,
+   "depart": [
+    47.28285,
+    0.16823
+   ]
+  },
+  {
+   "id": "osm-17355392",
+   "nom": "Cinq-Mars-la-Pile - Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 99,
+   "depart": [
+    47.35649,
+    0.45785
+   ]
+  },
+  {
+   "id": "osm-17355374",
+   "nom": "Cinq-Mars-la-Pile - Circuit 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 100,
+   "depart": [
+    47.36519,
+    0.45251
+   ]
+  },
+  {
+   "id": "osm-17388337",
+   "nom": "Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 116,
+   "depart": [
+    47.0519,
+    0.41038
+   ]
+  },
+  {
+   "id": "osm-17410986",
+   "nom": "Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 109,
+   "depart": [
+    47.0811,
+    0.33526
+   ]
+  },
+  {
+   "id": "osm-17469783",
+   "nom": "Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 99,
+   "depart": [
+    47.07902,
+    0.53092
+   ]
+  },
+  {
+   "id": "osm-17378109",
+   "nom": "Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 113,
+   "depart": [
+    47.22812,
+    0.27026
+   ]
+  },
+  {
+   "id": "osm-17469694",
+   "nom": "Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.6,
+   "altMax": 105,
+   "depart": [
+    47.26193,
+    0.57538
+   ]
+  },
+  {
+   "id": "osm-17352948",
+   "nom": "Circuit 1 - Chançay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21,
+   "altMax": 115,
+   "depart": [
+    47.45103,
+    0.87534
+   ]
+  },
+  {
+   "id": "osm-16891250",
+   "nom": "Circuit 1 - Neuil",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.4,
+   "altMax": 116,
+   "depart": [
+    47.1714,
+    0.51438
+   ]
+  },
+  {
+   "id": "osm-16442025",
+   "nom": "Circuit 1 - Vouvray (1)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.3,
+   "altMax": 109,
+   "depart": [
+    47.41338,
+    0.82266
+   ]
+  },
+  {
+   "id": "osm-17310138",
+   "nom": "Circuit 1 d'Azay le Rideau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.1,
+   "altMax": 99,
+   "depart": [
+    47.28159,
+    0.45035
+   ]
+  },
+  {
+   "id": "osm-17388349",
+   "nom": "Circuit 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.7,
+   "altMax": 116,
+   "depart": [
+    47.04935,
+    0.40361
+   ]
+  },
+  {
+   "id": "osm-17410996",
+   "nom": "Circuit 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.9,
+   "altMax": 93,
+   "depart": [
+    47.08193,
+    0.33208
+   ]
+  },
+  {
+   "id": "osm-17469854",
+   "nom": "Circuit 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 92,
+   "depart": [
+    47.07902,
+    0.53092
+   ]
+  },
+  {
+   "id": "osm-17545338",
+   "nom": "Circuit 2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 110,
+   "depart": [
+    47.10379,
+    0.63298
+   ]
+  },
+  {
+   "id": "osm-17352932",
+   "nom": "Circuit 2 - Chançay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 111,
+   "depart": [
+    47.45771,
+    0.90321
+   ]
+  },
+  {
+   "id": "osm-16891249",
+   "nom": "Circuit 2 - Neuil",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.5,
+   "altMax": 116,
+   "depart": [
+    47.1714,
+    0.51438
+   ]
+  },
+  {
+   "id": "osm-16442031",
+   "nom": "Circuit 2 - Vouvray (2)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.4,
+   "altMax": 118,
+   "depart": [
+    47.41175,
+    0.80158
+   ]
+  },
+  {
+   "id": "osm-17310153",
+   "nom": "Circuit 2 d'Azay le Rideau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.3,
+   "altMax": 99,
+   "depart": [
+    47.26182,
+    0.46581
+   ]
+  },
+  {
+   "id": "osm-17352318",
+   "nom": "Circuit 3",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 101,
+   "depart": [
+    47.23438,
+    0.50165
+   ]
+  },
+  {
+   "id": "osm-17352884",
+   "nom": "Circuit 3 - Chançay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 114,
+   "depart": [
+    47.45143,
+    0.87452
+   ]
+  },
+  {
+   "id": "osm-16891248",
+   "nom": "Circuit 3 - Neuil",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 116,
+   "depart": [
+    47.1714,
+    0.51438
+   ]
+  },
+  {
+   "id": "osm-17562198",
+   "nom": "Circuit 5km",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 12.2,
+   "altMax": 111,
+   "depart": [
+    47.13415,
+    0.17098
+   ]
+  },
+  {
+   "id": "osm-16876558",
+   "nom": "Circuit Agnès Sorel - Cheillé",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 107,
+   "depart": [
+    47.2609,
+    0.40575
+   ]
+  },
+  {
+   "id": "osm-17334011",
+   "nom": "Circuit de Beaumont-en-Véron",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 72,
+   "depart": [
+    47.19411,
+    0.18415
+   ]
+  },
+  {
+   "id": "osm-17562907",
+   "nom": "Circuit de boizé",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 97,
+   "depart": [
+    47.11285,
+    0.49534
+   ]
+  },
+  {
+   "id": "osm-16869259",
+   "nom": "Circuit de l'Indre - Rivarennes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.8,
+   "altMax": 100,
+   "depart": [
+    47.2758,
+    0.34362
+   ]
+  },
+  {
+   "id": "osm-17377061",
+   "nom": "Circuit de la Gâtine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 90,
+   "depart": [
+    47.38751,
+    0.61076
+   ]
+  },
+  {
+   "id": "osm-16869294",
+   "nom": "Circuit de la Japoule - Rivarennes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 112,
+   "depart": [
+    47.26553,
+    0.35305
+   ]
+  },
+  {
+   "id": "osm-17306116",
+   "nom": "Circuit de la Vasrole",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 123,
+   "depart": [
+    47.54481,
+    0.8923
+   ]
+  },
+  {
+   "id": "osm-17469738",
+   "nom": "Circuit de Ports",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 114,
+   "depart": [
+    47.02473,
+    0.54695
+   ]
+  },
+  {
+   "id": "osm-17562875",
+   "nom": "Circuit de Thizay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.8,
+   "altMax": 90,
+   "depart": [
+    47.16868,
+    0.12993
+   ]
+  },
+  {
+   "id": "osm-17562945",
+   "nom": "Circuit de Vallères",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 93,
+   "depart": [
+    47.31158,
+    0.48688
+   ]
+  },
+  {
+   "id": "osm-17364752",
+   "nom": "Circuit des champs et de l'éolienne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.7,
+   "altMax": 127,
+   "depart": [
+    47.16476,
+    0.89491
+   ]
+  },
+  {
+   "id": "osm-17469956",
+   "nom": "Circuit des Étangs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 113,
+   "depart": [
+    47.32544,
+    0.26556
+   ]
+  },
+  {
+   "id": "osm-17470119",
+   "nom": "Circuit des Manoirs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.9,
+   "altMax": 87,
+   "depart": [
+    47.27944,
+    0.2283
+   ]
+  },
+  {
+   "id": "osm-17350644",
+   "nom": "Circuit des Orchidées - Nouzilly",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20,
+   "altMax": 143,
+   "depart": [
+    47.53924,
+    0.75412
+   ]
+  },
+  {
+   "id": "osm-17432860",
+   "nom": "Circuit des Plateaux de la Brenne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.9,
+   "altMax": 121,
+   "depart": [
+    47.51867,
+    0.89798
+   ]
+  },
+  {
+   "id": "osm-16869293",
+   "nom": "Circuit du Turpenay - Rivarennes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.2,
+   "altMax": 98,
+   "depart": [
+    47.26553,
+    0.35305
+   ]
+  },
+  {
+   "id": "osm-17470567",
+   "nom": "Circuit jaune",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.8,
+   "altMax": 41,
+   "depart": [
+    47.25254,
+    0.29976
+   ]
+  },
+  {
+   "id": "osm-17445908",
+   "nom": "Circuit n°1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.7,
+   "altMax": 105,
+   "depart": [
+    47.44358,
+    0.49923
+   ]
+  },
+  {
+   "id": "osm-17562450",
+   "nom": "Circuit n°1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.1,
+   "altMax": 134,
+   "depart": [
+    47.52708,
+    0.47487
+   ]
+  },
+  {
+   "id": "osm-17483458",
+   "nom": "Circuit n°1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.3,
+   "altMax": 121,
+   "depart": [
+    47.51737,
+    0.65823
+   ]
+  },
+  {
+   "id": "osm-17484448",
+   "nom": "Circuit n°1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.9,
+   "altMax": 117,
+   "depart": [
+    47.49785,
+    0.62119
+   ]
+  },
+  {
+   "id": "osm-17350667",
+   "nom": "Circuit n°1 - Cérelles",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 108,
+   "depart": [
+    47.49828,
+    0.68213
+   ]
+  },
+  {
+   "id": "osm-17445919",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 104,
+   "depart": [
+    47.42166,
+    0.51634
+   ]
+  },
+  {
+   "id": "osm-17562362",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.3,
+   "altMax": 133,
+   "depart": [
+    47.52388,
+    0.46441
+   ]
+  },
+  {
+   "id": "osm-17483727",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.7,
+   "altMax": 124,
+   "depart": [
+    47.51746,
+    0.64914
+   ]
+  },
+  {
+   "id": "osm-17484443",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 121,
+   "depart": [
+    47.49728,
+    0.6371
+   ]
+  },
+  {
+   "id": "osm-17546512",
+   "nom": "Circuit n°2",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 122,
+   "depart": [
+    47.50033,
+    0.5836
+   ]
+  },
+  {
+   "id": "osm-17350675",
+   "nom": "Circuit n°2 La Grande Cérelloise - Cérelles",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.8,
+   "altMax": 116,
+   "depart": [
+    47.49828,
+    0.68213
+   ]
+  },
+  {
+   "id": "osm-17562328",
+   "nom": "Circuit n°3",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.4,
+   "altMax": 122,
+   "depart": [
+    47.52666,
+    0.46198
+   ]
+  },
+  {
+   "id": "osm-17483743",
+   "nom": "Circuit n°3 - Rouziers-de-Touraine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.6,
+   "altMax": 133,
+   "depart": [
+    47.53428,
+    0.62536
+   ]
+  },
+  {
+   "id": "osm-17484419",
+   "nom": "Circuit n°3 - Saint-Antoine-du-Rocher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 128,
+   "depart": [
+    47.49533,
+    0.65501
+   ]
+  },
+  {
+   "id": "osm-16370232",
+   "nom": "Circuit Nature - Larçay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16,
+   "altMax": 95,
+   "depart": [
+    47.34374,
+    0.7637
+   ]
+  },
+  {
+   "id": "osm-16865248",
+   "nom": "Circuit promenade",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.6,
+   "altMax": 88,
+   "depart": [
+    47.27324,
+    0.84767
+   ]
+  },
+  {
+   "id": "osm-17418892",
+   "nom": "Circuit Rouge",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.5,
+   "altMax": 97,
+   "depart": [
+    47.09154,
+    0.23516
+   ]
+  },
+  {
+   "id": "osm-17432822",
+   "nom": "Circuit Val Plateau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 112,
+   "depart": [
+    47.43026,
+    0.95542
+   ]
+  },
+  {
+   "id": "osm-17432788",
+   "nom": "Circuit Val Vallées",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.9,
+   "altMax": 110,
+   "depart": [
+    47.42861,
+    0.92722
+   ]
+  },
+  {
+   "id": "osm-17432762",
+   "nom": "Circuit Val Village de Négron",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 61,
+   "depart": [
+    47.42917,
+    0.95489
+   ]
+  },
+  {
+   "id": "osm-17418890",
+   "nom": "Circuit Vert",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10,
+   "altMax": 97,
+   "depart": [
+    47.09994,
+    0.21779
+   ]
+  },
+  {
+   "id": "osm-17364650",
+   "nom": "Crissay-sur-Manse, Avon-les-Roches, Tranchelion",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.3,
+   "altMax": 113,
+   "depart": [
+    47.15801,
+    0.45837
+   ]
+  },
+  {
+   "id": "osm-17364592",
+   "nom": "De la Chevalerie au château de Champchevrier - Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.7,
+   "altMax": 108,
+   "depart": [
+    47.42584,
+    0.38684
+   ]
+  },
+  {
+   "id": "osm-17817674",
+   "nom": "De la Loire au Lane - La-Chapelle-sur-Loire (82)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.4,
+   "altMax": 38,
+   "depart": [
+    47.25827,
+    0.19158
+   ]
+  },
+  {
+   "id": "osm-17785215",
+   "nom": "De la Maulne à la Fare - Château-la-Vallière (41)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 25.8,
+   "altMax": 119,
+   "depart": [
+    47.54589,
+    0.24188
+   ]
+  },
+  {
+   "id": "osm-16247614",
+   "nom": "De la Rivière aux Coteaux du Val de Choisille",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.1,
+   "altMax": 75,
+   "depart": [
+    47.40561,
+    0.64289
+   ]
+  },
+  {
+   "id": "osm-18259578",
+   "nom": "De la Tour au Château - Athée-sur-Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.2,
+   "altMax": 100,
+   "depart": [
+    47.32316,
+    0.91616
+   ]
+  },
+  {
+   "id": "osm-16868773",
+   "nom": "De Mouru en Échandon - Saint-Branchs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 102,
+   "depart": [
+    47.22051,
+    0.78636
+   ]
+  },
+  {
+   "id": "osm-17493353",
+   "nom": "De Mouru en Échandon - Variante Courte",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.2,
+   "altMax": 99,
+   "depart": [
+    47.22642,
+    0.77244
+   ]
+  },
+  {
+   "id": "osm-17413218",
+   "nom": "Découvrir Lerné",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 114,
+   "depart": [
+    47.13643,
+    0.12381
+   ]
+  },
+  {
+   "id": "osm-17498959",
+   "nom": "Découvrir Saint Germain",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.8,
+   "altMax": 95,
+   "depart": [
+    47.19186,
+    0.09989
+   ]
+  },
+  {
+   "id": "osm-17829608",
+   "nom": "Du Changeon au Lane - Bourgueil - Benais - Restigné (79)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 23,
+   "altMax": 75,
+   "depart": [
+    47.25822,
+    0.19187
+   ]
+  },
+  {
+   "id": "osm-17781845",
+   "nom": "Du Lathan à la Sarre - Savigné-sur-Lathan (25)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 93,
+   "depart": [
+    47.44436,
+    0.31893
+   ]
+  },
+  {
+   "id": "osm-17813094",
+   "nom": "Du Lathan au Changeon - Hommes-Rillé-Continvoir (55)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 28.3,
+   "altMax": 88,
+   "depart": [
+    47.4366,
+    0.29349
+   ]
+  },
+  {
+   "id": "osm-17817620",
+   "nom": "Du Village à la Forêt - Bourgeuil (78)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 112,
+   "depart": [
+    47.28541,
+    0.17058
+   ]
+  },
+  {
+   "id": "dest-way-1261879034",
+   "nom": "Écluse de Vallet depuis Les Communs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.6,
+   "altMax": 55,
+   "depart": [
+    47.34221,
+    0.94137
+   ]
+  },
+  {
+   "id": "osm-18274850",
+   "nom": "Écluse, Vignes et Château - Athée-sur-Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 88,
+   "depart": [
+    47.34203,
+    0.90928
+   ]
+  },
+  {
+   "id": "osm-17445795",
+   "nom": "Entre Bois de Juche-Pie et Vignobles des Folies - Panzoult",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 111,
+   "depart": [
+    47.1496,
+    0.39978
+   ]
+  },
+  {
+   "id": "osm-16378678",
+   "nom": "Entre Loire et vignes - Montlouis-sur-Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17,
+   "altMax": 94,
+   "depart": [
+    47.37934,
+    0.84409
+   ]
+  },
+  {
+   "id": "osm-16378679",
+   "nom": "Entre Loire et vignes (variante) - Montlouis-sur-Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.7,
+   "altMax": 89,
+   "depart": [
+    47.38574,
+    0.8449
+   ]
+  },
+  {
+   "id": "osm-16864105",
+   "nom": "Entre Osier et Troglo - Villaines-les-Rochers",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 101,
+   "depart": [
+    47.23892,
+    0.50858
+   ]
+  },
+  {
+   "id": "osm-17371036",
+   "nom": "Entre Rivières, Châteaux et Moulins - Esvres",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.2,
+   "altMax": 91,
+   "depart": [
+    47.28309,
+    0.78421
+   ]
+  },
+  {
+   "id": "osm-17813737",
+   "nom": "Entre Roumer et Changeon - Avrillé - Continvoir (59)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 31.8,
+   "altMax": 96,
+   "depart": [
+    47.389,
+    0.2201
+   ]
+  },
+  {
+   "id": "osm-17354688",
+   "nom": "Entre Vienne et Puy du Chinonais",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 102,
+   "depart": [
+    47.19062,
+    0.25921
+   ]
+  },
+  {
+   "id": "osm-17483455",
+   "nom": "Entre Vienne et Vignes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.2,
+   "altMax": 103,
+   "depart": [
+    47.14692,
+    0.27817
+   ]
+  },
+  {
+   "id": "osm-18257156",
+   "nom": "Entre Vignes et Bois - Montlouis-sur-Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 80,
+   "depart": [
+    47.37688,
+    0.83059
+   ]
+  },
+  {
+   "id": "osm-17354643",
+   "nom": "Entre vignes et coteaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8,
+   "altMax": 102,
+   "depart": [
+    47.172,
+    0.23787
+   ]
+  },
+  {
+   "id": "osm-16380376",
+   "nom": "Entre Vignes et Forêts - Saint-Martin-le-Beau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.7,
+   "altMax": 105,
+   "depart": [
+    47.35598,
+    0.91002
+   ]
+  },
+  {
+   "id": "osm-16380377",
+   "nom": "Entre Vignes et Forêts - Variante l'École Buissonnière - Saint-Martin-le-Beau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 105,
+   "depart": [
+    47.35598,
+    0.91002
+   ]
+  },
+  {
+   "id": "osm-16378506",
+   "nom": "Escapade entre Hameaux et Paysages - Montlouis-sur-Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.2,
+   "altMax": 80,
+   "depart": [
+    47.39057,
+    0.83089
+   ]
+  },
+  {
+   "id": "dest-way-166692092",
+   "nom": "Étang Bas depuis Les Pâtureaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.5,
+   "altMax": 117,
+   "depart": [
+    47.10987,
+    0.73137
+   ]
+  },
+  {
+   "id": "dest-way-42253793",
+   "nom": "Étang Bouchard depuis L'Écourtée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.2,
+   "altMax": 101,
+   "depart": [
+    47.52042,
+    0.34572
+   ]
+  },
+  {
+   "id": "dest-way-366277959",
+   "nom": "Étang Boudon depuis La Tannerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.7,
+   "altMax": 93,
+   "depart": [
+    47.48192,
+    0.31199
+   ]
+  },
+  {
+   "id": "dest-way-365480758",
+   "nom": "Étang Bruneau depuis Train de Rillé",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.2,
+   "altMax": 90,
+   "depart": [
+    47.45644,
+    0.22401
+   ]
+  },
+  {
+   "id": "dest-way-490755613",
+   "nom": "Étang d'Enfer depuis La Chapelle-Blanche-Saint-Martin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 124,
+   "depart": [
+    47.08532,
+    0.79209
+   ]
+  },
+  {
+   "id": "dest-way-307564308",
+   "nom": "Étang d'Houdran depuis Souvigné",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.5,
+   "altMax": 114,
+   "depart": [
+    47.52018,
+    0.39779
+   ]
+  },
+  {
+   "id": "dest-relation-20053646",
+   "nom": "Étang de Beaufou depuis Le Serrain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3,
+   "altMax": 119,
+   "depart": [
+    47.48651,
+    0.54314
+   ]
+  },
+  {
+   "id": "dest-way-471603979",
+   "nom": "Étang de Beaulai depuis Bellevue",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.6,
+   "altMax": 94,
+   "depart": [
+    47.36495,
+    0.77731
+   ]
+  },
+  {
+   "id": "dest-way-225249397",
+   "nom": "Étang de Beaulieu depuis La Croix Verte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.2,
+   "altMax": 101,
+   "depart": [
+    47.15961,
+    0.78128
+   ]
+  },
+  {
+   "id": "dest-way-225186737",
+   "nom": "Étang de Beauregard depuis La Croix Verte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.2,
+   "altMax": 108,
+   "depart": [
+    47.15961,
+    0.78128
+   ]
+  },
+  {
+   "id": "dest-way-530605649",
+   "nom": "Étang de Bourmay depuis La Basse Livornière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.1,
+   "altMax": 124,
+   "depart": [
+    47.52001,
+    0.64971
+   ]
+  },
+  {
+   "id": "dest-way-1545961493",
+   "nom": "Étang de Braineau depuis Pièces de la Rochedain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.4,
+   "altMax": 118,
+   "depart": [
+    47.51937,
+    0.40252
+   ]
+  },
+  {
+   "id": "dest-way-187482787",
+   "nom": "Étang de Bréviande depuis Champchevrier",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.6,
+   "altMax": 108,
+   "depart": [
+    47.4445,
+    0.39156
+   ]
+  },
+  {
+   "id": "dest-relation-22103775",
+   "nom": "Étang de Bussière depuis Mouzay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.2,
+   "altMax": 145,
+   "depart": [
+    47.08931,
+    0.89289
+   ]
+  },
+  {
+   "id": "dest-relation-19384724",
+   "nom": "Étang de Candé depuis Candé",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.7,
+   "altMax": 81,
+   "depart": [
+    47.29653,
+    0.66973
+   ]
+  },
+  {
+   "id": "dest-way-51805277",
+   "nom": "Étang de Chalais depuis Les Pieteries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.1,
+   "altMax": 125,
+   "depart": [
+    47.48103,
+    0.55353
+   ]
+  },
+  {
+   "id": "dest-relation-4074680",
+   "nom": "Étang de Chouzé depuis L'Écourtée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 94,
+   "depart": [
+    47.52042,
+    0.34572
+   ]
+  },
+  {
+   "id": "dest-way-167224748",
+   "nom": "Étang de Comare depuis Château Gaillard",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.6,
+   "altMax": 118,
+   "depart": [
+    47.11515,
+    0.62501
+   ]
+  },
+  {
+   "id": "dest-relation-9566041",
+   "nom": "Étang de Courboin depuis Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.1,
+   "altMax": 98,
+   "depart": [
+    47.42211,
+    0.38773
+   ]
+  },
+  {
+   "id": "dest-way-221522648",
+   "nom": "Étang de Daumoin depuis La Croix Verte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.7,
+   "altMax": 108,
+   "depart": [
+    47.15961,
+    0.78128
+   ]
+  },
+  {
+   "id": "dest-way-134215278",
+   "nom": "Étang de Davière depuis Saint-Symphorien-les-Ponceaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.5,
+   "altMax": 83,
+   "depart": [
+    47.40514,
+    0.32573
+   ]
+  },
+  {
+   "id": "dest-way-540386129",
+   "nom": "Étang de Fouillé depuis Coteaux-sur-Loire",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.5,
+   "altMax": 94,
+   "depart": [
+    47.2881,
+    0.30597
+   ]
+  },
+  {
+   "id": "dest-way-664255892",
+   "nom": "Étang de Gerbault depuis La Thomasserie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 123,
+   "depart": [
+    47.08605,
+    0.86386
+   ]
+  },
+  {
+   "id": "dest-way-221522650",
+   "nom": "Étang de Gousset depuis La Croix Verte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 108,
+   "depart": [
+    47.15961,
+    0.78128
+   ]
+  },
+  {
+   "id": "dest-way-1421130939",
+   "nom": "Étang de Jumeau depuis Les Pieteries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 124,
+   "depart": [
+    47.48103,
+    0.55353
+   ]
+  },
+  {
+   "id": "dest-way-459901403",
+   "nom": "Étang de l'Archevêque depuis La Grande Audianière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 131,
+   "depart": [
+    47.49043,
+    0.81776
+   ]
+  },
+  {
+   "id": "dest-way-326380186",
+   "nom": "Étang de l'Île depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 102,
+   "depart": [
+    47.38656,
+    0.42541
+   ]
+  },
+  {
+   "id": "dest-way-552441181",
+   "nom": "Étang de la Barre depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.4,
+   "altMax": 85,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-relation-9566032",
+   "nom": "Étang de la Beaugerie depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 91,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-way-187201180",
+   "nom": "Étang de la Blanchetière depuis Sonzay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 134,
+   "depart": [
+    47.52754,
+    0.46495
+   ]
+  },
+  {
+   "id": "dest-way-688297178",
+   "nom": "Étang de la Canterie depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11,
+   "altMax": 84,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "dest-way-308584076",
+   "nom": "Étang de la Céseraie depuis Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.2,
+   "altMax": 104,
+   "depart": [
+    47.42211,
+    0.38773
+   ]
+  },
+  {
+   "id": "dest-way-565496291",
+   "nom": "Étang de la Châtière depuis Les Termelles",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 123,
+   "depart": [
+    46.93382,
+    0.72585
+   ]
+  },
+  {
+   "id": "dest-way-53016548",
+   "nom": "Étang de la Chétardière depuis Les Prés Joulin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 91,
+   "depart": [
+    47.23065,
+    0.75185
+   ]
+  },
+  {
+   "id": "dest-way-490597018",
+   "nom": "Étang de la Cigogne depuis Place du 8 Mai",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 118,
+   "depart": [
+    47.02465,
+    0.7878
+   ]
+  },
+  {
+   "id": "dest-way-51805288",
+   "nom": "Étang de la Clogellerie depuis Le Serrain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.2,
+   "altMax": 122,
+   "depart": [
+    47.48651,
+    0.54314
+   ]
+  },
+  {
+   "id": "dest-way-531541967",
+   "nom": "Étang de la Dame depuis L'Écourtée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.6,
+   "altMax": 110,
+   "depart": [
+    47.52042,
+    0.34572
+   ]
+  },
+  {
+   "id": "dest-way-134166044",
+   "nom": "Étang de la Douce depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.6,
+   "altMax": 86,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-way-306130785",
+   "nom": "Étang de la Goujonnière depuis Couziers",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 3.8,
+   "altMax": 111,
+   "depart": [
+    47.15818,
+    0.08161
+   ]
+  },
+  {
+   "id": "dest-way-314424229",
+   "nom": "Étang de la Herpinière depuis Le Sablon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.1,
+   "altMax": 99,
+   "depart": [
+    47.38378,
+    0.4223
+   ]
+  },
+  {
+   "id": "dest-way-308574490",
+   "nom": "Étang de la Marchotière depuis Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 98,
+   "depart": [
+    47.4261,
+    0.38643
+   ]
+  },
+  {
+   "id": "dest-way-313532621",
+   "nom": "Étang de la Pierre aux Loups depuis Les Tilleuls",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.5,
+   "altMax": 127,
+   "depart": [
+    47.16362,
+    0.89388
+   ]
+  },
+  {
+   "id": "dest-way-490595869",
+   "nom": "Étang de la Pointe depuis La Croix Marron",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.1,
+   "altMax": 120,
+   "depart": [
+    46.91986,
+    0.80775
+   ]
+  },
+  {
+   "id": "dest-way-313532210",
+   "nom": "Étang de la Prière depuis Les Tilleuls",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 127,
+   "depart": [
+    47.16362,
+    0.89388
+   ]
+  },
+  {
+   "id": "dest-way-313989641",
+   "nom": "Étang de la Roussellerie depuis Marcilly-sur-Maulne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.1,
+   "altMax": 73,
+   "depart": [
+    47.54949,
+    0.24061
+   ]
+  },
+  {
+   "id": "dest-way-55891521",
+   "nom": "Étang de la Saulaie depuis Les Touches",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.7,
+   "altMax": 111,
+   "depart": [
+    47.18541,
+    0.4741
+   ]
+  },
+  {
+   "id": "dest-way-132516044",
+   "nom": "Étang de la Vallée Marianne depuis Landes de la Trigalière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 117,
+   "depart": [
+    47.47119,
+    0.4429
+   ]
+  },
+  {
+   "id": "dest-relation-21033540",
+   "nom": "Étang de la Vallée Marion depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.5,
+   "altMax": 101,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "dest-way-1417631676",
+   "nom": "Étang de Neptune depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.8,
+   "altMax": 98,
+   "depart": [
+    47.47259,
+    0.70208
+   ]
+  },
+  {
+   "id": "dest-way-308552065",
+   "nom": "Étang de Pilais depuis Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.5,
+   "altMax": 98,
+   "depart": [
+    47.4261,
+    0.38643
+   ]
+  },
+  {
+   "id": "dest-relation-2524637",
+   "nom": "Étang de Radoire depuis La Chaussée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 97,
+   "depart": [
+    47.45704,
+    0.44292
+   ]
+  },
+  {
+   "id": "dest-way-1467029394",
+   "nom": "Étang de Rosoir depuis Le Serrain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 130,
+   "depart": [
+    47.48651,
+    0.54314
+   ]
+  },
+  {
+   "id": "dest-way-1416968311",
+   "nom": "Étang de Sainte-Adeline depuis Les Bournais",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 91,
+   "depart": [
+    47.32553,
+    0.70641
+   ]
+  },
+  {
+   "id": "dest-way-223760406",
+   "nom": "Étang de Tierce depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.7,
+   "altMax": 95,
+   "depart": [
+    47.38656,
+    0.42541
+   ]
+  },
+  {
+   "id": "dest-way-491439010",
+   "nom": "Étang de Toisé depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 89,
+   "depart": [
+    47.23118,
+    0.91607
+   ]
+  },
+  {
+   "id": "dest-way-1465043413",
+   "nom": "Étang de Tuane depuis Le Serrain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9,
+   "altMax": 126,
+   "depart": [
+    47.48651,
+    0.54314
+   ]
+  },
+  {
+   "id": "dest-way-606150627",
+   "nom": "Étang des Babinières depuis Les Prés Michau",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.4,
+   "altMax": 119,
+   "depart": [
+    47.04231,
+    0.82049
+   ]
+  },
+  {
+   "id": "dest-way-223760427",
+   "nom": "Étang des Blaireaux depuis La Savatterie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.8,
+   "altMax": 93,
+   "depart": [
+    47.38361,
+    0.42895
+   ]
+  },
+  {
+   "id": "dest-way-305543710",
+   "nom": "Étang des Bois depuis L'Écourtée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.3,
+   "altMax": 94,
+   "depart": [
+    47.52042,
+    0.34572
+   ]
+  },
+  {
+   "id": "dest-way-307540746",
+   "nom": "Étang des Bourdinières depuis Place du 11 Novembre 1918",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 90,
+   "depart": [
+    47.52179,
+    0.39644
+   ]
+  },
+  {
+   "id": "dest-way-230362384",
+   "nom": "Étang des Bournais depuis Planchoury",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.8,
+   "altMax": 86,
+   "terrain": 2,
+   "depart": [
+    47.30933,
+    0.36276
+   ]
+  },
+  {
+   "id": "dest-way-1465043354",
+   "nom": "Étang des Canettes depuis Le Serrain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.5,
+   "altMax": 125,
+   "depart": [
+    47.48651,
+    0.54314
+   ]
+  },
+  {
+   "id": "dest-relation-21156672",
+   "nom": "Étang des Émotouses depuis Cléré-les-Pins",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 98,
+   "depart": [
+    47.42211,
+    0.38773
+   ]
+  },
+  {
+   "id": "dest-way-533166515",
+   "nom": "Étang des Gâtés depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.7,
+   "altMax": 111,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-relation-2217612",
+   "nom": "Étang des Grèles depuis Landes de la Trigalière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.2,
+   "altMax": 113,
+   "depart": [
+    47.47119,
+    0.4429
+   ]
+  },
+  {
+   "id": "dest-relation-21164522",
+   "nom": "Étang des Grues depuis Landes de la Trigalière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.9,
+   "altMax": 113,
+   "depart": [
+    47.47119,
+    0.4429
+   ]
+  },
+  {
+   "id": "dest-way-488753241",
+   "nom": "Étang des Ormeaux depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 96,
+   "depart": [
+    47.23118,
+    0.91607
+   ]
+  },
+  {
+   "id": "dest-way-1445775620",
+   "nom": "Étang des Pâtureaux depuis Les Tilleuls",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.6,
+   "altMax": 129,
+   "depart": [
+    47.16362,
+    0.89388
+   ]
+  },
+  {
+   "id": "dest-way-51805276",
+   "nom": "Étang des Rouchoux depuis Les Pieteries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2,
+   "altMax": 125,
+   "depart": [
+    47.48103,
+    0.55353
+   ]
+  },
+  {
+   "id": "dest-way-689187489",
+   "nom": "Étang des Souches depuis Poillé",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 133,
+   "depart": [
+    47.54361,
+    0.53496
+   ]
+  },
+  {
+   "id": "dest-way-533165693",
+   "nom": "Étang du Bâtiment depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 109,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-way-688156142",
+   "nom": "Étang du Bault depuis La Savatterie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.4,
+   "altMax": 93,
+   "depart": [
+    47.38361,
+    0.42895
+   ]
+  },
+  {
+   "id": "dest-way-1421404282",
+   "nom": "Étang du Chapon Blanc depuis Les Pieteries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 124,
+   "depart": [
+    47.48103,
+    0.55353
+   ]
+  },
+  {
+   "id": "dest-relation-7060375",
+   "nom": "Étang du Charme depuis Crotelles",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.2,
+   "altMax": 130,
+   "depart": [
+    47.54076,
+    0.83727
+   ]
+  },
+  {
+   "id": "dest-way-533166503",
+   "nom": "Étang du Chêne à Meunier depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 111,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-way-187782024",
+   "nom": "Étang du Côteau depuis Le Sablon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 99,
+   "depart": [
+    47.38378,
+    0.4223
+   ]
+  },
+  {
+   "id": "dest-way-42254544",
+   "nom": "Étang du Fau depuis La Dorfellerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 117,
+   "depart": [
+    47.13434,
+    0.7976
+   ]
+  },
+  {
+   "id": "dest-way-543645021",
+   "nom": "Étang du Grand Clos depuis La Chapelle-Blanche-Saint-Martin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.8,
+   "altMax": 124,
+   "depart": [
+    47.08532,
+    0.79209
+   ]
+  },
+  {
+   "id": "dest-way-51781432",
+   "nom": "Étang du grand Moulin depuis Semblançay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 113,
+   "depart": [
+    47.50067,
+    0.58358
+   ]
+  },
+  {
+   "id": "dest-relation-19441943",
+   "nom": "Étang du Harroir depuis Les Pieteries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.3,
+   "altMax": 125,
+   "depart": [
+    47.48103,
+    0.55353
+   ]
+  },
+  {
+   "id": "dest-relation-8549781",
+   "nom": "Étang du Louroux depuis Le Louroux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 100,
+   "depart": [
+    47.15848,
+    0.78431
+   ]
+  },
+  {
+   "id": "dest-way-166692093",
+   "nom": "Étang du Milieu depuis Les Pâtureaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 117,
+   "depart": [
+    47.10987,
+    0.73137
+   ]
+  },
+  {
+   "id": "dest-way-165813641",
+   "nom": "Étang du Mur depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 86,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-way-1151580166",
+   "nom": "Étang du Parc de la Dorée depuis Derrière le Parc",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.1,
+   "altMax": 86,
+   "depart": [
+    47.28946,
+    0.78416
+   ]
+  },
+  {
+   "id": "dest-way-305844996",
+   "nom": "Étang du Pissot depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 71,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "dest-way-565489960",
+   "nom": "Étang du Plessis depuis Sous Muret",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 119,
+   "depart": [
+    46.91333,
+    0.79733
+   ]
+  },
+  {
+   "id": "dest-way-585502197",
+   "nom": "Étang du Ponceau depuis Les Bercelleries",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 94,
+   "depart": [
+    47.32371,
+    0.66476
+   ]
+  },
+  {
+   "id": "dest-way-704557682",
+   "nom": "Étang du Pont depuis Parçay-sur-Vienne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.8,
+   "altMax": 40,
+   "depart": [
+    47.10435,
+    0.47755
+   ]
+  },
+  {
+   "id": "dest-relation-17813694",
+   "nom": "Étang du Pré de la Cure depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 71,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-way-326378123",
+   "nom": "Étang du Sablonnay depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.4,
+   "altMax": 101,
+   "depart": [
+    47.38656,
+    0.42541
+   ]
+  },
+  {
+   "id": "dest-way-1416962121",
+   "nom": "Étang du Saint-Laurent depuis Les Bournais",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.6,
+   "altMax": 91,
+   "terrain": 2,
+   "depart": [
+    47.32553,
+    0.70641
+   ]
+  },
+  {
+   "id": "dest-way-134166045",
+   "nom": "Étang du Vau Rosé depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.1,
+   "altMax": 105,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-way-490742721",
+   "nom": "Étang Fourché depuis La Chapelle-Blanche-Saint-Martin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 124,
+   "depart": [
+    47.08532,
+    0.79209
+   ]
+  },
+  {
+   "id": "dest-way-42254399",
+   "nom": "Étang Neuf depuis Souvigné",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.8,
+   "altMax": 116,
+   "depart": [
+    47.52018,
+    0.39779
+   ]
+  },
+  {
+   "id": "dest-way-669409011",
+   "nom": "Étang Pelard depuis Chaumussay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.2,
+   "altMax": 122,
+   "depart": [
+    46.87128,
+    0.86231
+   ]
+  },
+  {
+   "id": "dest-way-705168629",
+   "nom": "Étang Pineau depuis Saint-Symphorien-les-Ponceaux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 87,
+   "depart": [
+    47.40514,
+    0.32573
+   ]
+  },
+  {
+   "id": "dest-way-490745260",
+   "nom": "Étang Plat depuis La Chapelle-Blanche-Saint-Martin",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.7,
+   "altMax": 124,
+   "depart": [
+    47.08532,
+    0.79209
+   ]
+  },
+  {
+   "id": "dest-way-705168090",
+   "nom": "Étang Sèche depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.2,
+   "altMax": 86,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "dest-relation-21085239",
+   "nom": "Étangs de la Martinerie depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.1,
+   "altMax": 88,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "dest-way-664250148",
+   "nom": "Étangs de la Philipponnière depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2,
+   "altMax": 120,
+   "depart": [
+    46.99073,
+    0.91937
+   ]
+  },
+  {
+   "id": "dest-relation-19381805",
+   "nom": "Étangs de Narbonne depuis Les Brûlots",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 84,
+   "depart": [
+    47.31082,
+    0.63201
+   ]
+  },
+  {
+   "id": "dest-way-688297172",
+   "nom": "Étangs des Landes depuis Les Essards",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9,
+   "altMax": 88,
+   "depart": [
+    47.34528,
+    0.30438
+   ]
+  },
+  {
+   "id": "osm-16868761",
+   "nom": "Férus Boscus - Sainte-Catherine-de-Fierbois",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.3,
+   "altMax": 127,
+   "depart": [
+    47.13074,
+    0.67876
+   ]
+  },
+  {
+   "id": "osm-18256831",
+   "nom": "Fiefs d'Hier, Hameaux d'Aujourd'hui - Dierre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 102,
+   "depart": [
+    47.34635,
+    0.95129
+   ]
+  },
+  {
+   "id": "dest-relation-19442002",
+   "nom": "Fosse aux Canards depuis Vente du Four",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.3,
+   "altMax": 103,
+   "depart": [
+    47.44429,
+    0.5317
+   ]
+  },
+  {
+   "id": "dest-way-1570753195",
+   "nom": "Fosse aux Chiens depuis Les Bergeronnettes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.9,
+   "altMax": 117,
+   "depart": [
+    47.15139,
+    0.40053
+   ]
+  },
+  {
+   "id": "dest-way-688292696",
+   "nom": "Fosse aux Frênes depuis Place du Cimetière",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4,
+   "altMax": 94,
+   "depart": [
+    47.34483,
+    0.5452
+   ]
+  },
+  {
+   "id": "dest-way-1442024949",
+   "nom": "Fosse aux Loup depuis La Mare",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.5,
+   "altMax": 106,
+   "depart": [
+    47.46699,
+    0.60058
+   ]
+  },
+  {
+   "id": "dest-way-373727773",
+   "nom": "Fosse d'érosion de la Brèche du Pavillon depuis La Tuilerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.6,
+   "altMax": 48,
+   "depart": [
+    47.36239,
+    0.55783
+   ]
+  },
+  {
+   "id": "dest-way-128877072",
+   "nom": "Fosse des Bornes depuis Huismes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 110,
+   "depart": [
+    47.23249,
+    0.2521
+   ]
+  },
+  {
+   "id": "dest-way-187059525",
+   "nom": "Fosse des Marchis depuis Les Champs Fleuris",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3,
+   "altMax": 36,
+   "depart": [
+    47.21651,
+    0.15801
+   ]
+  },
+  {
+   "id": "dest-way-392094302",
+   "nom": "Fosse du Mortier depuis L’Oucherie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.4,
+   "altMax": 97,
+   "depart": [
+    47.32615,
+    0.55873
+   ]
+  },
+  {
+   "id": "dest-way-688293958",
+   "nom": "Fosse Joumier depuis La Varenne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5,
+   "altMax": 115,
+   "depart": [
+    47.20671,
+    0.64231
+   ]
+  },
+  {
+   "id": "dest-way-688292868",
+   "nom": "Fosse Mainegond depuis Place du Maréchal Leclerc",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4,
+   "altMax": 91,
+   "depart": [
+    47.28736,
+    0.73699
+   ]
+  },
+  {
+   "id": "dest-way-364716333",
+   "nom": "Fosse Plate depuis Les Neurayes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5,
+   "altMax": 84,
+   "depart": [
+    47.30982,
+    0.47515
+   ]
+  },
+  {
+   "id": "dest-way-546063231",
+   "nom": "Fosse Savonnières depuis Druye",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.7,
+   "altMax": 96,
+   "depart": [
+    47.30826,
+    0.53711
+   ]
+  },
+  {
+   "id": "dest-way-1545363757",
+   "nom": "Grand Étang de Crémille depuis Le Sablon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.2,
+   "altMax": 99,
+   "depart": [
+    47.38378,
+    0.4223
+   ]
+  },
+  {
+   "id": "dest-relation-10760086",
+   "nom": "Grand Étang de la Roche depuis Souvigné",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 116,
+   "depart": [
+    47.52018,
+    0.39779
+   ]
+  },
+  {
+   "id": "osm-17350794",
+   "nom": "Grande Boucle",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.6,
+   "altMax": 121,
+   "depart": [
+    47.11603,
+    0.74851
+   ]
+  },
+  {
+   "id": "osm-17364717",
+   "nom": "Grande Boucle Cussay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 117,
+   "depart": [
+    47.02674,
+    0.78942
+   ]
+  },
+  {
+   "id": "osm-17352208",
+   "nom": "Grande Boucle de Bournan",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.4,
+   "altMax": 118,
+   "depart": [
+    47.06573,
+    0.73768
+   ]
+  },
+  {
+   "id": "osm-17367635",
+   "nom": "Grande Boucle Draché",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 113,
+   "depart": [
+    47.05128,
+    0.63639
+   ]
+  },
+  {
+   "id": "osm-17413623",
+   "nom": "Grande Boucle Ligueil",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.7,
+   "altMax": 123,
+   "depart": [
+    47.0471,
+    0.79707
+   ]
+  },
+  {
+   "id": "osm-12754532",
+   "nom": "Hors des Sentiers Battus - Amboise",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 111,
+   "depart": [
+    47.39862,
+    0.96699
+   ]
+  },
+  {
+   "id": "osm-17377812",
+   "nom": "Huismes Sentiers Pédestres Circuit n°3",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 50,
+   "depart": [
+    47.22186,
+    0.22769
+   ]
+  },
+  {
+   "id": "osm-17352394",
+   "nom": "Il était une fois l'osier",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 101,
+   "depart": [
+    47.22412,
+    0.48318
+   ]
+  },
+  {
+   "id": "osm-17814132",
+   "nom": "Ingrandes de Touraine - Coteaux-sur-Loire (70)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 110,
+   "depart": [
+    47.2836,
+    0.2591
+   ]
+  },
+  {
+   "id": "osm-17439138",
+   "nom": "Jupille",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 102,
+   "depart": [
+    47.38484,
+    0.42571
+   ]
+  },
+  {
+   "id": "osm-17824063",
+   "nom": "L’autoroute A85 - Chouzé - Saint-Nicolas-de-Bourgueil (88)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 36,
+   "depart": [
+    47.26944,
+    0.12316
+   ]
+  },
+  {
+   "id": "osm-17315904",
+   "nom": "L'Eau au Fil des Siècles en Val de Cher - Azay-sur-Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.1,
+   "altMax": 56,
+   "depart": [
+    47.35196,
+    0.85837
+   ]
+  },
+  {
+   "id": "osm-16868013",
+   "nom": "L'Enfer",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 119,
+   "depart": [
+    47.2414,
+    0.69526
+   ]
+  },
+  {
+   "id": "osm-17413629",
+   "nom": "L'Esves dans son Écrin - Ligueil Boucle 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 120,
+   "depart": [
+    47.04665,
+    0.81689
+   ]
+  },
+  {
+   "id": "osm-17813040",
+   "nom": "L’Étang du Mur - Rillé (54)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 19.6,
+   "altMax": 110,
+   "depart": [
+    47.42513,
+    0.22152
+   ]
+  },
+  {
+   "id": "osm-17817077",
+   "nom": "L’Étang du Vau Rosé - Continvoir - Benais (72)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 19.8,
+   "altMax": 109,
+   "depart": [
+    47.31736,
+    0.24914
+   ]
+  },
+  {
+   "id": "osm-17826574",
+   "nom": "L’Île Bourdon - Chouzé-sur-Loire (91)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 36,
+   "depart": [
+    47.23532,
+    0.12456
+   ]
+  },
+  {
+   "id": "osm-17814061",
+   "nom": "L'Île Sainte-Barbe - Coteaux-sur-Loire - Restigné (68)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.6,
+   "altMax": 67,
+   "depart": [
+    47.28003,
+    0.26101
+   ]
+  },
+  {
+   "id": "osm-16869237",
+   "nom": "L'Indre et ses artistes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 92,
+   "depart": [
+    47.2465,
+    0.5433
+   ]
+  },
+  {
+   "id": "osm-17785225",
+   "nom": "La Basse Forêt de Chateau-la-Vallière (42)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.3,
+   "altMax": 116,
+   "depart": [
+    47.51317,
+    0.29292
+   ]
+  },
+  {
+   "id": "osm-17370970",
+   "nom": "La boucle d'Esves-le-Moutier",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 131,
+   "depart": [
+    47.03777,
+    0.90576
+   ]
+  },
+  {
+   "id": "osm-17812699",
+   "nom": "La Butte Noire - Channay-sur-Lathan (48)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.2,
+   "altMax": 89,
+   "depart": [
+    47.48044,
+    0.21304
+   ]
+  },
+  {
+   "id": "osm-17392980",
+   "nom": "La Cartelézière - Les Essards (4)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 104,
+   "depart": [
+    47.34313,
+    0.30856
+   ]
+  },
+  {
+   "id": "dest-way-1570753196",
+   "nom": "La Chauloin depuis Les Bergeronnettes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.6,
+   "altMax": 115,
+   "depart": [
+    47.15139,
+    0.40053
+   ]
+  },
+  {
+   "id": "osm-16865231",
+   "nom": "La Croix de l'Apothicaresse - Truyes",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17,
+   "altMax": 95,
+   "depart": [
+    47.27321,
+    0.84777
+   ]
+  },
+  {
+   "id": "osm-17342941",
+   "nom": "La Double Vie du Coteau - Benais",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 81,
+   "depart": [
+    47.29615,
+    0.21525
+   ]
+  },
+  {
+   "id": "osm-17392855",
+   "nom": "la Doucinière",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.4,
+   "altMax": 100,
+   "depart": [
+    47.32949,
+    0.38723
+   ]
+  },
+  {
+   "id": "osm-17782910",
+   "nom": "La Fare - Souvigné (31)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.3,
+   "altMax": 123,
+   "depart": [
+    47.51982,
+    0.3971
+   ]
+  },
+  {
+   "id": "osm-3165324",
+   "nom": "La Fayette dans la Vallée de l'Indre - Reignac-sur-Indre, Azay-sur-Indre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 98,
+   "depart": [
+    47.23317,
+    0.9354
+   ]
+  },
+  {
+   "id": "dest-way-60773167",
+   "nom": "La Fontaine Blanche depuis Marcilly-sur-Vienne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.4,
+   "altMax": 44,
+   "depart": [
+    47.04281,
+    0.54029
+   ]
+  },
+  {
+   "id": "osm-17562976",
+   "nom": "La Fontaine Bondrée",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.9,
+   "altMax": 115,
+   "depart": [
+    47.42273,
+    0.84111
+   ]
+  },
+  {
+   "id": "osm-17434546",
+   "nom": "La Fontaine Dorée",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 118,
+   "depart": [
+    47.55145,
+    0.53554
+   ]
+  },
+  {
+   "id": "osm-16874339",
+   "nom": "La Fontaine Sacrée",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 98,
+   "depart": [
+    47.26366,
+    0.57613
+   ]
+  },
+  {
+   "id": "osm-17814174",
+   "nom": "La Forêt de Benais (71)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.8,
+   "altMax": 113,
+   "depart": [
+    47.3207,
+    0.25229
+   ]
+  },
+  {
+   "id": "dest-way-1420201346",
+   "nom": "La Fosse du Fresne depuis Le Vieux Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 94,
+   "depart": [
+    47.38446,
+    0.52635
+   ]
+  },
+  {
+   "id": "dest-way-1416706887",
+   "nom": "La Fosse Moque depuis L’Oucherie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 98,
+   "depart": [
+    47.32615,
+    0.55873
+   ]
+  },
+  {
+   "id": "osm-17504102",
+   "nom": "La Gironde de l'Étang - Saint-Michel-sur-Loire (9)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 87,
+   "depart": [
+    47.30753,
+    0.34866
+   ]
+  },
+  {
+   "id": "osm-17824043",
+   "nom": "La Grande Boire - Bourgueil - Saint-Nicolas-de-Bourgueil (87)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15,
+   "altMax": 45,
+   "depart": [
+    47.27535,
+    0.15826
+   ]
+  },
+  {
+   "id": "dest-way-544507705",
+   "nom": "La Grande Boire depuis La Taille",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6,
+   "altMax": 30,
+   "depart": [
+    47.26855,
+    0.12727
+   ]
+  },
+  {
+   "id": "osm-17783039",
+   "nom": "La Haute Forêt de Château-la-Vallière (32)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.8,
+   "altMax": 132,
+   "depart": [
+    47.54744,
+    0.34091
+   ]
+  },
+  {
+   "id": "osm-17785419",
+   "nom": "La Houdinière - Channay-sur-Lathan (44)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 90,
+   "depart": [
+    47.50158,
+    0.25592
+   ]
+  },
+  {
+   "id": "osm-17781568",
+   "nom": "La Loire - Langeais (6)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 1.8,
+   "altMax": 73,
+   "depart": [
+    47.32292,
+    0.40619
+   ]
+  },
+  {
+   "id": "osm-17445874",
+   "nom": "La Louine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.1,
+   "altMax": 105,
+   "depart": [
+    47.10795,
+    0.47926
+   ]
+  },
+  {
+   "id": "osm-17785093",
+   "nom": "La Maulne - Marcilly-sur-Maulne (40)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.9,
+   "altMax": 121,
+   "depart": [
+    47.54422,
+    0.21117
+   ]
+  },
+  {
+   "id": "osm-17824022",
+   "nom": "La Pierre Plate - Bougueil (86)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 34,
+   "depart": [
+    47.27535,
+    0.15826
+   ]
+  },
+  {
+   "id": "osm-17781617",
+   "nom": "La Pile - Cinq-Mars-la-Pile (14)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.1,
+   "altMax": 99,
+   "depart": [
+    47.34329,
+    0.46575
+   ]
+  },
+  {
+   "id": "osm-17497959",
+   "nom": "La Piscine - Saint-Branchs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 101,
+   "depart": [
+    47.23927,
+    0.75263
+   ]
+  },
+  {
+   "id": "osm-17445849",
+   "nom": "La Plaine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 43,
+   "depart": [
+    47.10795,
+    0.47926
+   ]
+  },
+  {
+   "id": "osm-17347436",
+   "nom": "La Rando du Madelon - Crotelles",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 152,
+   "depart": [
+    47.54745,
+    0.8315
+   ]
+  },
+  {
+   "id": "osm-17562805",
+   "nom": "La Rondière",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.5,
+   "altMax": 106,
+   "depart": [
+    47.09755,
+    0.43927
+   ]
+  },
+  {
+   "id": "osm-17396404",
+   "nom": "La Rouchouze (12)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 91,
+   "depart": [
+    47.34199,
+    0.33806
+   ]
+  },
+  {
+   "id": "osm-17781726",
+   "nom": "La Rue Creuse - Savigné-sur-Lathan (23)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 109,
+   "depart": [
+    47.45885,
+    0.35945
+   ]
+  },
+  {
+   "id": "osm-17352841",
+   "nom": "La Sainte Chapelle, son Village et ses Ruisseaux - Champigny-sur-Veude",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.9,
+   "altMax": 106,
+   "depart": [
+    47.06599,
+    0.31795
+   ]
+  },
+  {
+   "id": "osm-17812654",
+   "nom": "La Sarre - Channay-sur-Lathan (46)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.4,
+   "altMax": 91,
+   "depart": [
+    47.47988,
+    0.26393
+   ]
+  },
+  {
+   "id": "osm-17301025",
+   "nom": "La Sente aux Biches - Ambillou (C2)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 27.2,
+   "altMax": 121,
+   "depart": [
+    47.45333,
+    0.4421
+   ]
+  },
+  {
+   "id": "osm-17439170",
+   "nom": "La Touche",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.4,
+   "altMax": 107,
+   "depart": [
+    47.38325,
+    0.4256
+   ]
+  },
+  {
+   "id": "osm-17364632",
+   "nom": "La Vallée de La Vienne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.5,
+   "altMax": 110,
+   "depart": [
+    47.15779,
+    0.34682
+   ]
+  },
+  {
+   "id": "osm-17817126",
+   "nom": "La vallée du Changeon - Continvoir - Bourgueil (73)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14,
+   "altMax": 101,
+   "depart": [
+    47.35478,
+    0.18234
+   ]
+  },
+  {
+   "id": "osm-16380446",
+   "nom": "La Vallée du Cher - Saint-Martin-le-Beau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.4,
+   "altMax": 60,
+   "depart": [
+    47.35549,
+    0.91032
+   ]
+  },
+  {
+   "id": "osm-16877110",
+   "nom": "La Vallée du Lys - Artannes-sur-Indre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.7,
+   "altMax": 94,
+   "depart": [
+    47.27454,
+    0.54521
+   ]
+  },
+  {
+   "id": "osm-17562668",
+   "nom": "La Vallée Sud de l'Echandon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 99,
+   "depart": [
+    47.21514,
+    0.83444
+   ]
+  },
+  {
+   "id": "dest-way-186912345",
+   "nom": "Lac de Tétine depuis Razilly",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 35,
+   "depart": [
+    47.19261,
+    0.1689
+   ]
+  },
+  {
+   "id": "osm-17813877",
+   "nom": "Landes et Forêts - Coteaux-sur-Loire (63)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.2,
+   "altMax": 114,
+   "depart": [
+    47.34493,
+    0.30278
+   ]
+  },
+  {
+   "id": "osm-16380461",
+   "nom": "Le Battereau - Saint-Martin-le-Beau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.7,
+   "altMax": 97,
+   "depart": [
+    47.35549,
+    0.91032
+   ]
+  },
+  {
+   "id": "osm-16868807",
+   "nom": "Le Becquet - Saint-Branchs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21.1,
+   "altMax": 117,
+   "depart": [
+    47.21119,
+    0.76388
+   ]
+  },
+  {
+   "id": "osm-17490671",
+   "nom": "Le Becquet - Variante Courte",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 108,
+   "depart": [
+    47.22673,
+    0.7688
+   ]
+  },
+  {
+   "id": "osm-17812697",
+   "nom": "Le bois de Channay - Channay-sur-Lathan (47)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.1,
+   "altMax": 90,
+   "depart": [
+    47.4778,
+    0.252
+   ]
+  },
+  {
+   "id": "osm-17310116",
+   "nom": "Le bois des promeneurs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.4,
+   "altMax": 88,
+   "depart": [
+    47.36101,
+    0.29738
+   ]
+  },
+  {
+   "id": "osm-16869216",
+   "nom": "Le Bourdin - Saint-Branchs",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.6,
+   "altMax": 103,
+   "depart": [
+    47.24235,
+    0.74757
+   ]
+  },
+  {
+   "id": "osm-17490662",
+   "nom": "Le Bourdin - Variante Courte",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 103,
+   "depart": [
+    47.22924,
+    0.72906
+   ]
+  },
+  {
+   "id": "osm-17364600",
+   "nom": "Le bourg",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 102,
+   "depart": [
+    47.42584,
+    0.38684
+   ]
+  },
+  {
+   "id": "osm-17781639",
+   "nom": "Le Breuil - Mazières-de-Touraine (16)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 100,
+   "depart": [
+    47.38324,
+    0.42279
+   ]
+  },
+  {
+   "id": "osm-17813988",
+   "nom": "Le Carroi Marin - Coteaux-sur-Loire (65)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 73,
+   "depart": [
+    47.28657,
+    0.29615
+   ]
+  },
+  {
+   "id": "osm-17813688",
+   "nom": "Le Changeon - Gizeux - Continvoir (58)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.3,
+   "altMax": 86,
+   "depart": [
+    47.38426,
+    0.21165
+   ]
+  },
+  {
+   "id": "dest-node-13021499616",
+   "nom": "Le Châtaigner Fou depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.9,
+   "altMax": 94,
+   "depart": [
+    47.39826,
+    0.92101
+   ]
+  },
+  {
+   "id": "osm-17396394",
+   "nom": "Le château - Langeais (5)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2.8,
+   "altMax": 84,
+   "depart": [
+    47.32653,
+    0.40659
+   ]
+  },
+  {
+   "id": "osm-17781998",
+   "nom": "Le Château d'Hommes - Hommes (27)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.6,
+   "altMax": 91,
+   "depart": [
+    47.42947,
+    0.30398
+   ]
+  },
+  {
+   "id": "osm-17813164",
+   "nom": "Le Château de Gizeux - Gizeux (56)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 85,
+   "depart": [
+    47.39171,
+    0.19822
+   ]
+  },
+  {
+   "id": "osm-17439113",
+   "nom": "Le château de la Bruyère",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.7,
+   "altMax": 104,
+   "depart": [
+    47.37157,
+    0.41945
+   ]
+  },
+  {
+   "id": "osm-17784937",
+   "nom": "Le château de Vaujours - Château-la-Vallière (34)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.3,
+   "altMax": 106,
+   "depart": [
+    47.54324,
+    0.31497
+   ]
+  },
+  {
+   "id": "osm-17353108",
+   "nom": "Le Chemin de la Petite Choisille",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.1,
+   "altMax": 120,
+   "depart": [
+    47.4741,
+    0.60707
+   ]
+  },
+  {
+   "id": "osm-17301003",
+   "nom": "Le Chemin des Écoliers - Ambillou (C1)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 98,
+   "depart": [
+    47.45333,
+    0.4421
+   ]
+  },
+  {
+   "id": "osm-17353085",
+   "nom": "Le Chemin des Grandes Tailles",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 120,
+   "depart": [
+    47.46489,
+    0.59282
+   ]
+  },
+  {
+   "id": "osm-17562640",
+   "nom": "Le Chemin des moulins",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.9,
+   "altMax": 94,
+   "depart": [
+    47.2257,
+    0.83083
+   ]
+  },
+  {
+   "id": "osm-17413315",
+   "nom": "Le chêne de la Ronde",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.7,
+   "altMax": 101,
+   "depart": [
+    47.34494,
+    0.30288
+   ]
+  },
+  {
+   "id": "osm-17470323",
+   "nom": "Le Chêne Vert",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.6,
+   "altMax": 122,
+   "depart": [
+    47.48073,
+    0.88382
+   ]
+  },
+  {
+   "id": "osm-17470459",
+   "nom": "Le Grand Chemin",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 19.9,
+   "altMax": 122,
+   "depart": [
+    47.48148,
+    0.88543
+   ]
+  },
+  {
+   "id": "osm-17310321",
+   "nom": "Le Grand Circuit d'Azay-sur-Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.6,
+   "altMax": 94,
+   "depart": [
+    47.35971,
+    0.85942
+   ]
+  },
+  {
+   "id": "dest-node-5107912486",
+   "nom": "Le Gros Chêne depuis La Croix Verte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.2,
+   "altMax": 114,
+   "depart": [
+    47.15961,
+    0.78128
+   ]
+  },
+  {
+   "id": "osm-17352740",
+   "nom": "Le Gué du Grain",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 118,
+   "depart": [
+    47.17946,
+    0.95506
+   ]
+  },
+  {
+   "id": "osm-17470599",
+   "nom": "Le Lac de Rillé",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.8,
+   "altMax": 88,
+   "depart": [
+    47.4563,
+    0.22319
+   ]
+  },
+  {
+   "id": "osm-17812701",
+   "nom": "Le Lac des Mousseaux - Rillé (49)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.4,
+   "altMax": 86,
+   "depart": [
+    47.46551,
+    0.22931
+   ]
+  },
+  {
+   "id": "osm-17329882",
+   "nom": "Le lac du Val Joyeux - Château-la-Vallière",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 96,
+   "depart": [
+    47.54344,
+    0.31837
+   ]
+  },
+  {
+   "id": "osm-17781811",
+   "nom": "Le Lathan - Cléré-les-Pins (24)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 20.5,
+   "altMax": 101,
+   "depart": [
+    47.44281,
+    0.31984
+   ]
+  },
+  {
+   "id": "osm-17483789",
+   "nom": "Le Lys dans la Vallée - Saché, Pont-de-Ruan",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.6,
+   "altMax": 94,
+   "depart": [
+    47.24481,
+    0.54406
+   ]
+  },
+  {
+   "id": "osm-16874355",
+   "nom": "Le Montison",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 99,
+   "depart": [
+    47.24619,
+    0.64446
+   ]
+  },
+  {
+   "id": "osm-17504104",
+   "nom": "Le Morier - Saint-Michel-sur-Loire (10)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 92,
+   "depart": [
+    47.312,
+    0.32822
+   ]
+  },
+  {
+   "id": "osm-17434564",
+   "nom": "Le Mortier aux Moines",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 134,
+   "depart": [
+    47.54718,
+    0.54448
+   ]
+  },
+  {
+   "id": "dest-way-1415006977",
+   "nom": "Le Mortier de Villebenier depuis Pernay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 98,
+   "depart": [
+    47.44272,
+    0.49964
+   ]
+  },
+  {
+   "id": "osm-17817493",
+   "nom": "Le Moulin Bleu - Saint-Nicolas-de-Bourgueil (75)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 25.4,
+   "altMax": 116,
+   "depart": [
+    47.33574,
+    0.13368
+   ]
+  },
+  {
+   "id": "osm-16874402",
+   "nom": "Le Noble Joué",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.6,
+   "altMax": 90,
+   "depart": [
+    47.28287,
+    0.78522
+   ]
+  },
+  {
+   "id": "osm-17493327",
+   "nom": "Le Petit Becquet",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.1,
+   "altMax": 111,
+   "depart": [
+    47.22151,
+    0.76962
+   ]
+  },
+  {
+   "id": "osm-17310274",
+   "nom": "Le Petit Circuit d'Azay-sur-Cher",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 91,
+   "depart": [
+    47.34541,
+    0.84398
+   ]
+  },
+  {
+   "id": "dest-way-547860436",
+   "nom": "Le Petit Étang du Jardinier depuis Pièces de la Rochedain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.8,
+   "altMax": 101,
+   "depart": [
+    47.51937,
+    0.40252
+   ]
+  },
+  {
+   "id": "osm-17562817",
+   "nom": "Le Pigeonnier",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.1,
+   "altMax": 106,
+   "depart": [
+    47.09601,
+    0.42839
+   ]
+  },
+  {
+   "id": "osm-17817646",
+   "nom": "Le Plan d'Eau des Ténières - Saint-Nicolas-de-Bourgueil (80)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 35,
+   "depart": [
+    47.26511,
+    0.15217
+   ]
+  },
+  {
+   "id": "osm-17392957",
+   "nom": "Le plateau - Langeais (3)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21.3,
+   "altMax": 107,
+   "depart": [
+    47.33305,
+    0.39172
+   ]
+  },
+  {
+   "id": "osm-16867946",
+   "nom": "Le Pont Gaultier - Sorigny",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 18.8,
+   "altMax": 100,
+   "depart": [
+    47.2388,
+    0.72112
+   ]
+  },
+  {
+   "id": "osm-17812710",
+   "nom": "Le portail - Rillé (51)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 90,
+   "depart": [
+    47.46263,
+    0.23969
+   ]
+  },
+  {
+   "id": "osm-17817209",
+   "nom": "Le Ruisseau de Gravot - Bourgueil (74)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.7,
+   "altMax": 102,
+   "depart": [
+    47.3209,
+    0.1964
+   ]
+  },
+  {
+   "id": "osm-17813794",
+   "nom": "Le ruisseau de Saint Gilles - Continvoir (62)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 109,
+   "depart": [
+    47.33683,
+    0.28522
+   ]
+  },
+  {
+   "id": "osm-17306168",
+   "nom": "Le sentier des bois",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21.3,
+   "altMax": 152,
+   "depart": [
+    47.54476,
+    0.89613
+   ]
+  },
+  {
+   "id": "osm-17343315",
+   "nom": "Le Tour de Bléré",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 25.7,
+   "altMax": 109,
+   "depart": [
+    47.30759,
+    1.0215
+   ]
+  },
+  {
+   "id": "dest-way-375436887",
+   "nom": "Le Vieil Étang depuis La Dorfellerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.9,
+   "altMax": 117,
+   "depart": [
+    47.13434,
+    0.7976
+   ]
+  },
+  {
+   "id": "osm-17814105",
+   "nom": "Le Vignoble - Restigné (69)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.1,
+   "altMax": 74,
+   "depart": [
+    47.27995,
+    0.2593
+   ]
+  },
+  {
+   "id": "dest-way-705167995",
+   "nom": "Le Vivier depuis Continvoir",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.8,
+   "altMax": 86,
+   "depart": [
+    47.38756,
+    0.21886
+   ]
+  },
+  {
+   "id": "osm-17410859",
+   "nom": "Le-Grand-Pressigny - Entre prés et histoire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.8,
+   "altMax": 122,
+   "depart": [
+    46.92036,
+    0.80328
+   ]
+  },
+  {
+   "id": "osm-17826653",
+   "nom": "Les Bateaux de Loire - La Chapelle-sur-Loire - Retigné (81)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.4,
+   "altMax": 41,
+   "depart": [
+    47.2481,
+    0.22269
+   ]
+  },
+  {
+   "id": "osm-16874359",
+   "nom": "Les Belles Landes - Monts",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.6,
+   "altMax": 94,
+   "depart": [
+    47.28035,
+    0.6655
+   ]
+  },
+  {
+   "id": "osm-17562908",
+   "nom": "Les Berges de la Vienne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.6,
+   "altMax": 71,
+   "depart": [
+    47.108,
+    0.51031
+   ]
+  },
+  {
+   "id": "osm-17445837",
+   "nom": "Les Bords de Vienne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 40,
+   "depart": [
+    47.10795,
+    0.47926
+   ]
+  },
+  {
+   "id": "osm-17781652",
+   "nom": "Les Bourdinières - Souvigné (22)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.7,
+   "altMax": 121,
+   "depart": [
+    47.51203,
+    0.41312
+   ]
+  },
+  {
+   "id": "dest-way-255119894",
+   "nom": "Les Champs Deux depuis Les Communs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.5,
+   "altMax": 56,
+   "depart": [
+    47.34201,
+    0.94081
+   ]
+  },
+  {
+   "id": "dest-way-708196942",
+   "nom": "Les Chaumelles depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 132,
+   "depart": [
+    46.99123,
+    0.91972
+   ]
+  },
+  {
+   "id": "osm-16874363",
+   "nom": "Les Chemins de Montbazon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.8,
+   "altMax": 90,
+   "depart": [
+    47.28995,
+    0.7175
+   ]
+  },
+  {
+   "id": "osm-17306153",
+   "nom": "Les deux vallées",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.7,
+   "altMax": 129,
+   "depart": [
+    47.54482,
+    0.89205
+   ]
+  },
+  {
+   "id": "osm-17814024",
+   "nom": "Les Forges - Coteaux-sur-Loire (67)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.5,
+   "altMax": 114,
+   "depart": [
+    47.28268,
+    0.27954
+   ]
+  },
+  {
+   "id": "osm-17782043",
+   "nom": "Les Fours à Chaux - Avrillé-les-Ponceaux (28)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.2,
+   "altMax": 88,
+   "depart": [
+    47.39433,
+    0.28405
+   ]
+  },
+  {
+   "id": "osm-17504045",
+   "nom": "Les Grands Ormeaux - Coteaux-sur-Loire (7)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 96,
+   "depart": [
+    47.29902,
+    0.33829
+   ]
+  },
+  {
+   "id": "osm-16864190",
+   "nom": "Les Jonchères - Veigné",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 94,
+   "depart": [
+    47.2881,
+    0.73604
+   ]
+  },
+  {
+   "id": "osm-16877160",
+   "nom": "Les Lavandières - Artannes-sur-Indre",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.9,
+   "altMax": 99,
+   "depart": [
+    47.27455,
+    0.59305
+   ]
+  },
+  {
+   "id": "osm-16868000",
+   "nom": "Les Marécages",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.6,
+   "altMax": 114,
+   "depart": [
+    47.2414,
+    0.69526
+   ]
+  },
+  {
+   "id": "osm-17785384",
+   "nom": "Les Moulins - Saint-Laurent-de-Lin (43)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.4,
+   "altMax": 105,
+   "depart": [
+    47.50167,
+    0.25685
+   ]
+  },
+  {
+   "id": "osm-7770422",
+   "nom": "Les Oiseaux de l'Étang du Louroux - Le Louroux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.5,
+   "altMax": 103,
+   "depart": [
+    47.15834,
+    0.78409
+   ]
+  },
+  {
+   "id": "osm-17817537",
+   "nom": "Les Perrières de Grand Mont - Bourgueil - Benais (76)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 116,
+   "depart": [
+    47.31988,
+    0.19652
+   ]
+  },
+  {
+   "id": "osm-16887614",
+   "nom": "Les Puys du Chinonais - Chinon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 80,
+   "depart": [
+    47.20424,
+    0.2309
+   ]
+  },
+  {
+   "id": "osm-17354707",
+   "nom": "Les Puys du Chinonais, Circuit Court - Chinon",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 86,
+   "depart": [
+    47.19951,
+    0.22839
+   ]
+  },
+  {
+   "id": "dest-way-212792343",
+   "nom": "Les Rillères depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 128,
+   "depart": [
+    46.99123,
+    0.91972
+   ]
+  },
+  {
+   "id": "dest-way-490214106",
+   "nom": "Les Rondettes depuis Thilouze",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8,
+   "altMax": 107,
+   "depart": [
+    47.22363,
+    0.57932
+   ]
+  },
+  {
+   "id": "osm-17824005",
+   "nom": "Les serres - Chouzé-sur-Loire (85)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.9,
+   "altMax": 36,
+   "depart": [
+    47.25497,
+    0.12671
+   ]
+  },
+  {
+   "id": "osm-17813962",
+   "nom": "Les Trois Vaux - Coteaux-sur-Loire (64)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 114,
+   "depart": [
+    47.32424,
+    0.28546
+   ]
+  },
+  {
+   "id": "osm-17817597",
+   "nom": "Les Vignes - Benais (77)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 86,
+   "depart": [
+    47.29982,
+    0.24265
+   ]
+  },
+  {
+   "id": "osm-16350792",
+   "nom": "Luynes Sentier Découverte - Variante de l'Aqueduc (16E)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.8,
+   "altMax": 100,
+   "depart": [
+    47.39082,
+    0.57233
+   ]
+  },
+  {
+   "id": "osm-16350872",
+   "nom": "Luynes Sentier Découverte (16)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 16.5,
+   "altMax": 99,
+   "depart": [
+    47.38292,
+    0.55707
+   ]
+  },
+  {
+   "id": "osm-16350978",
+   "nom": "Luynes Sentier Grande Boucle (15)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 23.3,
+   "altMax": 99,
+   "depart": [
+    47.38287,
+    0.55681
+   ]
+  },
+  {
+   "id": "osm-16887667",
+   "nom": "Maillé - Vallées et Plateaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14,
+   "altMax": 99,
+   "depart": [
+    47.04978,
+    0.57839
+   ]
+  },
+  {
+   "id": "dest-way-708197420",
+   "nom": "Marchais Creux depuis Les Berthelonnières",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.2,
+   "altMax": 115,
+   "depart": [
+    47.16629,
+    0.6294
+   ]
+  },
+  {
+   "id": "dest-way-708197194",
+   "nom": "Marchais de la Feuillette depuis Les Tilleuls",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 127,
+   "depart": [
+    47.16362,
+    0.89388
+   ]
+  },
+  {
+   "id": "dest-way-188216036",
+   "nom": "Marchais de Laidun depuis Le Bourg",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.2,
+   "altMax": 119,
+   "depart": [
+    47.26483,
+    0.35297
+   ]
+  },
+  {
+   "id": "dest-way-1570714394",
+   "nom": "Marchais Nivernais depuis Les Bergeronnettes",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.6,
+   "altMax": 115,
+   "depart": [
+    47.15139,
+    0.40053
+   ]
+  },
+  {
+   "id": "dest-way-66043403",
+   "nom": "Mare du Marchais Beauchais depuis Chaumussay",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 131,
+   "depart": [
+    46.87128,
+    0.86231
+   ]
+  },
+  {
+   "id": "dest-node-7896655805",
+   "nom": "Marronnier de Jeanne d'Arc depuis Crissay-sur-Manse",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.4,
+   "altMax": 98,
+   "depart": [
+    47.1489,
+    0.48302
+   ]
+  },
+  {
+   "id": "osm-21028240",
+   "nom": "Monnaie - Circuit Ville et Nature",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 133,
+   "depart": [
+    47.50298,
+    0.79183
+   ]
+  },
+  {
+   "id": "osm-21028239",
+   "nom": "Monnaie - Le Circuit Patrimoine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4,
+   "altMax": 120,
+   "depart": [
+    47.50576,
+    0.78712
+   ]
+  },
+  {
+   "id": "dest-way-1415130300",
+   "nom": "Mortier Chouan depuis Vallée de Vaugareau",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8,
+   "altMax": 88,
+   "depart": [
+    47.39587,
+    0.53457
+   ]
+  },
+  {
+   "id": "dest-way-1418911804",
+   "nom": "Mortier d'Anjou depuis Les Hauts de la Pile",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 99,
+   "depart": [
+    47.3544,
+    0.47782
+   ]
+  },
+  {
+   "id": "dest-way-314257019",
+   "nom": "Mortier de Haut Champ depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.8,
+   "altMax": 113,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-way-1547143943",
+   "nom": "Mortier des Forges depuis La Savatterie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 93,
+   "depart": [
+    47.38361,
+    0.42895
+   ]
+  },
+  {
+   "id": "dest-way-187485282",
+   "nom": "Mortier des Lavoirs depuis Le Sablon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.7,
+   "altMax": 102,
+   "depart": [
+    47.38221,
+    0.4209
+   ]
+  },
+  {
+   "id": "dest-way-1414902328",
+   "nom": "Mortier du Poirier Blanc depuis Landes de l'Arnerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.6,
+   "altMax": 101,
+   "depart": [
+    47.37762,
+    0.50189
+   ]
+  },
+  {
+   "id": "dest-way-1415159843",
+   "nom": "Mortier Feu Pierre depuis Landes de l'Arnerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 101,
+   "depart": [
+    47.37762,
+    0.50189
+   ]
+  },
+  {
+   "id": "dest-way-688113488",
+   "nom": "Mortier Grenouillère depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.7,
+   "altMax": 105,
+   "depart": [
+    47.32555,
+    0.26503
+   ]
+  },
+  {
+   "id": "dest-way-1421503791",
+   "nom": "Mortier Hubert depuis Landes de l'Arnerie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.4,
+   "altMax": 101,
+   "depart": [
+    47.37762,
+    0.50189
+   ]
+  },
+  {
+   "id": "dest-way-1452311620",
+   "nom": "Mortier Metay depuis La Tremblaie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.5,
+   "altMax": 101,
+   "depart": [
+    47.38656,
+    0.42541
+   ]
+  },
+  {
+   "id": "dest-way-705166448",
+   "nom": "Mortier Noir depuis L'Écourtée",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.9,
+   "altMax": 103,
+   "depart": [
+    47.52042,
+    0.34572
+   ]
+  },
+  {
+   "id": "dest-way-1418911806",
+   "nom": "Mortier Roiler depuis Arche du Ponceau",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.8,
+   "altMax": 99,
+   "depart": [
+    47.36026,
+    0.49355
+   ]
+  },
+  {
+   "id": "osm-16350392",
+   "nom": "Notre Dame d'Oé Sentier découverte - Variante Nord (18N)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7,
+   "altMax": 108,
+   "depart": [
+    47.45798,
+    0.70068
+   ]
+  },
+  {
+   "id": "osm-16350552",
+   "nom": "Notre Dame d'Oé Sentier découverte - Variante Sud (18S)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.6,
+   "altMax": 106,
+   "depart": [
+    47.44977,
+    0.71836
+   ]
+  },
+  {
+   "id": "osm-16350643",
+   "nom": "Notre-Dame-d'Oé Sentier Découverte (18)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.1,
+   "altMax": 108,
+   "depart": [
+    47.45798,
+    0.70068
+   ]
+  },
+  {
+   "id": "osm-16887869",
+   "nom": "Noyant-de-Touraine - Vallées et plateaux - Variante 11km",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.3,
+   "altMax": 105,
+   "depart": [
+    47.1129,
+    0.5601
+   ]
+  },
+  {
+   "id": "osm-16887868",
+   "nom": "Noyant-de-Touraine - Vallées et plateaux - Variante 14,5m",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 14.5,
+   "altMax": 105,
+   "depart": [
+    47.1129,
+    0.5601
+   ]
+  },
+  {
+   "id": "dest-way-28179224",
+   "nom": "Passerelle du Petit Barrage de Rochepinard depuis Les Basses Fontaines",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 1.6,
+   "altMax": 53,
+   "depart": [
+    47.36867,
+    0.69925
+   ]
+  },
+  {
+   "id": "osm-14869144",
+   "nom": "Pays de la Castelvalérie",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 130.9,
+   "altMax": 132,
+   "depart": [
+    47.55604,
+    0.3319
+   ]
+  },
+  {
+   "id": "dest-way-42254395",
+   "nom": "Petit Étang de la Roche depuis Pièces de la Rochedain",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.2,
+   "altMax": 118,
+   "depart": [
+    47.51937,
+    0.40252
+   ]
+  },
+  {
+   "id": "dest-relation-19394510",
+   "nom": "Petit Étang des Belles Ruries depuis Terres de la Sainoire",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.1,
+   "altMax": 119,
+   "depart": [
+    47.46812,
+    0.74277
+   ]
+  },
+  {
+   "id": "dest-way-27638159",
+   "nom": "Petit Lac des Peupleraies depuis Le Pré aux Boeufs",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 2.3,
+   "altMax": 52,
+   "depart": [
+    47.37758,
+    0.7334
+   ]
+  },
+  {
+   "id": "osm-17350772",
+   "nom": "Petite Boucle",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 119,
+   "depart": [
+    47.11187,
+    0.7312
+   ]
+  },
+  {
+   "id": "osm-17826561",
+   "nom": "Peu Penon - Saint-Nicolas-de-Bourgueil (90)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 113,
+   "depart": [
+    47.29601,
+    0.12903
+   ]
+  },
+  {
+   "id": "osm-17781907",
+   "nom": "Plan d’eau de Hommes - Savigné - Hommes (26)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12,
+   "altMax": 90,
+   "depart": [
+    47.4366,
+    0.29349
+   ]
+  },
+  {
+   "id": "dest-relation-2655194",
+   "nom": "Plan d'eau des Ténières depuis La Taille",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.9,
+   "altMax": 30,
+   "depart": [
+    47.26855,
+    0.12727
+   ]
+  },
+  {
+   "id": "osm-17334976",
+   "nom": "Plateau de la Forêt - Beaumont-la-Ronce",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 152,
+   "depart": [
+    47.57448,
+    0.69928
+   ]
+  },
+  {
+   "id": "osm-17439893",
+   "nom": "Plateau et Varenne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.9,
+   "altMax": 112,
+   "depart": [
+    47.42331,
+    0.89039
+   ]
+  },
+  {
+   "id": "osm-17817756",
+   "nom": "Port Boulet - Chouzé-sur-Loire (84)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 18.2,
+   "altMax": 38,
+   "depart": [
+    47.26071,
+    0.13792
+   ]
+  },
+  {
+   "id": "osm-17814001",
+   "nom": "Rochecotte et Chabrol - Coteaux-sur-Loire (66)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 98,
+   "depart": [
+    47.29051,
+    0.30475
+   ]
+  },
+  {
+   "id": "osm-17781583",
+   "nom": "Ruisseau des Agneaux/Breuil - Cinq-Mars-la-Pile (13)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.9,
+   "altMax": 100,
+   "depart": [
+    47.34341,
+    0.44084
+   ]
+  },
+  {
+   "id": "osm-12979230",
+   "nom": "Saint-Benoît-la-Forêt : De l'arbre au bois (AaB)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.3,
+   "altMax": 114,
+   "depart": [
+    47.22049,
+    0.32229
+   ]
+  },
+  {
+   "id": "osm-12988956",
+   "nom": "Saint-Benoît-la-Forêt : Entre forêts et clairières (F&C)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 118,
+   "depart": [
+    47.22049,
+    0.32229
+   ]
+  },
+  {
+   "id": "osm-16341820",
+   "nom": "Saint-Cyr-sur-Loire Sentier découverte (25)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 88,
+   "depart": [
+    47.39736,
+    0.6674
+   ]
+  },
+  {
+   "id": "osm-17545397",
+   "nom": "Sainte-Maure-de-Touraine Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.9,
+   "altMax": 120,
+   "depart": [
+    47.10781,
+    0.61473
+   ]
+  },
+  {
+   "id": "osm-16341234",
+   "nom": "Savonnières Sentier découverte (33)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.7,
+   "altMax": 96,
+   "depart": [
+    47.34321,
+    0.56962
+   ]
+  },
+  {
+   "id": "osm-16341286",
+   "nom": "Savonnières Sentier des Cent-Marches (32)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 93,
+   "depart": [
+    47.34866,
+    0.54771
+   ]
+  },
+  {
+   "id": "osm-16358460",
+   "nom": "Sentier au travers des landes - Chambray-les-Tours (6)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.2,
+   "altMax": 100,
+   "depart": [
+    47.33295,
+    0.73638
+   ]
+  },
+  {
+   "id": "osm-16356172",
+   "nom": "Sentier Aubrière-Gâtine - Fondettes (9)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.2,
+   "altMax": 96,
+   "depart": [
+    47.4036,
+    0.59475
+   ]
+  },
+  {
+   "id": "osm-16865293",
+   "nom": "Sentier Balzacien Thilouze, Saché, Pont-de-Ruan",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 22.1,
+   "altMax": 107,
+   "depart": [
+    47.22408,
+    0.57985
+   ]
+  },
+  {
+   "id": "osm-17367529",
+   "nom": "Sentier d'interprétation des Coteaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 105,
+   "depart": [
+    47.097,
+    0.64913
+   ]
+  },
+  {
+   "id": "osm-16430007",
+   "nom": "Sentier de Bacchus - Véretz",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.9,
+   "altMax": 93,
+   "depart": [
+    47.3582,
+    0.81396
+   ]
+  },
+  {
+   "id": "osm-17355017",
+   "nom": "Sentier de Cinais",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 106,
+   "depart": [
+    47.14583,
+    0.18102
+   ]
+  },
+  {
+   "id": "osm-16354345",
+   "nom": "Sentier de l'Échappée verte - Joué-les-Tours (11)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 96,
+   "depart": [
+    47.33901,
+    0.65294
+   ]
+  },
+  {
+   "id": "osm-16338531",
+   "nom": "Sentier de l'École - Ballan-Miré (3)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.9,
+   "altMax": 86,
+   "depart": [
+    47.34494,
+    0.61257
+   ]
+  },
+  {
+   "id": "osm-16344287",
+   "nom": "Sentier de la Bédoire - Rochecorbon (20)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.7,
+   "altMax": 96,
+   "depart": [
+    47.41403,
+    0.75697
+   ]
+  },
+  {
+   "id": "osm-16350668",
+   "nom": "Sentier de la Grotte aux Fées - Mettray (17)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.7,
+   "altMax": 94,
+   "depart": [
+    47.44847,
+    0.65058
+   ]
+  },
+  {
+   "id": "osm-16346846",
+   "nom": "Sentier de La Parcillonne - Nord - Parçay-Meslay (19N)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 114,
+   "depart": [
+    47.44119,
+    0.74191
+   ]
+  },
+  {
+   "id": "osm-16346884",
+   "nom": "Sentier de La Parcillonne - Sud - Parçay-Meslay (19S)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 110,
+   "depart": [
+    47.44119,
+    0.74191
+   ]
+  },
+  {
+   "id": "osm-16351130",
+   "nom": "Sentier de la Petite Choisille - La Membrolle-sur-Choisille (13)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 93,
+   "depart": [
+    47.43619,
+    0.63992
+   ]
+  },
+  {
+   "id": "osm-17546507",
+   "nom": "Sentier découverte",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.8,
+   "altMax": 133,
+   "depart": [
+    47.50221,
+    0.54742
+   ]
+  },
+  {
+   "id": "osm-16358392",
+   "nom": "Sentier découverte - Chanceaux-sur-Choisille (7)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.6,
+   "altMax": 104,
+   "depart": [
+    47.47235,
+    0.70528
+   ]
+  },
+  {
+   "id": "osm-16350821",
+   "nom": "Sentier Découverte - Variante des Moulins - Luynes (16O)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.2,
+   "altMax": 100,
+   "depart": [
+    47.39876,
+    0.5329
+   ]
+  },
+  {
+   "id": "osm-16358721",
+   "nom": "Sentier Découverte du Bois - Chambray-lès-Tours (6B)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 93,
+   "depart": [
+    47.33681,
+    0.71728
+   ]
+  },
+  {
+   "id": "osm-16340926",
+   "nom": "Sentier des Deux Eaux - Berthenay (4)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.3,
+   "altMax": 48,
+   "depart": [
+    47.34476,
+    0.48324
+   ]
+  },
+  {
+   "id": "osm-17562312",
+   "nom": "Sentier des guerres picrocholine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 17.4,
+   "altMax": 109,
+   "depart": [
+    47.13883,
+    0.17919
+   ]
+  },
+  {
+   "id": "osm-16341837",
+   "nom": "Sentier des Onze Arpents - Saint-Avertin (24)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.5,
+   "altMax": 96,
+   "depart": [
+    47.36083,
+    0.75027
+   ]
+  },
+  {
+   "id": "osm-16876591",
+   "nom": "Sentier des Varennes - La Chapelle-aux-Naux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 7.1,
+   "altMax": 44,
+   "depart": [
+    47.31709,
+    0.42747
+   ]
+  },
+  {
+   "id": "osm-16341806",
+   "nom": "Sentier des Varennes (27)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 50,
+   "depart": [
+    47.37881,
+    0.59907
+   ]
+  },
+  {
+   "id": "osm-16874380",
+   "nom": "Sentier des Vergers - Lignières-de-Touraine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.7,
+   "altMax": 97,
+   "depart": [
+    47.29766,
+    0.41651
+   ]
+  },
+  {
+   "id": "osm-16341723",
+   "nom": "Sentier du Bord de Cher - Saint-Pierre-des-Corps (29)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.3,
+   "altMax": 55,
+   "depart": [
+    47.37104,
+    0.7384
+   ]
+  },
+  {
+   "id": "osm-16341772",
+   "nom": "Sentier du bord de Loire - Saint-Pierre-des-Corps (29)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12.5,
+   "altMax": 55,
+   "depart": [
+    47.38978,
+    0.71526
+   ]
+  },
+  {
+   "id": "osm-16422047",
+   "nom": "Sentier du Futreau - Véretz",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 94,
+   "depart": [
+    47.35814,
+    0.81397
+   ]
+  },
+  {
+   "id": "osm-16354598",
+   "nom": "Sentier du Lac et Val de Cher - Joué-les-Tours (10)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 19.3,
+   "altMax": 89,
+   "depart": [
+    47.37216,
+    0.64107
+   ]
+  },
+  {
+   "id": "osm-16358358",
+   "nom": "Sentier du Menhir - Druye (8)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 97,
+   "depart": [
+    47.30798,
+    0.53692
+   ]
+  },
+  {
+   "id": "osm-16351006",
+   "nom": "Sentier du Plessis au Prieuré - La Riche (14)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 51,
+   "depart": [
+    47.3873,
+    0.6659
+   ]
+  },
+  {
+   "id": "osm-17604352",
+   "nom": "Sentier du Pont de Bresme",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 101,
+   "depart": [
+    47.37117,
+    0.51318
+   ]
+  },
+  {
+   "id": "osm-16341810",
+   "nom": "Sentier du Vieux Bourg - Saint-Étienne-de-Chigny (26)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.4,
+   "altMax": 93,
+   "depart": [
+    47.38444,
+    0.5268
+   ]
+  },
+  {
+   "id": "osm-16343803",
+   "nom": "Sentier du vieux Cher, Cangé - Saint-Avertin (23)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.3,
+   "altMax": 96,
+   "depart": [
+    47.37193,
+    0.72015
+   ]
+  },
+  {
+   "id": "osm-16354187",
+   "nom": "Sentier entre deux villages - La Membrolle-sur-Choisille (12)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.2,
+   "altMax": 90,
+   "depart": [
+    47.43589,
+    0.64012
+   ]
+  },
+  {
+   "id": "osm-16358717",
+   "nom": "Sentier entre lac et bois - Chambray-lès-Tours (5)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.8,
+   "altMax": 93,
+   "depart": [
+    47.33621,
+    0.72594
+   ]
+  },
+  {
+   "id": "osm-16341685",
+   "nom": "Sentier entre Loire et Cher - Saint-Pierre-des-Corps (30)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 21,
+   "altMax": 59,
+   "depart": [
+    47.39071,
+    0.78771
+   ]
+  },
+  {
+   "id": "osm-16337956",
+   "nom": "Sentier entre Loire et Vignes - Rochecorbon (21)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10,
+   "altMax": 108,
+   "depart": [
+    47.42184,
+    0.75486
+   ]
+  },
+  {
+   "id": "osm-16370233",
+   "nom": "Sentier Patrimoine - Larçay",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 93,
+   "depart": [
+    47.36819,
+    0.7783
+   ]
+  },
+  {
+   "id": "osm-16344277",
+   "nom": "Sentier Saint Georges - Rochecorbon (22)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 104,
+   "depart": [
+    47.41405,
+    0.75701
+   ]
+  },
+  {
+   "id": "osm-17562316",
+   "nom": "Seuilly - Au Pays de Rabelais",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 109,
+   "depart": [
+    47.13901,
+    0.17913
+   ]
+  },
+  {
+   "id": "osm-16877140",
+   "nom": "Sources & Patrimoine",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.3,
+   "altMax": 82,
+   "depart": [
+    47.26915,
+    0.57988
+   ]
+  },
+  {
+   "id": "osm-16877053",
+   "nom": "Sur les pas de Camille Claudel et Auguste Rodin - Azay-le-Rideau",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.4,
+   "altMax": 92,
+   "depart": [
+    47.26874,
+    0.43406
+   ]
+  },
+  {
+   "id": "osm-16378535",
+   "nom": "Sur les Pas de Gabrielle d'Estrées - Montlouis-sur-Loire",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.2,
+   "altMax": 89,
+   "depart": [
+    47.38695,
+    0.82738
+   ]
+  },
+  {
+   "id": "osm-17425295",
+   "nom": "Sur les Pas de Santiago Drake del Castillo - Domaine de Candé - Monts",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 3.5,
+   "altMax": 81,
+   "depart": [
+    47.29596,
+    0.66241
+   ]
+  },
+  {
+   "id": "osm-16341208",
+   "nom": "Tours Sentier Bord de Loire (33)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 54,
+   "depart": [
+    47.39108,
+    0.69357
+   ]
+  },
+  {
+   "id": "osm-16340810",
+   "nom": "Tours Sentier Cœur de ville (34)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 93,
+   "depart": [
+    47.39108,
+    0.69357
+   ]
+  },
+  {
+   "id": "osm-16340480",
+   "nom": "Tours Sentier Sainte Radegonde (35)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 101,
+   "depart": [
+    47.39108,
+    0.69357
+   ]
+  },
+  {
+   "id": "osm-16340481",
+   "nom": "Tours Sentier Sainte Radegonde (variante cimetière) (35)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 98,
+   "depart": [
+    47.41212,
+    0.70954
+   ]
+  },
+  {
+   "id": "osm-17562923",
+   "nom": "Trogues Circuit 1",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 97,
+   "depart": [
+    47.11617,
+    0.50216
+   ]
+  },
+  {
+   "id": "osm-17334996",
+   "nom": "Vallée de la Choisille - Beaumont-la-Ronce",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 142,
+   "depart": [
+    47.56399,
+    0.68393
+   ]
+  },
+  {
+   "id": "osm-17364700",
+   "nom": "Vallée de la Manse",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.9,
+   "altMax": 105,
+   "depart": [
+    47.14957,
+    0.48689
+   ]
+  },
+  {
+   "id": "osm-17355239",
+   "nom": "Vallée de Racault",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 5.3,
+   "altMax": 96,
+   "depart": [
+    47.36444,
+    0.45285
+   ]
+  },
+  {
+   "id": "osm-17423804",
+   "nom": "Vallées et plateaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 8.2,
+   "altMax": 110,
+   "depart": [
+    47.03572,
+    0.5318
+   ]
+  },
+  {
+   "id": "osm-17440053",
+   "nom": "Vallées et plateaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 44,
+   "depart": [
+    47.03462,
+    0.54507
+   ]
+  },
+  {
+   "id": "osm-17498926",
+   "nom": "Vallées et plateaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.6,
+   "altMax": 113,
+   "depart": [
+    47.14325,
+    0.53884
+   ]
+  },
+  {
+   "id": "osm-16864044",
+   "nom": "Vallées et Plateaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 4.6,
+   "altMax": 118,
+   "depart": [
+    47.20033,
+    0.63124
+   ]
+  },
+  {
+   "id": "osm-16864106",
+   "nom": "Vallées, Nature et Troglo - Villaines-les-Rochers",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 15.6,
+   "altMax": 111,
+   "depart": [
+    47.22102,
+    0.49597
+   ]
+  },
+  {
+   "id": "osm-17470202",
+   "nom": "Vignes et Brenne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 110,
+   "depart": [
+    47.47458,
+    0.88091
+   ]
+  },
+  {
+   "id": "osm-17439408",
+   "nom": "Vignes et Coteaux",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 13.5,
+   "altMax": 111,
+   "depart": [
+    47.422,
+    0.89115
+   ]
+  },
+  {
+   "id": "osm-16367870",
+   "nom": "Vignes et Patrimoine - Vernou-sur-Brenne",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 6.6,
+   "altMax": 106,
+   "depart": [
+    47.42169,
+    0.84537
+   ]
+  },
+  {
+   "id": "osm-16340329",
+   "nom": "Villandry Sentier découverte (36)",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 10.9,
+   "altMax": 90,
+   "depart": [
+    47.32682,
+    0.48967
+   ]
+  }
+ ]
+}

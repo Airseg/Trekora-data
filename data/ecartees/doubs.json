@@ -1,0 +1,182 @@
+{
+ "regles": 1,
+ "total": 13,
+ "randos": [
+  {
+   "id": "osm-10156917",
+   "nom": "Bas du Single - Le Soliat Cirque Creux du Van",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 2,
+   "altMax": 1420,
+   "terrain": 2,
+   "depart": [
+    46.9362,
+    6.7276
+   ]
+  },
+  {
+   "id": "osm-19717505",
+   "nom": "Bornes et Forts du Pays de Montbélierd (GRP BF)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 117,
+   "altMax": 831,
+   "terrain": 1,
+   "depart": [
+    47.51193,
+    6.83734
+   ]
+  },
+  {
+   "id": "osm-3123981",
+   "nom": "Concise - Vaumarcus (par Le Camp de Vaumarcus)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.6,
+   "altMax": 544,
+   "depart": [
+    46.85563,
+    6.72429
+   ]
+  },
+  {
+   "id": "osm-15992422",
+   "nom": "La Boucle Châtenaise",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 11.6,
+   "altMax": 399,
+   "depart": [
+    47.55694,
+    6.84907
+   ]
+  },
+  {
+   "id": "osm-17565577",
+   "nom": "La Rêverotte",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.9,
+   "altMax": 758,
+   "depart": [
+    47.17049,
+    6.51263
+   ]
+  },
+  {
+   "id": "osm-16002725",
+   "nom": "Le Tour de Réchésy",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.5,
+   "altMax": 550,
+   "terrain": 2,
+   "depart": [
+    47.50664,
+    7.10803
+   ]
+  },
+  {
+   "id": "osm-120125",
+   "nom": "Les Cernets Dessus-Pouetta Raisse",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.6,
+   "altMax": 1426,
+   "terrain": 1,
+   "depart": [
+    46.86622,
+    6.56985
+   ]
+  },
+  {
+   "id": "osm-1604745",
+   "nom": "Les Cugnets -Mont Dar",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.2,
+   "altMax": 1229,
+   "depart": [
+    47.04074,
+    6.82067
+   ]
+  },
+  {
+   "id": "osm-9849447",
+   "nom": "Mont Dommage",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 564,
+   "depart": [
+    47.34041,
+    6.33757
+   ]
+  },
+  {
+   "id": "osm-17565576",
+   "nom": "Sentier de Sainte-Radegonde",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.6,
+   "altMax": 973,
+   "depart": [
+    47.1516,
+    6.51471
+   ]
+  },
+  {
+   "id": "osm-8262852",
+   "nom": "Sentier des Ducs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 58.3,
+   "altMax": 505,
+   "terrain": 1,
+   "depart": [
+    47.65157,
+    6.65737
+   ]
+  },
+  {
+   "id": "osm-16061795",
+   "nom": "Tour des 7 Rivières",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.7,
+   "altMax": 467,
+   "depart": [
+    47.42515,
+    6.26498
+   ]
+  },
+  {
+   "id": "osm-15594354",
+   "nom": "Tour du Pays de Montbéliard (GRP TPM)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 139.8,
+   "altMax": 839,
+   "terrain": 2,
+   "depart": [
+    47.26251,
+    6.65815
+   ]
+  }
+ ]
+}

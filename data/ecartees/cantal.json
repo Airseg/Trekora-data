@@ -1,0 +1,85 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-11294351",
+   "nom": "Issandolanges",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.1,
+   "altMax": 975,
+   "depart": [
+    45.4362,
+    3.64976
+   ]
+  },
+  {
+   "id": "osm-11247144",
+   "nom": "La Chaux de Caure",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.6,
+   "altMax": 813,
+   "depart": [
+    45.39607,
+    3.17189
+   ]
+  },
+  {
+   "id": "osm-11246588",
+   "nom": "La cime des pres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.1,
+   "altMax": 1127,
+   "depart": [
+    45.40097,
+    2.84404
+   ]
+  },
+  {
+   "id": "osm-11294320",
+   "nom": "Le Bois de Moranges",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.8,
+   "altMax": 1103,
+   "depart": [
+    45.44016,
+    3.54499
+   ]
+  },
+  {
+   "id": "osm-11211528",
+   "nom": "Le Signal du Luguet",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17,
+   "altMax": 1513,
+   "depart": [
+    45.33276,
+    2.96661
+   ]
+  },
+  {
+   "id": "dest-node-7489427501",
+   "nom": "Rochers de Chamalière depuis Col de Prat-de-Bouc",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 6.4,
+   "altMax": 1641,
+   "terrain": 6,
+   "depart": [
+    45.05413,
+    2.79375
+   ]
+  }
+ ]
+}

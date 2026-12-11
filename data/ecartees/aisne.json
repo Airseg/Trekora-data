@@ -1,0 +1,101 @@
+{
+ "regles": 1,
+ "total": 7,
+ "randos": [
+  {
+   "id": "osm-14485016",
+   "nom": "Autour du Chêne Mobbs",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 76,
+   "depart": [
+    49.33049,
+    2.84666
+   ]
+  },
+  {
+   "id": "osm-14995020",
+   "nom": "Clochers en Vallée de l'Automne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.5,
+   "altMax": 142,
+   "terrain": 1,
+   "depart": [
+    49.285,
+    2.91746
+   ]
+  },
+  {
+   "id": "osm-9594309",
+   "nom": "Le Circuit des Moines",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 129,
+   "depart": [
+    49.3754,
+    2.9567
+   ]
+  },
+  {
+   "id": "osm-15641133",
+   "nom": "Montaigu et les Fontaines de Cabaret",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.1,
+   "altMax": 229,
+   "terrain": 1,
+   "depart": [
+    49.30015,
+    3.00098
+   ]
+  },
+  {
+   "id": "osm-14485827",
+   "nom": "Parcours Nature à Lévignen",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.6,
+   "altMax": 137,
+   "terrain": 1,
+   "depart": [
+    49.19725,
+    2.88356
+   ]
+  },
+  {
+   "id": "osm-14994836",
+   "nom": "Petits Monts et Vaudrampont",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 129,
+   "terrain": 1,
+   "depart": [
+    49.33954,
+    2.90211
+   ]
+  },
+  {
+   "id": "osm-16013252",
+   "nom": "Tour de l'Omois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.2,
+   "altMax": 158,
+   "depart": [
+    49.12772,
+    3.27547
+   ]
+  }
+ ]
+}

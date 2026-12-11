@@ -1,0 +1,713 @@
+{
+ "regles": 1,
+ "total": 52,
+ "randos": [
+  {
+   "id": "osm-11110925",
+   "nom": "Baou de la Gaude (27)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.6,
+   "altMax": 841,
+   "terrain": 3,
+   "depart": [
+    43.75933,
+    7.17354
+   ]
+  },
+  {
+   "id": "osm-5437288",
+   "nom": "Bau de l'Arc (16)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.5,
+   "altMax": 969,
+   "terrain": 2,
+   "depart": [
+    43.8876,
+    7.01845
+   ]
+  },
+  {
+   "id": "osm-21157474",
+   "nom": "Besseuges",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 1112,
+   "depart": [
+    43.91878,
+    6.91881
+   ]
+  },
+  {
+   "id": "osm-270021",
+   "nom": "Castellaras de la Malle",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 3.3,
+   "altMax": 1095,
+   "terrain": 1,
+   "depart": [
+    43.69776,
+    6.87478
+   ]
+  },
+  {
+   "id": "osm-21170811",
+   "nom": "Circuit de la Coulette",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.6,
+   "altMax": 935,
+   "depart": [
+    44.02324,
+    6.383
+   ]
+  },
+  {
+   "id": "osm-11103848",
+   "nom": "Circuit de la Malle (36)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 22.9,
+   "altMax": 1331,
+   "terrain": 2,
+   "depart": [
+    43.68735,
+    6.9594
+   ]
+  },
+  {
+   "id": "osm-13505942",
+   "nom": "Circuit de Peygros (39)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.3,
+   "altMax": 210,
+   "terrain": 1,
+   "depart": [
+    43.6013,
+    6.91
+   ]
+  },
+  {
+   "id": "osm-11059103",
+   "nom": "Circuit du Grand Palier (24)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.3,
+   "altMax": 1155,
+   "terrain": 1,
+   "depart": [
+    43.99575,
+    7.02556
+   ]
+  },
+  {
+   "id": "osm-11059136",
+   "nom": "Circuit du Serse (25)",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 10.4,
+   "altMax": 1005,
+   "depart": [
+    43.91088,
+    7.14176
+   ]
+  },
+  {
+   "id": "osm-21183594",
+   "nom": "Clot Bernard - La Rate",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.6,
+   "altMax": 1463,
+   "depart": [
+    44.00302,
+    6.64231
+   ]
+  },
+  {
+   "id": "osm-21183591",
+   "nom": "Colle Basse (1 446 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.5,
+   "altMax": 1447,
+   "terrain": 1,
+   "depart": [
+    43.86997,
+    6.37241
+   ]
+  },
+  {
+   "id": "osm-21200087",
+   "nom": "Colle de Blieux",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19.2,
+   "altMax": 1202,
+   "terrain": 2,
+   "depart": [
+    43.91421,
+    6.40657
+   ]
+  },
+  {
+   "id": "dest-node-10616211366",
+   "nom": "Colline d'Estelle",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 12.5,
+   "altMax": 1153,
+   "depart": [
+    43.72936,
+    6.38852
+   ]
+  },
+  {
+   "id": "dest-node-10592335686",
+   "nom": "Croix Chauvet depuis Comps-sur-Artuby",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 14.3,
+   "altMax": 1014,
+   "depart": [
+    43.70989,
+    6.50766
+   ]
+  },
+  {
+   "id": "osm-21200091",
+   "nom": "Du Roc au Serre",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.2,
+   "altMax": 888,
+   "terrain": 2,
+   "depart": [
+    43.84776,
+    6.51181
+   ]
+  },
+  {
+   "id": "dest-way-90231496",
+   "nom": "Étang de Colbert depuis La Pourquetière",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 6.7,
+   "altMax": 99,
+   "depart": [
+    43.38865,
+    6.3825
+   ]
+  },
+  {
+   "id": "dest-node-10592357905",
+   "nom": "Fayet",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 7.1,
+   "altMax": 1178,
+   "depart": [
+    43.71942,
+    6.48021
+   ]
+  },
+  {
+   "id": "osm-11082300",
+   "nom": "Grand tour du haut Estéron - Etape 4 (GTHE)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 20.6,
+   "altMax": 1641,
+   "terrain": 2,
+   "depart": [
+    43.80518,
+    6.80447
+   ]
+  },
+  {
+   "id": "osm-13429672",
+   "nom": "Gratadis (jaune)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.9,
+   "altMax": 165,
+   "terrain": 1,
+   "depart": [
+    43.46892,
+    6.87791
+   ]
+  },
+  {
+   "id": "osm-21200104",
+   "nom": "Hameau de Ville",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.7,
+   "altMax": 1335,
+   "terrain": 2,
+   "depart": [
+    43.87889,
+    6.56719
+   ]
+  },
+  {
+   "id": "osm-21219652",
+   "nom": "Hameau du Seuil",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.4,
+   "altMax": 1299,
+   "depart": [
+    44.01589,
+    6.50719
+   ]
+  },
+  {
+   "id": "osm-13495181",
+   "nom": "Île Saint-Honorat (60)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3,
+   "altMax": 6,
+   "depart": [
+    43.50901,
+    7.04519
+   ]
+  },
+  {
+   "id": "osm-13495176",
+   "nom": "Ile Sainte-Marguerite (59)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.6,
+   "altMax": 33,
+   "depart": [
+    43.52111,
+    7.0458
+   ]
+  },
+  {
+   "id": "osm-11118431",
+   "nom": "Le Caïre Gros (37)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.1,
+   "altMax": 2087,
+   "terrain": 3,
+   "depart": [
+    44.0468,
+    7.20702
+   ]
+  },
+  {
+   "id": "osm-21200168",
+   "nom": "Le Champ",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.2,
+   "altMax": 823,
+   "depart": [
+    43.94926,
+    6.80995
+   ]
+  },
+  {
+   "id": "osm-21200134",
+   "nom": "Le Coulomp",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 941,
+   "terrain": 2,
+   "depart": [
+    43.98685,
+    6.69917
+   ]
+  },
+  {
+   "id": "osm-4060097",
+   "nom": "Les Boucles de l'Estéron - Etape 3",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.4,
+   "altMax": 1399,
+   "terrain": 3,
+   "depart": [
+    43.90186,
+    7.11445
+   ]
+  },
+  {
+   "id": "osm-11064564",
+   "nom": "Les hameaux d'Ilonse (34)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.5,
+   "altMax": 1194,
+   "terrain": 1,
+   "depart": [
+    44.03744,
+    7.10023
+   ]
+  },
+  {
+   "id": "osm-21200144",
+   "nom": "Les Quatre Termes, sommet du Teillon (1 893 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.5,
+   "altMax": 1891,
+   "terrain": 2,
+   "depart": [
+    43.83043,
+    6.55807
+   ]
+  },
+  {
+   "id": "osm-21200145",
+   "nom": "Les Selves",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.6,
+   "altMax": 1236,
+   "depart": [
+    44.00825,
+    6.78115
+   ]
+  },
+  {
+   "id": "osm-18472770",
+   "nom": "Lou Camin Nissart",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 44.8,
+   "altMax": 664,
+   "terrain": 1,
+   "depart": [
+    43.70088,
+    7.28014
+   ]
+  },
+  {
+   "id": "osm-11130862",
+   "nom": "Mont Saint-Honorat (11)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.4,
+   "altMax": 2513,
+   "depart": [
+    44.04479,
+    6.78802
+   ]
+  },
+  {
+   "id": "dest-node-13432328740",
+   "nom": "Montagne de Barjaude depuis Les Mas de Mathurine",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 21.9,
+   "altMax": 1174,
+   "depart": [
+    43.64952,
+    6.47078
+   ]
+  },
+  {
+   "id": "dest-node-10592436021",
+   "nom": "Montagne de Beau Soleil",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 18.1,
+   "altMax": 1025,
+   "depart": [
+    43.63872,
+    6.45759
+   ]
+  },
+  {
+   "id": "osm-11060929",
+   "nom": "Montagne de l'Audibergue (04)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.1,
+   "altMax": 1642,
+   "terrain": 1,
+   "depart": [
+    43.75596,
+    6.76282
+   ]
+  },
+  {
+   "id": "osm-21200151",
+   "nom": "Pas de Belon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 25.7,
+   "altMax": 2154,
+   "terrain": 2,
+   "depart": [
+    44.00825,
+    6.78115
+   ]
+  },
+  {
+   "id": "osm-21212211",
+   "nom": "Pied Marcellin",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.9,
+   "altMax": 1222,
+   "depart": [
+    43.98454,
+    6.35492
+   ]
+  },
+  {
+   "id": "osm-6575189",
+   "nom": "Plan des Noves (21)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 787,
+   "terrain": 1,
+   "depart": [
+    43.75418,
+    7.11211
+   ]
+  },
+  {
+   "id": "osm-21200154",
+   "nom": "Plateau de la Palud",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 12.5,
+   "altMax": 1301,
+   "terrain": 2,
+   "depart": [
+    43.90771,
+    6.69136
+   ]
+  },
+  {
+   "id": "osm-6574803",
+   "nom": "Puy de Naouri (29)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.9,
+   "altMax": 1031,
+   "terrain": 2,
+   "depart": [
+    43.7267,
+    7.05816
+   ]
+  },
+  {
+   "id": "osm-13506171",
+   "nom": "Rocher des Monges (41)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.8,
+   "altMax": 289,
+   "terrain": 1,
+   "depart": [
+    43.4982,
+    6.92219
+   ]
+  },
+  {
+   "id": "osm-21200163",
+   "nom": "Sentier découverte de la châtaigne",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.8,
+   "altMax": 1203,
+   "depart": [
+    43.98778,
+    6.69899
+   ]
+  },
+  {
+   "id": "osm-21212208",
+   "nom": "Sentier des Pêcheurs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.7,
+   "altMax": 894,
+   "depart": [
+    43.96825,
+    6.50806
+   ]
+  },
+  {
+   "id": "osm-19808490",
+   "nom": "Sentier du Littoral Itineraires - Les Issambres",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.4,
+   "altMax": 9,
+   "depart": [
+    43.34918,
+    6.71454
+   ]
+  },
+  {
+   "id": "osm-21219655",
+   "nom": "Sommet de Chalvet (1 613 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.5,
+   "altMax": 1611,
+   "terrain": 1,
+   "depart": [
+    43.96812,
+    6.50823
+   ]
+  },
+  {
+   "id": "osm-21200170",
+   "nom": "Sommet de Destourbes (1 547 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.1,
+   "altMax": 1542,
+   "terrain": 1,
+   "depart": [
+    43.84525,
+    6.5165
+   ]
+  },
+  {
+   "id": "osm-21200174",
+   "nom": "Sommet du Puy de Rent (1 996 m)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.9,
+   "altMax": 1994,
+   "terrain": 1,
+   "depart": [
+    44.00408,
+    6.57377
+   ]
+  },
+  {
+   "id": "osm-21196494",
+   "nom": "Tour de Courchons",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 1394,
+   "terrain": 2,
+   "depart": [
+    43.96825,
+    6.50806
+   ]
+  },
+  {
+   "id": "osm-21196446",
+   "nom": "Tour de Touchard",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 4.7,
+   "altMax": 962,
+   "terrain": 1,
+   "depart": [
+    43.86997,
+    6.37241
+   ]
+  },
+  {
+   "id": "osm-21196491",
+   "nom": "Tour des Serres",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 3.7,
+   "altMax": 1010,
+   "depart": [
+    43.9485,
+    6.54458
+   ]
+  },
+  {
+   "id": "osm-21196495",
+   "nom": "Tour du Clap",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.8,
+   "altMax": 1164,
+   "depart": [
+    43.9851,
+    6.40019
+   ]
+  },
+  {
+   "id": "osm-11063287",
+   "nom": "Tour du mont Lion (22)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.7,
+   "altMax": 1049,
+   "terrain": 2,
+   "depart": [
+    43.87382,
+    7.14163
+   ]
+  }
+ ]
+}

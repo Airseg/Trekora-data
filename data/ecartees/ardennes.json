@@ -1,0 +1,193 @@
+{
+ "regles": 1,
+ "total": 14,
+ "randos": [
+  {
+   "id": "osm-20238154",
+   "nom": "Balade de Pont-à-Lesse (DI5)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.7,
+   "altMax": 206,
+   "depart": [
+    50.23835,
+    4.90781
+   ]
+  },
+  {
+   "id": "osm-20147136",
+   "nom": "Chapelle du Flachis",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 8.1,
+   "altMax": 380,
+   "depart": [
+    49.86615,
+    4.90148
+   ]
+  },
+  {
+   "id": "osm-16200728",
+   "nom": "Feschaux 1 (BU05)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.3,
+   "altMax": 256,
+   "depart": [
+    50.15078,
+    4.91045
+   ]
+  },
+  {
+   "id": "osm-14285420",
+   "nom": "GRP 161 Tour du Pays de Bouillon Parcours principal (GRP 161)",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 185.4,
+   "altMax": 448,
+   "terrain": 3,
+   "depart": [
+    49.85946,
+    4.93915
+   ]
+  },
+  {
+   "id": "osm-2301540",
+   "nom": "GRP 577 Trajet Principal (GRP 577)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 196.9,
+   "altMax": 287,
+   "terrain": 2,
+   "depart": [
+    50.25903,
+    5.11346
+   ]
+  },
+  {
+   "id": "osm-20781738",
+   "nom": "GRP162 Tour du Parc naturel de Gaume (GRP 162)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 147.3,
+   "altMax": 433,
+   "terrain": 1,
+   "depart": [
+    49.71246,
+    5.55087
+   ]
+  },
+  {
+   "id": "osm-4050763",
+   "nom": "La Voie des Pierres Qui Parlent",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.9,
+   "altMax": 342,
+   "depart": [
+    49.81446,
+    5.27821
+   ]
+  },
+  {
+   "id": "osm-18607127",
+   "nom": "Le Colébi (DI16)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.5,
+   "altMax": 205,
+   "depart": [
+    50.20405,
+    4.86822
+   ]
+  },
+  {
+   "id": "osm-20711015",
+   "nom": "Le Marais de le Breuvanne",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 380,
+   "depart": [
+    49.67254,
+    5.44623
+   ]
+  },
+  {
+   "id": "osm-8273736",
+   "nom": "Le Tombeau du Chevalier (FV13)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 6.9,
+   "altMax": 435,
+   "depart": [
+    49.75287,
+    5.22086
+   ]
+  },
+  {
+   "id": "osm-6925688",
+   "nom": "Les Charmes",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6.1,
+   "altMax": 245,
+   "depart": [
+    50.06798,
+    4.63045
+   ]
+  },
+  {
+   "id": "osm-8500350",
+   "nom": "Promenade de Freyr (DI4)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.1,
+   "altMax": 204,
+   "depart": [
+    50.23835,
+    4.90781
+   ]
+  },
+  {
+   "id": "osm-6987841",
+   "nom": "Sentier du Bois Talot",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 7.8,
+   "altMax": 310,
+   "depart": [
+    49.7514,
+    4.96211
+   ]
+  },
+  {
+   "id": "osm-3016602",
+   "nom": "TransArdennaise (TA)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 131.1,
+   "altMax": 423,
+   "terrain": 1,
+   "depart": [
+    50.03556,
+    5.55058
+   ]
+  }
+ ]
+}

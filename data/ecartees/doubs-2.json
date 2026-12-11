@@ -1,0 +1,280 @@
+{
+ "regles": 1,
+ "total": 20,
+ "randos": [
+  {
+   "id": "dest-node-2872176228",
+   "nom": "Belvédère de la roche du Mont depuis Champ de Foire",
+   "raisons": [
+    "via ferrata ou escalade"
+   ],
+   "km": 2.3,
+   "altMax": 462,
+   "terrain": 1,
+   "depart": [
+    47.10341,
+    6.15118
+   ]
+  },
+  {
+   "id": "dest-node-5617837355",
+   "nom": "Cascade de la Baume Bourla depuis A la Ville Haute",
+   "raisons": [
+    "terrain T6"
+   ],
+   "km": 9.6,
+   "altMax": 439,
+   "terrain": 6,
+   "depart": [
+    47.10055,
+    6.15631
+   ]
+  },
+  {
+   "id": "osm-10177639",
+   "nom": "Ceinture de Besançon (CB)",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 54.1,
+   "altMax": 600,
+   "terrain": 2,
+   "depart": [
+    47.27459,
+    6.00251
+   ]
+  },
+  {
+   "id": "osm-533668",
+   "nom": "Circuit des Pelouses",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.1,
+   "altMax": 390,
+   "terrain": 1,
+   "depart": [
+    47.39164,
+    5.84596
+   ]
+  },
+  {
+   "id": "osm-9971298",
+   "nom": "Circuit du Chat Perché",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.2,
+   "altMax": 227,
+   "terrain": 1,
+   "depart": [
+    47.09442,
+    5.49261
+   ]
+  },
+  {
+   "id": "osm-1665353",
+   "nom": "Circuit du Mont Roland",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 8.2,
+   "altMax": 345,
+   "terrain": 1,
+   "depart": [
+    47.13013,
+    5.47748
+   ]
+  },
+  {
+   "id": "osm-9417164",
+   "nom": "Entre Loue et Lison au Pays de Courbet",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 105.6,
+   "altMax": 908,
+   "terrain": 2,
+   "depart": [
+    47.10185,
+    6.13353
+   ]
+  },
+  {
+   "id": "osm-5392885",
+   "nom": "Four tuilier",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 278,
+   "depart": [
+    46.9763,
+    5.76811
+   ]
+  },
+  {
+   "id": "osm-6878170",
+   "nom": "La Bresse Comtoise",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 105.7,
+   "altMax": 426,
+   "depart": [
+    46.79557,
+    5.60892
+   ]
+  },
+  {
+   "id": "osm-4816215",
+   "nom": "La Fontaine des Acacias",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 5.7,
+   "altMax": 382,
+   "depart": [
+    47.29698,
+    6.0648
+   ]
+  },
+  {
+   "id": "osm-13374518",
+   "nom": "La Grange Millet (19)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.6,
+   "altMax": 638,
+   "terrain": 1,
+   "depart": [
+    47.07991,
+    6.1866
+   ]
+  },
+  {
+   "id": "osm-13380154",
+   "nom": "Le Rochanon",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.8,
+   "altMax": 909,
+   "depart": [
+    46.99303,
+    6.13643
+   ]
+  },
+  {
+   "id": "osm-13379208",
+   "nom": "Le Saut de la Bonneille (30)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 17,
+   "altMax": 600,
+   "terrain": 3,
+   "depart": [
+    47.0705,
+    6.12799
+   ]
+  },
+  {
+   "id": "osm-13381848",
+   "nom": "Le Saut du Chevalier (28)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.3,
+   "altMax": 545,
+   "terrain": 2,
+   "depart": [
+    47.11125,
+    6.14111
+   ]
+  },
+  {
+   "id": "osm-9849447",
+   "nom": "Mont Dommage",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 11.3,
+   "altMax": 564,
+   "depart": [
+    47.34041,
+    6.33757
+   ]
+  },
+  {
+   "id": "osm-13380114",
+   "nom": "Parcours de la Cuderie",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 9.3,
+   "altMax": 641,
+   "terrain": 1,
+   "depart": [
+    47.03618,
+    6.12381
+   ]
+  },
+  {
+   "id": "osm-13382624",
+   "nom": "Puits de la Brême (27)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.8,
+   "altMax": 510,
+   "terrain": 3,
+   "depart": [
+    47.11313,
+    6.14222
+   ]
+  },
+  {
+   "id": "osm-11565615",
+   "nom": "Sentier découverte de Larnod",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 10.3,
+   "altMax": 484,
+   "depart": [
+    47.17606,
+    5.97213
+   ]
+  },
+  {
+   "id": "osm-11565627",
+   "nom": "Sentier du Bois de la Fougère",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.9,
+   "altMax": 487,
+   "depart": [
+    47.19708,
+    6.16027
+   ]
+  },
+  {
+   "id": "osm-11565619",
+   "nom": "Sentier du Fort et des Batteries",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 16.2,
+   "altMax": 606,
+   "terrain": 2,
+   "depart": [
+    47.24817,
+    6.08746
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "regles": 1,
+ "total": 13,
+ "randos": [
+  {
+   "id": "osm-6151191",
+   "nom": "Béhuard : flânerie autour de l'île",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 11.1,
+   "altMax": 20,
+   "terrain": 1,
+   "depart": [
+    47.37915,
+    -0.6426
+   ]
+  },
+  {
+   "id": "osm-15095820",
+   "nom": "Boucle des Puys",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 57.7,
+   "altMax": 285,
+   "depart": [
+    46.78213,
+    -0.83819
+   ]
+  },
+  {
+   "id": "osm-5230855",
+   "nom": "Circuit d’interprétation « La Butte de Rancan » (Cdi 10b)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 5.8,
+   "altMax": 82,
+   "depart": [
+    47.53147,
+    -0.11982
+   ]
+  },
+  {
+   "id": "osm-944459",
+   "nom": "Circuit de Randonnée Pédestre PDIPR 'Entre Vigne et Forêt'",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 12.5,
+   "altMax": 99,
+   "depart": [
+    47.3254,
+    -0.34767
+   ]
+  },
+  {
+   "id": "osm-6333284",
+   "nom": "Entre plaine et sous-bois",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 17.7,
+   "altMax": 93,
+   "depart": [
+    47.3399,
+    -0.35305
+   ]
+  },
+  {
+   "id": "osm-15988839",
+   "nom": "Étang de Péronne",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 2.3,
+   "altMax": 159,
+   "depart": [
+    47.07656,
+    -0.70308
+   ]
+  },
+  {
+   "id": "osm-19543478",
+   "nom": "Le Bourg - Bleure Rambault - Charrefait (5)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.1,
+   "altMax": 185,
+   "depart": [
+    46.86861,
+    -0.79507
+   ]
+  },
+  {
+   "id": "osm-6333214",
+   "nom": "Le chemin des vieilles pierres (25)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 15.9,
+   "altMax": 90,
+   "depart": [
+    47.35936,
+    -0.2755
+   ]
+  },
+  {
+   "id": "osm-6438243",
+   "nom": "Le sentier de la forêt (9)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 14.8,
+   "altMax": 96,
+   "depart": [
+    47.10367,
+    -0.31981
+   ]
+  },
+  {
+   "id": "osm-6440875",
+   "nom": "Le sentier des bois de la Gaubertière (12)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.2,
+   "altMax": 212,
+   "depart": [
+    47.07986,
+    -0.54519
+   ]
+  },
+  {
+   "id": "osm-6762350",
+   "nom": "Les Coteaux du Layon et de la Loire",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 57.8,
+   "altMax": 97,
+   "terrain": 1,
+   "depart": [
+    47.31938,
+    -0.19913
+   ]
+  },
+  {
+   "id": "osm-1777301",
+   "nom": "Parcours découverte « Les pas bleus »",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 2.3,
+   "altMax": 64,
+   "depart": [
+    47.54127,
+    -0.10165
+   ]
+  },
+  {
+   "id": "osm-20671941",
+   "nom": "Sentier de la Chevêche",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 1.7,
+   "altMax": 87,
+   "depart": [
+    47.54493,
+    -0.67453
+   ]
+  }
+ ]
+}

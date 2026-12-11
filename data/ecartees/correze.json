@@ -1,0 +1,165 @@
+{
+ "regles": 1,
+ "total": 12,
+ "randos": [
+  {
+   "id": "osm-16184127",
+   "nom": "Autour des ruines de Taillefer",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.4,
+   "altMax": 334,
+   "depart": [
+    44.88763,
+    1.74395
+   ]
+  },
+  {
+   "id": "osm-18612027",
+   "nom": "Boucle de Chourgnac d'ans",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.9,
+   "altMax": 256,
+   "depart": [
+    45.24996,
+    1.04343
+   ]
+  },
+  {
+   "id": "osm-11986509",
+   "nom": "Boucle des Moulins",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 8.5,
+   "altMax": 314,
+   "depart": [
+    44.93897,
+    1.38478
+   ]
+  },
+  {
+   "id": "osm-16183483",
+   "nom": "Circuit du Moulin du Saut",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 4.5,
+   "altMax": 276,
+   "terrain": 3,
+   "depart": [
+    44.79799,
+    1.65919
+   ]
+  },
+  {
+   "id": "osm-17177832",
+   "nom": "Circuit Notre-Dame des Neiges (violet)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.6,
+   "altMax": 338,
+   "depart": [
+    45.01325,
+    1.5762
+   ]
+  },
+  {
+   "id": "osm-9916198",
+   "nom": "Gouffre et résurgence du Limon - Grottes de Lacave",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.1,
+   "altMax": 302,
+   "depart": [
+    44.8621,
+    1.56446
+   ]
+  },
+  {
+   "id": "osm-16199230",
+   "nom": "Histoire d'eau au pays des pierres",
+   "raisons": [
+    "chemin privé",
+    "tracé incomplet"
+   ],
+   "km": 14.2,
+   "altMax": 329,
+   "depart": [
+    44.95421,
+    1.59488
+   ]
+  },
+  {
+   "id": "dest-way-113614748",
+   "nom": "Plan d'eau du Tumulus depuis Le Segala",
+   "raisons": [
+    "terrain militaire"
+   ],
+   "km": 4.2,
+   "altMax": 312,
+   "depart": [
+    44.78242,
+    1.74538
+   ]
+  },
+  {
+   "id": "osm-12110709",
+   "nom": "Saint-Céré - Autoire (C8)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 19.6,
+   "altMax": 384,
+   "depart": [
+    44.84631,
+    1.87598
+   ]
+  },
+  {
+   "id": "osm-5488359",
+   "nom": "Sentier du Manoir d'Eyrignac",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 20.9,
+   "altMax": 285,
+   "depart": [
+    44.93558,
+    1.30062
+   ]
+  },
+  {
+   "id": "osm-16216610",
+   "nom": "Sur les terres des Barons de Castelnau",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8,
+   "altMax": 262,
+   "terrain": 1,
+   "depart": [
+    44.89938,
+    1.8387
+   ]
+  },
+  {
+   "id": "osm-15764582",
+   "nom": "Tour du Midi Corrézien",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 115.4,
+   "altMax": 518,
+   "depart": [
+    45.05366,
+    1.67329
+   ]
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "regles": 1,
+ "total": 16,
+ "randos": [
+  {
+   "id": "osm-21262034",
+   "nom": "Boucle de Citou (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 16.7,
+   "altMax": 632,
+   "depart": [
+    43.3778,
+    2.54047
+   ]
+  },
+  {
+   "id": "osm-4270572",
+   "nom": "boucle des cuestas (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 18.9,
+   "altMax": 307,
+   "depart": [
+    43.39497,
+    1.84214
+   ]
+  },
+  {
+   "id": "osm-13196849",
+   "nom": "Boucle du lac de la Raviège",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 46.1,
+   "altMax": 942,
+   "depart": [
+    43.59772,
+    2.68939
+   ]
+  },
+  {
+   "id": "osm-12860834",
+   "nom": "Cité de Minerve (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9,
+   "altMax": 352,
+   "depart": [
+    43.3693,
+    2.73923
+   ]
+  },
+  {
+   "id": "osm-14139155",
+   "nom": "La balade Montéliote (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 14.3,
+   "altMax": 873,
+   "depart": [
+    43.60569,
+    2.59908
+   ]
+  },
+  {
+   "id": "osm-5424901",
+   "nom": "La boucle du Bois Grand",
+   "raisons": [
+    "chemin privé",
+    "départ isolé"
+   ],
+   "km": 7.2,
+   "altMax": 541,
+   "terrain": 1,
+   "depart": [
+    43.44693,
+    2.08836
+   ]
+  },
+  {
+   "id": "osm-13269290",
+   "nom": "Le sentier de la croix de Montalric (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.8,
+   "altMax": 806,
+   "depart": [
+    43.43043,
+    2.16548
+   ]
+  },
+  {
+   "id": "osm-13269344",
+   "nom": "Le sentier du bassin du Lampy (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 15.9,
+   "altMax": 744,
+   "depart": [
+    43.42551,
+    2.17103
+   ]
+  },
+  {
+   "id": "osm-4514395",
+   "nom": "Les Hauts de Ferrals (PR)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15.4,
+   "altMax": 895,
+   "depart": [
+    43.44271,
+    2.63401
+   ]
+  },
+  {
+   "id": "osm-4247135",
+   "nom": "Les Villages Perchés (peyremaux-albine)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13,
+   "altMax": 994,
+   "depart": [
+    43.42283,
+    2.52912
+   ]
+  },
+  {
+   "id": "osm-13239015",
+   "nom": "PR",
+   "raisons": [
+    "tracé incomplet",
+    "départ isolé"
+   ],
+   "km": 12,
+   "altMax": 644,
+   "depart": [
+    43.48659,
+    2.22272
+   ]
+  },
+  {
+   "id": "osm-13269376",
+   "nom": "sentier de la prise d'Alzeau (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 22.3,
+   "altMax": 858,
+   "depart": [
+    43.39622,
+    2.22651
+   ]
+  },
+  {
+   "id": "osm-19434245",
+   "nom": "Sentier du Marbre - Boucle de Villeneuve (PR)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.2,
+   "altMax": 555,
+   "depart": [
+    43.31535,
+    2.46395
+   ]
+  },
+  {
+   "id": "osm-21210728",
+   "nom": "Sur la Trace des Anciens Chemins (PR)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 8.3,
+   "altMax": 492,
+   "depart": [
+    43.34226,
+    2.25125
+   ]
+  },
+  {
+   "id": "osm-13234349",
+   "nom": "Tour de Pays des Hautes-Terres d'Oc",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 187.5,
+   "altMax": 1239,
+   "terrain": 1,
+   "depart": [
+    43.66386,
+    2.29104
+   ]
+  },
+  {
+   "id": "osm-7423402",
+   "nom": "Tours dans le Pays Haut Languedoc et Vignobles (GRP HLV)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 46.7,
+   "altMax": 1075,
+   "terrain": 3,
+   "depart": [
+    43.48063,
+    2.7539
+   ]
+  }
+ ]
+}

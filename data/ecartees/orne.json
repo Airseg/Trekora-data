@@ -1,0 +1,231 @@
+{
+ "regles": 1,
+ "total": 17,
+ "randos": [
+  {
+   "id": "osm-3807708",
+   "nom": "Aux portes d'Alençon - Rochers du Vignage",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 13.1,
+   "altMax": 410,
+   "depart": [
+    48.50687,
+    0.01061
+   ]
+  },
+  {
+   "id": "osm-2467763",
+   "nom": "Bagnoles-de-l'Orne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.5,
+   "altMax": 218,
+   "terrain": 1,
+   "depart": [
+    48.55695,
+    -0.41217
+   ]
+  },
+  {
+   "id": "osm-7527568",
+   "nom": "Berjou, de haut en bas (10)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16,
+   "altMax": 238,
+   "depart": [
+    48.85105,
+    -0.51765
+   ]
+  },
+  {
+   "id": "osm-6505746",
+   "nom": "Circuit de La Prisonnière (49)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11,
+   "altMax": 267,
+   "depart": [
+    48.3482,
+    -0.1776
+   ]
+  },
+  {
+   "id": "osm-6406474",
+   "nom": "Circuit de La Prisonnière (49A)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 15,
+   "altMax": 267,
+   "depart": [
+    48.3482,
+    -0.1776
+   ]
+  },
+  {
+   "id": "osm-3078104",
+   "nom": "Circuit des Orchidées (5)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 11.2,
+   "altMax": 153,
+   "depart": [
+    48.93117,
+    -0.13658
+   ]
+  },
+  {
+   "id": "osm-18307155",
+   "nom": "Le Hêtre de la Vierge (B4)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.5,
+   "altMax": 218,
+   "terrain": 1,
+   "depart": [
+    48.55744,
+    -0.41188
+   ]
+  },
+  {
+   "id": "osm-8437667",
+   "nom": "Le Moulin du Boeuf (8bis)",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 6,
+   "altMax": 233,
+   "depart": [
+    48.90151,
+    -0.60635
+   ]
+  },
+  {
+   "id": "osm-3697075",
+   "nom": "Les Arbres remarquables de Bagnoles-de-l'Orne",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.7,
+   "altMax": 218,
+   "terrain": 1,
+   "depart": [
+    48.55695,
+    -0.41217
+   ]
+  },
+  {
+   "id": "osm-7539093",
+   "nom": "Les Tisserands (15)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 13.2,
+   "altMax": 244,
+   "depart": [
+    48.79856,
+    -0.53663
+   ]
+  },
+  {
+   "id": "osm-14868222",
+   "nom": "Parcours d’interprétation de l’étang de la Lande-Forêt",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 1.5,
+   "altMax": 256,
+   "depart": [
+    48.62819,
+    -0.31885
+   ]
+  },
+  {
+   "id": "osm-5503532",
+   "nom": "Petite Boucle de Villepail (54B)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.7,
+   "altMax": 357,
+   "depart": [
+    48.3943,
+    -0.26693
+   ]
+  },
+  {
+   "id": "osm-5503442",
+   "nom": "Sentier de Bellevue (55)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.7,
+   "altMax": 357,
+   "depart": [
+    48.37786,
+    -0.27915
+   ]
+  },
+  {
+   "id": "osm-5503526",
+   "nom": "Sentier de Chapelle du Bon Secours (54)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.1,
+   "altMax": 357,
+   "depart": [
+    48.3962,
+    -0.26732
+   ]
+  },
+  {
+   "id": "osm-6226725",
+   "nom": "Sentier de Courtemiche (47)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 7.2,
+   "altMax": 326,
+   "depart": [
+    48.43782,
+    -0.09575
+   ]
+  },
+  {
+   "id": "osm-1790016",
+   "nom": "Tour de la Suisse Normande (TSN)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 111.1,
+   "altMax": 266,
+   "terrain": 1,
+   "depart": [
+    48.98282,
+    -0.4782
+   ]
+  },
+  {
+   "id": "osm-14379733",
+   "nom": "Tour du Mont des Avaloirs",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 102.1,
+   "altMax": 415,
+   "depart": [
+    48.37936,
+    -0.05278
+   ]
+  }
+ ]
+}

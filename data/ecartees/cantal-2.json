@@ -1,0 +1,87 @@
+{
+ "regles": 1,
+ "total": 6,
+ "randos": [
+  {
+   "id": "osm-16200537",
+   "nom": "Circuit de la vallée heureuse",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.6,
+   "altMax": 487,
+   "depart": [
+    44.79933,
+    1.98946
+   ]
+  },
+  {
+   "id": "osm-12889611",
+   "nom": "De Spontour à Argentat",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 70,
+   "altMax": 582,
+   "terrain": 1,
+   "depart": [
+    45.22258,
+    2.17763
+   ]
+  },
+  {
+   "id": "osm-21294626",
+   "nom": "Le Puy Mary - version 20km",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 20.7,
+   "altMax": 1783,
+   "terrain": 3,
+   "depart": [
+    45.07816,
+    2.65399
+   ]
+  },
+  {
+   "id": "osm-2856158",
+   "nom": "Lo Camin d'Olt (CO)",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 85.5,
+   "altMax": 697,
+   "terrain": 2,
+   "depart": [
+    44.64286,
+    2.43733
+   ]
+  },
+  {
+   "id": "osm-12110709",
+   "nom": "Saint-Céré - Autoire (C8)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 19.6,
+   "altMax": 384,
+   "depart": [
+    44.84631,
+    1.87598
+   ]
+  },
+  {
+   "id": "osm-7821533",
+   "nom": "Sur la route des transhumances étape 3",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.3,
+   "altMax": 1099,
+   "depart": [
+    45.1019,
+    2.58658
+   ]
+  }
+ ]
+}

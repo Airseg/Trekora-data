@@ -1,0 +1,113 @@
+{
+ "regles": 1,
+ "total": 8,
+ "randos": [
+  {
+   "id": "osm-20737340",
+   "nom": "Béthune - Terril du Téléphérique",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 42.9,
+   "altMax": 43,
+   "terrain": 1,
+   "depart": [
+    50.52703,
+    2.6497
+   ]
+  },
+  {
+   "id": "osm-19471038",
+   "nom": "Boucle 4 - Le Douaisis à pas de Géants",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 54.7,
+   "altMax": 72,
+   "terrain": 1,
+   "depart": [
+    50.39709,
+    3.07875
+   ]
+  },
+  {
+   "id": "osm-17569295",
+   "nom": "Circuit du Coucou",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.1,
+   "altMax": 40,
+   "terrain": 1,
+   "depart": [
+    50.44199,
+    3.51941
+   ]
+  },
+  {
+   "id": "osm-3357538",
+   "nom": "Galgebossen",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 6.2,
+   "altMax": 25,
+   "depart": [
+    50.87543,
+    2.79151
+   ]
+  },
+  {
+   "id": "osm-4225213",
+   "nom": "Kortewagenpad Lauwe",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 13.2,
+   "altMax": 45,
+   "depart": [
+    50.7946,
+    3.18592
+   ]
+  },
+  {
+   "id": "osm-9917053",
+   "nom": "Le sentier de l'Amour",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 5.5,
+   "altMax": 39,
+   "depart": [
+    50.68306,
+    3.56161
+   ]
+  },
+  {
+   "id": "osm-5543597",
+   "nom": "Streek-GR Heuvelland",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 64.6,
+   "altMax": 133,
+   "depart": [
+    50.79866,
+    2.72325
+   ]
+  },
+  {
+   "id": "osm-12267617",
+   "nom": "Vierkavenbos",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 14.8,
+   "altMax": 54,
+   "depart": [
+    50.89824,
+    3.05969
+   ]
+  }
+ ]
+}

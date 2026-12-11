@@ -1,0 +1,151 @@
+{
+ "regles": 1,
+ "total": 11,
+ "randos": [
+  {
+   "id": "osm-11799941",
+   "nom": "Boucle de Bouillac",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 9.7,
+   "altMax": 233,
+   "depart": [
+    44.77605,
+    0.94218
+   ]
+  },
+  {
+   "id": "osm-11227743",
+   "nom": "Boucle de Couture",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 19,
+   "altMax": 135,
+   "depart": [
+    44.77381,
+    0.29995
+   ]
+  },
+  {
+   "id": "osm-16214098",
+   "nom": "Boucle de Hache",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 10.5,
+   "altMax": 206,
+   "depart": [
+    45.28002,
+    0.92263
+   ]
+  },
+  {
+   "id": "osm-20587946",
+   "nom": "Boucle de la Forêt",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 17.5,
+   "altMax": 238,
+   "depart": [
+    44.72396,
+    0.93148
+   ]
+  },
+  {
+   "id": "osm-11972449",
+   "nom": "Boucle de Prapelou",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 9.7,
+   "altMax": 191,
+   "depart": [
+    45.1632,
+    0.39607
+   ]
+  },
+  {
+   "id": "osm-13277077",
+   "nom": "Boucle de Siorac",
+   "raisons": [
+    "départ isolé"
+   ],
+   "km": 12.7,
+   "altMax": 187,
+   "depart": [
+    45.18876,
+    0.32473
+   ]
+  },
+  {
+   "id": "osm-10087962",
+   "nom": "Boucle de Thénac",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 16.6,
+   "altMax": 182,
+   "depart": [
+    44.75019,
+    0.34138
+   ]
+  },
+  {
+   "id": "osm-18568418",
+   "nom": "Boucle des Sangliers",
+   "raisons": [
+    "tracé incomplet"
+   ],
+   "km": 7.2,
+   "altMax": 232,
+   "depart": [
+    45.11334,
+    0.92881
+   ]
+  },
+  {
+   "id": "osm-11142307",
+   "nom": "Boucle du Grand Étang",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.4,
+   "altMax": 111,
+   "terrain": 1,
+   "depart": [
+    45.16035,
+    0.27918
+   ]
+  },
+  {
+   "id": "osm-11142306",
+   "nom": "Boucle du Grand Étang (variante longue)",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 4.8,
+   "altMax": 111,
+   "terrain": 1,
+   "depart": [
+    45.16035,
+    0.27918
+   ]
+  },
+  {
+   "id": "osm-12601432",
+   "nom": "Liaison Beaupouyet - Forêt du Vignoble",
+   "raisons": [
+    "chemin privé"
+   ],
+   "km": 3.4,
+   "altMax": 99,
+   "depart": [
+    45.00859,
+    0.29537
+   ]
+  }
+ ]
+}

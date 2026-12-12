@@ -80,7 +80,7 @@ jobs:
           git add scripts/modele-refus.json rapport
           git commit -q -m "Tri des photos : modèle appris sur les refus de Romane"
           for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 15; done
-      - name: Apprentissage : passage suivant
+      - name: "Apprentissage, passage suivant"
         if: inputs.apprendre == '1' && steps.appr.outputs.incomplet == 'oui'
         env:
           GH_TOKEN: ${{ github.token }}

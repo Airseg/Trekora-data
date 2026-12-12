@@ -11,7 +11,8 @@ const zones = process.argv[2] === 'toutes'
   ? readdirSync(dossier).filter((f) => /^randos-.+\.json$/.test(f)).map((f) => f.slice(7, -5))
   : [process.argv[2]];
 const titre = (ph) => String(ph.page ?? ph.url).split('File:').pop();
-const mauvaise = (ph) => refusee(ph.url) || refusee(titre(ph)) || photoDouteuse(titre(ph), ph.auteur) || pasUnPaysage(titre(ph));
+const LICENCE_OK = /^(CC[ -]BY(?![ -]?(NC|ND))|CC0|Public domain|PD|etalab|No restrictions|FAL|Attribution|Copyrighted free use)/i;
+const mauvaise = (ph) => (ph.licence && !LICENCE_OK.test(ph.licence)) || refusee(ph.url) || refusee(titre(ph)) || photoDouteuse(titre(ph), ph.auteur) || pasUnPaysage(titre(ph));
 
 for (const zone of zones) {
   const fichier = `${dossier}/randos-${zone}.json`;

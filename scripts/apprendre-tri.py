@@ -4,7 +4,9 @@
 # Écrit aussi rapport/apprentissage.md et des planches de vignettes (rapport/*.jpg) pour vérifier à l'œil.
 # Usage : python scripts/apprendre-tri.py   (variables : NEGATIFS=5000, RAPPEL=0.9)
 import glob
+import io
 import json
+import pickle
 import os
 import random
 import sys
@@ -23,6 +25,10 @@ NEG = int(os.environ.get("NEGATIFS", "5000"))
 RAPPEL = float(os.environ.get("RAPPEL", "0.9"))
 TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 random.seed(11)
+FIN = time.time() + float(os.environ.get("APPRENDRE_MAX_MIN", "300")) * 60
+CACHE_F = os.environ.get("FEATS", "/tmp/feats/feats.pkl")  # reprise : les photos déjà analysées ne sont pas refaites
+feats = pickle.load(open(CACHE_F, "rb")) if os.path.exists(CACHE_F) else {}
+print(f"{len(feats)} photos déjà analysées (reprise)")
 
 refus = json.load(open(f"{DOSSIER}/photos-refusees.json", encoding="utf-8"))["photos"]
 autres = {}
@@ -43,26 +49,42 @@ vm = vignettes_mapillary(ids, TOKEN) if (ids and TOKEN) else {}
 items = [((vm.get(u[4:]) if u.startswith("mly:") else u), y, u) for u, y in items]
 items = [x for x in items if x[0]]
 
-juge = Juge()
-X, Y, M, U, IM = [], [], [], [], []
-debut = time.time()
-with ThreadPoolExecutor(8) as pool:
-    for i in range(0, len(items), 32):
-        lot = items[i : i + 32]
-        images = list(pool.map(lambda x: charger(x[0]), lot))
-        ok = [(x, im) for x, im in zip(lot, images) if im is not None]
-        if not ok:
-            continue
-        for (x, im), m in zip(ok, juge.mesurer([im for _, im in ok])):
-            X.append(variables(m))
-            Y.append(x[1])
-            M.append({c: m[c] for c in "mqbnc"})
-            U.append(x[2])
-            im.thumbnail((200, 200))
-            IM.append(im)
-        if (i // 32) % 10 == 0:
-            print(f"  {min(i + 32, len(items))}/{len(items)} ({int(time.time() - debut)} s)")
-X, Y = np.stack(X), np.array(Y)
+reste = [x for x in items if x[2] not in feats]
+incomplet = False
+if reste:
+    juge = Juge()
+    debut = time.time()
+    os.makedirs(os.path.dirname(CACHE_F), exist_ok=True)
+    with ThreadPoolExecutor(12) as pool:
+        for i in range(0, len(reste), 32):
+            if time.time() > FIN:
+                incomplet = True
+                print(f"Temps écoulé : {len(reste) - i} photos restent pour le passage suivant")
+                break
+            lot = reste[i : i + 32]
+            images = list(pool.map(lambda x: charger(x[0]), lot))
+            ok = [(x, im) for x, im in zip(lot, images) if im is not None]
+            if not ok:
+                continue
+            for (x, im), m in zip(ok, juge.mesurer([im for _, im in ok])):
+                im.thumbnail((200, 200))
+                tampon = io.BytesIO()
+                im.save(tampon, "JPEG", quality=70)
+                feats[x[2]] = {"x": variables(m), "y": x[1], "m": {c: m[c] for c in "mqbnc"}, "im": tampon.getvalue()}
+            if (i // 32) % 10 == 0:
+                print(f"  {i + 32}/{len(reste)} ({int(time.time() - debut)} s)")
+                pickle.dump(feats, open(CACHE_F, "wb"))
+    pickle.dump(feats, open(CACHE_F, "wb"))
+if incomplet:
+    if os.environ.get("GITHUB_OUTPUT"):
+        open(os.environ["GITHUB_OUTPUT"], "a").write("incomplet=oui\n")
+    sys.exit(0)
+cles = [x[2] for x in items if x[2] in feats]
+X = np.stack([feats[k]["x"] for k in cles])
+Y = np.array([feats[k]["y"] for k in cles])
+M = [feats[k]["m"] for k in cles]
+U = cles
+IM = [Image.open(io.BytesIO(feats[k]["im"])).convert("RGB") for k in cles]
 print(f"Analysées : {int(Y.sum())} refus, {int((1 - Y).sum())} autres")
 
 from sklearn.linear_model import LogisticRegression  # noqa: E402

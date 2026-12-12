@@ -58,18 +58,33 @@ jobs:
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "transformers<5" pillow requests numpy scikit-learn
+      - name: Reprise de l'apprentissage
+        if: inputs.apprendre == '1'
+        uses: actions/cache@v4
+        with:
+          path: /tmp/feats
+          key: apprentissage-v1-${{ github.run_id }}
+          restore-keys: apprentissage-v1-
       - name: Apprendre sur les photos refusées
         if: inputs.apprendre == '1'
+        id: appr
         env:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
           NEGATIFS: '2500'
+          APPRENDRE_MAX_MIN: '240'
         run: |
           python -u scripts/apprendre-tri.py
+          [ -f scripts/modele-refus.json ] && [ rapport/apprentissage.md -nt /tmp/feats/feats.pkl ] || exit 0
           git config user.name "Airseg"
           git config user.email "98907123+Airseg@users.noreply.github.com"
           git add scripts/modele-refus.json rapport
           git commit -q -m "Tri des photos : modèle appris sur les refus de Romane"
           for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 15; done
+      - name: Apprentissage : passage suivant
+        if: inputs.apprendre == '1' && steps.appr.outputs.incomplet == 'oui'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run tri.yml --ref "${{ github.ref_name }}" -f zone="toutes" -f apprendre="1"
       - name: Analyser les photos
         if: inputs.apprendre != '1'
         env:

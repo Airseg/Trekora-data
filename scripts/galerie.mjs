@@ -16,9 +16,12 @@ const UA = 'Trekora-data/1.0 (https://github.com/Airseg/Trekora-data; open data 
 // 14 candidates : le tri par analyse d'image (tri-images.py) en écarte une partie et garde les 10 meilleures
 const MAX = Number(process.env.GALERIE_MAX ?? 16);
 const FIN = Date.now() + Number(process.env.GALERIE_MAX_MIN ?? 50) * 60000;
-const VERSION_GALERIE = 7; // 7 : jusqu'à 2,5 km du chemin si la photo montre ce qu'on y voit (Romane, 11 déc.)
+const VERSION_GALERIE = 8; // 7 : jusqu'à 2,5 km du chemin si la photo montre ce qu'on y voit (Romane, 11 déc.)
 const _v6 = 6; // 6 (11 déc.) : 500 m max, Panoramax, photo principale vérifiée sur le tracé
 const DIST_COMMONS = 2.5; // km entre la photo et le chemin : une vue sur la destination peut être prise un peu à côté
+// Seules licences réutilisables dans une app payante (avec mention de l'auteur) ; pas de GFDL ni de licences restreintes.
+const LICENCE_OK = /^(CC[ -]BY(?![ -]?(NC|ND))|CC0|Public domain|PD|etalab|No restrictions|FAL|Attribution|Copyrighted free use)/i;
+const DIST_ENV = 8; // km : photos « Environs » quand il n'y a rien de plus près
 const MOTS_VIDES = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'depuis', 'et', 'au', 'aux', 'par', 'en', 'sur', 'boucle', 'tour', 'sentier', 'circuit', 'parking']);
 const DIST_PANORAMAX = 0.03; // km : prise sur le sentier même
 const PANORAMAX = 'https://api.panoramax.xyz/api/search'; // à augmenter quand les règles de choix changent : les galeries sont refaites
@@ -105,8 +108,9 @@ for (const [i, r] of randos.entries()) {
 
   // Garde les vraies photos de paysage/sentier proches du tracé.
   const cands = [];
-  for (const pg of vus.values()) {
+  const construire = (pages, maxDist, env) => { for (const pg of pages) {
     const ii = pg.imageinfo?.[0];
+    if (!LICENCE_OK.test(ii?.extmetadata?.LicenseShortName?.value ?? '')) continue; // réutilisable commercialement, avec mention de l'auteur
     const c = pg.coordinates?.[0];
     if (!ii || !c || ii.mime !== 'image/jpeg' || MAUVAIS.test(pg.title) || photoDouteuse(pg.title, texte(ii.extmetadata?.Artist?.value), pg.categories)) continue;
     if (Math.max(ii.width, ii.height) < 1000) continue;
@@ -124,12 +128,14 @@ for (const [i, r] of randos.entries()) {
       const d = km([c.lat, c.lon], trace[j]);
       if (d < best) { best = d; bi = j; }
     }
-    if (best > DIST_COMMONS) continue; // vue depuis le chemin, pas à des kilomètres
+    if (best > maxDist) continue; // vue depuis le chemin, pas à des kilomètres
+    if (cands.some((x) => x.photo.url === url)) continue;
     const titre = sansAccent(pg.title);
     const meta = ii.extmetadata ?? {};
     // Le nom de la destination dans le titre (« Lac de la Veche ») : la photo montre bien ce qu'on va voir
     const nomOk = mots(r.nom.split(' depuis ')[0]).filter((m) => titre.includes(m)).length;
-    let s = 2 - best * 1.5 + (BEAU.test(titre) ? 1.5 : 0) + Math.min(2, nomOk) * 2;
+    if (env && !nomOk && !BEAU.test(titre)) continue; // « Environs » : seulement des paysages bien identifiés
+    let s = 2 - best * 1.5 + (BEAU.test(titre) ? 1.5 : 0) + Math.min(2, nomOk) * 2 - (env ? 3 : 0);
     s -= (utilisees.get(url) ?? 0) * 0.8;
     cands.push({
       s, p: Math.round((cumul[bi] / total) * 100) / 100, lat: c.lat, lon: c.lon,
@@ -139,8 +145,22 @@ for (const [i, r] of randos.entries()) {
         auteur: texte(meta.Artist?.value).slice(0, 60) || undefined,
         licence: meta.LicenseShortName?.value,
         page: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(pg.title)}`,
+        ...(env ? { env: true } : {}),
       },
     });
+  } };
+  construire(vus.values(), DIST_COMMONS, false);
+  // Pas assez de photos près du chemin : photos des environs (jusqu'à 8 km), marquées env:true → « Environs » dans l'app.
+  if (cands.length < 3) {
+    const vusEnv = new Map();
+    for (const pt of [trace[Math.floor(trace.length / 2)], trace.at(-1)]) {
+      const pages = await chercher(pt[0], pt[1], 8000);
+      if (pages === null) { echec = true; break; }
+      for (const pg of pages) vusEnv.set(pg.pageid, pg);
+      await sleep(400);
+    }
+    if (echec) { restantes++; continue; }
+    construire(vusEnv.values(), DIST_ENV, true);
   }
   // Photos Panoramax prises sur le sentier même (à pied) : ce que le randonneur verra vraiment.
   const pan = await panoramax(trace, cumul, total);
@@ -171,6 +191,7 @@ for (const [i, r] of randos.entries()) {
     if (choisies.length >= MAX) break;
     if (!choisies.includes(c) && !trop(c)) choisies.push(c);
   }
+  while (choisies.filter((c) => c.photo.env).length > 4) choisies.splice(choisies.map((c) => !!c.photo.env).lastIndexOf(true), 1);
   choisies.sort((a, b) => a.p - b.p);
   // Photo principale provisoire : la mieux notée (tri-images.py choisit ensuite la plus belle).
   const tete = [...choisies].sort((a, b) => b.s - a.s)[0];

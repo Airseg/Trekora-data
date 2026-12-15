@@ -133,18 +133,21 @@ def vignettes_mapillary(ids, token):
 
 
 def charger(url):
-    for essai in range(4):
+    # Wikimedia freine les téléchargements (HTTP 429), surtout pour les vignettes pas encore générées :
+    # on réessaie longtemps, en attendant le temps demandé.
+    for essai in range(9):
         try:
-            r = requests.get(url, headers=UA, timeout=25)
+            r = requests.get(url, headers=UA, timeout=30)
             if r.status_code == 429:
-                time.sleep(min(30, int(r.headers.get("Retry-After", "5") or 5)) + essai * 5)
+                time.sleep(min(90, int(r.headers.get("Retry-After", "10") or 10)) + essai * 6)
                 continue
             if r.ok:
                 im = Image.open(io.BytesIO(r.content)).convert("RGB")
                 if max(im.size) > 800:
                     im.thumbnail((800, 800))
                 return im
-            return None
+            if r.status_code in (404, 400):
+                return None
         except Exception:  # noqa: BLE001
             time.sleep(2 + essai * 3)
     return None

@@ -49,13 +49,13 @@ vm = vignettes_mapillary(ids, TOKEN) if (ids and TOKEN) else {}
 items = [((vm.get(u[4:]) if u.startswith("mly:") else u), y, u) for u, y in items]
 items = [x for x in items if x[0]]
 
-reste = [x for x in items if x[2] not in feats]
+reste = sorted([x for x in items if x[2] not in feats], key=lambda x: -x[1])  # les photos refusées d'abord
 incomplet = False
 if reste:
     juge = Juge()
     debut = time.time()
     os.makedirs(os.path.dirname(CACHE_F), exist_ok=True)
-    with ThreadPoolExecutor(12) as pool:
+    with ThreadPoolExecutor(4) as pool:
         for i in range(0, len(reste), 32):
             if time.time() > FIN:
                 incomplet = True

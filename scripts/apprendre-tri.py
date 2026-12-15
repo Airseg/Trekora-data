@@ -55,14 +55,14 @@ if reste:
     juge = Juge()
     debut = time.time()
     os.makedirs(os.path.dirname(CACHE_F), exist_ok=True)
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(6) as pool:
         for i in range(0, len(reste), 32):
             if time.time() > FIN:
                 incomplet = True
                 print(f"Temps écoulé : {len(reste) - i} photos restent pour le passage suivant")
                 break
             lot = reste[i : i + 32]
-            images = list(pool.map(lambda x: charger(x[0]), lot))
+            images = list(pool.map(lambda x: charger(x[0].replace("/330px-", "/1280px-")), lot))  # taille déjà en cache chez Wikimedia : pas de 429
             ok = [(x, im) for x, im in zip(lot, images) if im is not None]
             if not ok:
                 continue

@@ -172,6 +172,8 @@ for (const [i, r] of randos.entries()) {
     const { d, j } = distTrace(pp0.coord, trace);
     cands.push({ s: 3 - d * 3, p: Math.round((cumul[j] / total) * 100) / 100, lat: pp0.coord[0], lon: pp0.coord[1], photo: pp0 });
   }
+  // Photos du lieu lui-même (lieux-commons.mjs, flag lieu:true) : toujours gardées, hors de la sélection par distance.
+  const duLieu = [r.photo, ...(r.galerie ?? [])].filter((x) => x?.lieu);
   delete r.photo;
   // Une photo par portion du chemin d'abord, puis les meilleures restantes ; pas deux photos quasi identiques.
   cands.sort((a, b) => b.s - a.s);
@@ -193,6 +195,7 @@ for (const [i, r] of randos.entries()) {
   }
   const maxEnv = Math.max(0, Math.min(5, 6 - choisies.filter((c) => !c.photo.env).length));
   while (choisies.filter((c) => c.photo.env).length > maxEnv) choisies.splice(choisies.map((c) => !!c.photo.env).lastIndexOf(true), 1);
+  for (const x of duLieu) if (!choisies.some((c) => c.photo.url === x.url)) choisies.unshift({ s: 10, p: x.p ?? 0.97, lat: trace.at(-1)[0], lon: trace.at(-1)[1], photo: x });
   choisies.sort((a, b) => a.p - b.p);
   // Photo principale provisoire : la mieux notée (tri-images.py choisit ensuite la plus belle).
   const tete = [...choisies].sort((a, b) => b.s - a.s)[0];

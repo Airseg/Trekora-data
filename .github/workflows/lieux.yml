@@ -1,0 +1,61 @@
+name: Photos du lieu (Wikimedia Commons / Wikidata)
+
+# Pour chaque destination OpenStreetMap qui a un lien Wikimedia Commons ou Wikidata, ajoute les vraies photos du lieu.
+# Un passage dure au plus ~50 min ; s'il reste des randos, le workflow se relance seul (6 passages au plus).
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+      passe:
+        description: Numéro du passage (laisser 1)
+        required: false
+        default: '1'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: donnees-${{ inputs.zone }}
+  cancel-in-progress: false
+
+jobs:
+  lieux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      DOSSIER: data
+      LIEUX_MAX_MIN: '50'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Photos du lieu
+        id: lieux
+        run: node scripts/lieux-commons.mjs "${{ inputs.zone }}"
+      - name: Enregistrer
+        run: |
+          cp "data/randos-${{ inputs.zone }}.json" /tmp/copie.json
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            node scripts/version.mjs "${{ inputs.zone }}"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Photos du lieu : ${{ inputs.zone }} (passage ${{ inputs.passe }})"
+            git push && exit 0
+            sleep $((i * 15))
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/fusion.mjs "${{ inputs.zone }}" photo /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" galerie /tmp/copie.json
+            node scripts/fusion.mjs "${{ inputs.zone }}" lieuxV /tmp/copie.json
+          done
+          exit 1
+      - name: Passage suivant
+        if: steps.lieux.outputs.incomplet == 'oui' && inputs.passe < 6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run lieux.yml --ref "${{ github.ref_name }}" -f zone="${{ inputs.zone }}" -f passe="$(( ${{ inputs.passe }} + 1 ))"

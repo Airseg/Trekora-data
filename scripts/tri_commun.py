@@ -92,7 +92,7 @@ MAUVAIS = [
 ]
 
 
-def vignette_commons(url_ou_nom, largeur=330):
+def vignette_commons(url_ou_nom, largeur=1280):
     """Vignette Commons (taille standard, les autres sont freinées) à partir d'une adresse ou d'un nom de fichier."""
     s = str(url_ou_nom).split("?")[0]
     if s.startswith("http"):

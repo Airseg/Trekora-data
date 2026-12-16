@@ -18,6 +18,10 @@ on:
         description: '1 = apprendre le tri sur les photos refusées par Romane (zone ignorée)'
         required: false
         default: '0'
+      maintenant:
+        description: '1 = avec apprendre : entraîner tout de suite avec les photos déjà analysées (sans en télécharger d autres)'
+        required: false
+        default: '0'
       essai:
         description: '1 = seulement afficher les photos écartées, sans rien modifier'
         required: false
@@ -72,6 +76,7 @@ jobs:
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
           NEGATIFS: '2500'
           APPRENDRE_MAX_MIN: '240'
+          TRAIN_NOW: ${{ inputs.maintenant }}
         run: |
           python -u scripts/apprendre-tri.py
           [ -f scripts/modele-refus.json ] && [ rapport/apprentissage.md -nt /tmp/feats/feats.pkl ] || exit 0

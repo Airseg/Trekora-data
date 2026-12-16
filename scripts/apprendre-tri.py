@@ -52,7 +52,8 @@ vm = vignettes_mapillary(ids, TOKEN) if (ids and TOKEN) else {}
 items = [((vm.get(u[4:]) if u.startswith("mly:") else u), y, u) for u, y in items]
 items = [x for x in items if x[0]]
 
-reste = sorted([x for x in items if x[2] not in feats], key=lambda x: -x[1])  # les photos refusées d'abord
+TRAIN_NOW = os.environ.get("TRAIN_NOW") == "1"  # entraîner tout de suite avec les photos déjà analysées
+reste = [] if TRAIN_NOW else sorted([x for x in items if x[2] not in feats], key=lambda x: -x[1])  # les photos refusées d'abord
 incomplet = False
 if reste:
     juge = Juge()

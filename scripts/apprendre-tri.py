@@ -40,7 +40,10 @@ for f in sorted(glob.glob(f"{DOSSIER}/randos-*.json")):
         for m in r.get("mapillary") or []:
             autres["mly:" + m["id"]] = 0
 urls_refus = {(k if k.startswith("mly:") else vignette_commons(k)) for k in refus}
-negatifs = random.sample(sorted(set(autres) - urls_refus), min(NEG, len(autres)))
+# Les photos de comparaison déjà analysées (reprise) sont gardées d'abord : sinon l'échantillon change quand les données changent
+deja = [k for k, v in feats.items() if v["y"] == 0][:NEG]
+autres_libres = sorted(set(autres) - urls_refus - set(deja))
+negatifs = deja + random.sample(autres_libres, max(0, min(NEG - len(deja), len(autres_libres))))
 items = [(u, 1) for u in sorted(urls_refus)] + [(u, 0) for u in negatifs]
 print(f"{len(urls_refus)} refus, {len(negatifs)} autres photos")
 

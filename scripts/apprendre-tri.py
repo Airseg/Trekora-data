@@ -107,7 +107,11 @@ def part(f, y):
     sel = [f(m) for m, yy in zip(M, Y) if yy == y]
     return sum(sel) / max(1, len(sel))
 
-regles = {"m": 0.6, "c": 9.0, "n": 25.0, "b": 4.7}
+# Seuils des règles simples : on n'écarte pas plus de 5 % (CLIP) et 3 % (beauté) des photos « normales » :
+# les photos libres sont rares, il ne faut pas en perdre de bonnes.
+m_autres = np.array([m["m"] for m, y in zip(M, Y) if y == 0])
+b_autres = np.array([m["b"] for m, y in zip(M, Y) if y == 0])
+regles = {"m": round(float(max(0.6, np.quantile(m_autres, 0.95))), 3), "c": 9.0, "n": 25.0, "b": round(float(min(4.7, np.quantile(b_autres, 0.03))), 3)}
 lignes = [
     f"# Apprentissage du tri des photos ({time.strftime('%d/%m/%Y')})",
     "",
@@ -120,10 +124,10 @@ lignes = [
     "|---|---|---|",
 ]
 for nom, f in [
-    ("CLIP « hors sujet » ≥ 0,6", lambda m: m["m"] >= regles["m"]),
+    (f"CLIP « hors sujet » ≥ {regles['m']}", lambda m: m["m"] >= regles["m"]),
     ("Couleurs < 9 (noir et blanc)", lambda m: m["c"] < regles["c"]),
     ("Netteté < 25 (floue)", lambda m: m["n"] < regles["n"]),
-    ("Beauté < 4,7", lambda m: m["b"] < regles["b"]),
+    (f"Beauté < {regles['b']}", lambda m: m["b"] < regles["b"]),
 ]:
     lignes.append(f"| {nom} | {part(f, 1):.1%} | {part(f, 0):.1%} |")
 lignes += ["", "Beauté moyenne : refus " + f"{np.mean([m['b'] for m, y in zip(M, Y) if y]):.2f}, autres {np.mean([m['b'] for m, y in zip(M, Y) if not y]):.2f}"]

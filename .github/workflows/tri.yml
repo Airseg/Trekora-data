@@ -77,6 +77,7 @@ jobs:
           NEGATIFS: '2500'
           APPRENDRE_MAX_MIN: '240'
           TRAIN_NOW: ${{ inputs.maintenant }}
+          RAPPEL: '0.75'
         run: |
           python -u scripts/apprendre-tri.py
           [ -f scripts/modele-refus.json ] && [ rapport/apprentissage.md -nt /tmp/feats/feats.pkl ] || exit 0

@@ -2,15 +2,15 @@
 
 - Photos analysées : 291 refusées par Romane, 2500 autres (échantillon).
 - Qualité du modèle (AUC, validation croisée) : 0.911
-- Seuil choisi pour écarter 90% des photos refusées : 0.349
-- À ce seuil, part des autres photos aussi écartées : 21.7%
+- Seuil choisi pour écarter 75% des photos refusées : 0.592
+- À ce seuil, part des autres photos aussi écartées : 10.5%
 
 | Règle | Refus écartés | Autres écartées |
 |---|---|---|
-| CLIP « hors sujet » ≥ 0,6 | 71.8% | 16.8% |
+| CLIP « hors sujet » ≥ 0.995 | 22.3% | 5.2% |
 | Couleurs < 9 (noir et blanc) | 8.6% | 0.4% |
 | Netteté < 25 (floue) | 0.0% | 0.0% |
-| Beauté < 4,7 | 34.7% | 5.5% |
+| Beauté < 4.552 | 25.4% | 3.0% |
 
 Beauté moyenne : refus 4.88, autres 5.25
 

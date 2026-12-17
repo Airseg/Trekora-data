@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Une rando à découvrir sur TREKORA">
+<meta property="og:description" content="Randonnée, bivouac et trek en France. Ouvre la fiche dans l’app TREKORA.">
+<title>TREKORA – Rando partagée</title>
+<style>
+  :root { --fond: #faf8f4; --carte: #fff; --texte: #1d2320; --doux: #5c615e; --vert: #2f4a3a; --creme: #f6efe2; --orange: #c0561e; --ligne: #e6e0d6; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #121614; --carte: #1c221f; --texte: #f1ede6; --doux: #b5b9b4; --vert: #2f4a3a; --creme: #f6efe2; --orange: #e57a3c; --ligne: #2c3430; } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: var(--fond); color: var(--texte); }
+  main { max-width: 460px; margin: 0 auto; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; padding: calc(20px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom)); }
+  .marque { align-self: flex-start; background: var(--vert); color: var(--creme); font-weight: 800; letter-spacing: .04em; padding: 7px 12px; border-radius: 999px; font-size: .85rem; }
+  .carte { margin-top: 18px; background: var(--carte); border: 1px solid var(--ligne); border-radius: 20px; padding: 20px 18px; box-shadow: 0 6px 24px rgba(0,0,0,.08); }
+  .petit-titre { margin: 0 0 6px; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--orange); }
+  h1 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 4px; }
+  .lieu { color: var(--doux); margin: 0 0 18px; font-size: .95rem; }
+  a.bouton { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 1rem; padding: 14px 12px; border-radius: 14px; margin-top: 10px; }
+  a.app { background: var(--orange); color: #fff; }
+  a.store { background: var(--texte); color: var(--fond); }
+  a.store[aria-disabled="true"] { background: transparent; color: var(--doux); border: 1.5px dashed var(--ligne); pointer-events: none; }
+  .note { font-size: .85rem; color: var(--doux); line-height: 1.45; margin: 16px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <span class="marque">TREKORA</span>
+  <div class="carte">
+    <p class="petit-titre" id="sur">Rando partagée</p>
+    <h1 id="nom">Une rando à découvrir</h1>
+    <p class="lieu" id="lieu"></p>
+    <a class="bouton app" id="ouvrir" href="trekora://">Ouvrir dans l’app</a>
+    <a class="bouton store" id="ios" href="#" aria-disabled="true">App Store : bientôt</a>
+    <a class="bouton store" id="android" href="#" aria-disabled="true">Google Play : bientôt</a>
+    <p class="note" id="note">Pas encore l’app ? Installe TREKORA, puis reviens sur ce lien pour ouvrir la fiche.</p>
+  </div>
+</main>
+<script>
+  // Liens des stores : à remplir quand l'app y sera publiée (laisser vide = « bientôt »).
+  var APP_STORE = ''; // ex. https://apps.apple.com/app/id0000000000
+  var GOOGLE_PLAY = ''; // https://play.google.com/store/apps/details?id=com.airseg.trekora
+
+  var q = new URLSearchParams(location.search);
+  var id = q.get('id') || '';
+  var zone = q.get('z') || '';
+  var en = !/^fr/i.test(navigator.language || 'fr');
+  var txt = en
+    ? { sur: 'Shared hike', nom: 'A hike to discover', ouvrir: 'Open in the app', ios: 'App Store: coming soon', android: 'Google Play: coming soon', iosOk: 'Get it on the App Store', androidOk: 'Get it on Google Play', note: 'Don’t have the app yet? Install TREKORA, then come back to this link to open the hike.' }
+    : { sur: 'Rando partagée', nom: 'Une rando à découvrir', ouvrir: 'Ouvrir dans l’app', ios: 'App Store : bientôt', android: 'Google Play : bientôt', iosOk: 'Télécharger sur l’App Store', androidOk: 'Télécharger sur Google Play', note: 'Pas encore l’app ? Installe TREKORA, puis reviens sur ce lien pour ouvrir la fiche.' };
+  if (en) document.documentElement.lang = 'en';
+
+  function $(i) { return document.getElementById(i); }
+  $('sur').textContent = txt.sur;
+  $('nom').textContent = (q.get('n') || txt.nom).slice(0, 120);
+  $('lieu').textContent = (q.get('l') || '').slice(0, 80);
+  if (q.get('n')) document.title = 'TREKORA – ' + q.get('n').slice(0, 80);
+  $('ouvrir').textContent = txt.ouvrir;
+  $('note').textContent = txt.note;
+
+  var ok = /^[A-Za-z0-9_-]{1,64}$/.test(id);
+  var lienApp = ok ? 'trekora://rando/' + encodeURIComponent(id) + (/^[a-z0-9-]{1,40}$/.test(zone) ? '?z=' + zone : '') : 'trekora://';
+  $('ouvrir').href = lienApp;
+
+  function store(el, url, libre, pret) {
+    if (url) { el.href = url; el.textContent = pret; el.removeAttribute('aria-disabled'); }
+    else el.textContent = libre;
+  }
+  store($('ios'), APP_STORE, txt.ios, txt.iosOk);
+  store($('android'), GOOGLE_PLAY, txt.android, txt.androidOk);
+  // Sur téléphone, on montre d'abord le store du téléphone.
+  if (/android/i.test(navigator.userAgent)) $('ios').parentNode.insertBefore($('android'), $('ios'));
+
+  // Android : lien « intent » (ouvre l'app si elle est installée, sinon Google Play une fois publiée, en attendant cette page).
+  // iPhone : lien trekora:// au toucher (pas d'ouverture automatique, Safari afficherait une erreur sans l'app).
+  if (ok && /android/i.test(navigator.userAgent)) {
+    var chemin = lienApp.replace('trekora://', '');
+    $('ouvrir').href = 'intent://' + chemin + '#Intent;scheme=trekora;' + 'package=com.airseg.trekora;' +
+      'S.browser_fallback_url=' + encodeURIComponent(GOOGLE_PLAY || location.href) + ';end';
+  }
+</script>
+</body>
+</html>

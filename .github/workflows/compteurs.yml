@@ -1,0 +1,38 @@
+name: Compteurs de randos
+
+# Recompte les randos de chaque zone (data/compteurs.json) une fois par jour, et à la demande.
+on:
+  schedule:
+    - cron: '20 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compteurs
+  cancel-in-progress: false
+
+jobs:
+  compteurs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enregistrer
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            node scripts/compteurs.mjs
+            git add data/compteurs.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Compteurs de randos du $(date -u '+%d/%m')"
+            git push && exit 0
+            sleep $((i * 15))
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+          exit 1

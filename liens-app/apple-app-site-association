@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["EQUIPE.com.airseg.trekora"],
+        "components": [{ "/": "/Trekora-data/r*", "comment": "Randos partagées" }]
+      }
+    ]
+  }
+}

@@ -4,6 +4,7 @@
 #  - le modèle appris sur ses 2 135 refus la juge à refuser (scripts/modele-refus.json, apprendre-tri.py) ;
 #  - CLIP y voit surtout ce qu'elle ne veut pas (gens, bâtiments, gros plans, documents, dessins, 360°…) ;
 #  - elle est floue, en noir et blanc / sépia, ou pas assez belle (note de beauté LAION).
+# Quasi-doublons (même vue prise deux fois, même scène à quelques pas) : seule la plus belle est gardée.
 # On garde ensuite les 10 plus belles réparties sur le chemin, et la plus belle devient la photo principale.
 # Usage : python scripts/tri-images.py <zone>   (ESSAI=1 : n'écrit rien, affiche seulement les verdicts)
 # Les verdicts sont gardés dans data/tri/<zone>.json : une photo déjà jugée n'est plus téléchargée.
@@ -27,6 +28,10 @@ TOKEN = os.environ.get("MAPILLARY_TOKEN", "")
 GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
 FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if ESSAI else "75")) * 60
 VERSION = 3  # 3 : photos panoramiques écartées
+# Deux photos d'une même rando sont des doublons si leurs empreintes CLIP diffèrent de moins de DOUBLON_MAX bits sur 256
+# (28 bits ≈ deux images à plus de 94 % semblables pour CLIP : même vue, cadrage à peine décalé).
+DOUBLON_MAX = int(os.environ.get("DOUBLON_MAX", "28"))
+_PLANS = np.random.RandomState(7).standard_normal((768, 256)).astype(np.float32)
 ICI = os.path.dirname(os.path.abspath(__file__))
 
 REFUS = set(json.load(open(f"{DOSSIER}/photos-refusees.json", encoding="utf-8"))["photos"])
@@ -50,6 +55,16 @@ def cle(ph):
     if ph.get("pan"):
         return "pan:" + ph["pan"]
     return cle_commons(ph["url"])
+
+
+def empreinte(emb):
+    """Empreinte courte (256 bits, 64 caractères) de l'image : deux vues presque identiques ont presque les mêmes bits."""
+    bits = (np.asarray(emb, dtype=np.float32) @ _PLANS) > 0
+    return np.packbits(bits).tobytes().hex()
+
+
+def ecart(h1, h2):
+    return bin(int(h1, 16) ^ int(h2, 16)).count("1")
 
 
 def score_modele(x):
@@ -86,7 +101,9 @@ for r in randos:
         if ph and ph.get("url"):
             k = cle(ph)
             titres[k] = str(ph.get("page", k)).split("File:")[-1]
-            if k not in cache and k not in REFUS:
+            # Photo gardée mais jugée avant l'arrivée des empreintes : regardée une fois de plus pour repérer les doublons
+            sans_empreinte = k in cache and "h" not in cache[k] and verdict(cache[k]) == ""
+            if (k not in cache or sans_empreinte) and k not in REFUS:
                 a_juger[k] = ph["url"] if ph.get("pan") else vignette_commons(ph["url"])
     for m in r.get("mapillary") or []:
         k = "mly:" + m["id"]
@@ -123,7 +140,7 @@ if a_juger:
                 continue
             for (k, _), x in zip(ok, juge.mesurer([im for _, im in ok])):
                 x["r"] = score_modele(x)
-                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncra"}}
+                cache[k] = {"v": VERSION, "s": MODELE.get("seuil"), "h": empreinte(x["emb"]), **{c: (round(x[c], 3) if isinstance(x[c], float) else x[c]) for c in "mqbncra"}}
             if (i // 32) % 10 == 0:
                 print(f"  {min(i + 32, len(cles))}/{len(cles)} analysées ({int(time.time() - debut)} s)")
 
@@ -146,6 +163,29 @@ print(f"{len(refus)} photos écartées sur {len(titres)} ({sum(k in REFUS for k 
 for k in refus[:60]:
     print(f"  ✗ {verdict(cache[k]):<32} b={cache[k]['b']:.1f} {titres[k][:80]}")
 
+def sans_doublons(photos):
+    """Photos déjà triées de la plus belle à la moins belle : écarte celles qui répètent une photo déjà gardée."""
+    gardees, doublons = [], []
+    for ph in photos:
+        h = cache.get(cle(ph), {}).get("h")
+        jumelle = h and next((g for g in gardees if cache.get(cle(g), {}).get("h") and ecart(h, cache[cle(g)]["h"]) <= DOUBLON_MAX), None)
+        (doublons if jumelle else gardees).append(ph)
+        if jumelle:
+            doublons[-1] = (ph, jumelle)
+    return gardees, doublons
+
+
+nb_doublons = 0
+for r in randos:
+    photos = [ph for ph in [r.get("photo")] + (r.get("galerie") or []) if ph and ph.get("url") and gardee(cle(ph))]
+    photos.sort(key=lambda ph: -beaute(cle(ph)))
+    _, doublons = sans_doublons(photos)
+    nb_doublons += len(doublons)
+    if ESSAI:
+        for ph, jumelle in doublons[:5]:
+            print(f"  ≈ doublon ({ecart(cache[cle(ph)]['h'], cache[cle(jumelle)]['h'])} bits) {titres.get(cle(ph), '')[:60]}  ←→  {titres.get(cle(jumelle), '')[:60]}")
+print(f"{nb_doublons} quasi-doublons écartés (la plus belle de chaque série est gardée)")
+
 if ESSAI:
     sys.exit(0)
 
@@ -156,6 +196,8 @@ for r in randos:
     retirees += len(photos) - len(gardees)
     # Les plus belles d'abord, puis remises dans l'ordre du chemin (départ → arrivée)
     gardees.sort(key=lambda ph: -beaute(cle(ph)))
+    gardees, doublons = sans_doublons(gardees)
+    retirees += len(doublons)
     gardees = gardees[: GALERIE_MAX + 1]
     if gardees:
         tete = dict(gardees[0])

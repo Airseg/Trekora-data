@@ -1,0 +1,62 @@
+name: Carrefours et panneaux le long des randos
+
+# Croisements de chemins traversés par chaque rando (« au carrefour, prends à gauche ») et poteaux indicateurs (OSM).
+# Serveur Overpass local (le réseau de chemins d'une zone est trop lourd pour les serveurs publics).
+# essai=1 : n'enregistre rien, affiche seulement les chiffres et des exemples.
+on:
+  workflow_dispatch:
+    inputs:
+      zone:
+        description: Zone (ex. grenoble)
+        required: true
+      essai:
+        description: Essai sans enregistrer (1) ou pour de vrai (0)
+        default: '0'
+  push:
+    branches: [claude/project-thread-t1e2i7]
+    paths: [scripts/carrefours.mjs, .github/workflows/carrefours.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carrefours-${{ inputs.zone || 'essai' }}
+  cancel-in-progress: false
+
+jobs:
+  carrefours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      DOSSIER: data
+      ZONE: ${{ inputs.zone || 'grenoble' }}
+      ESSAI: ${{ inputs.essai || '1' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Serveur Overpass local
+        timeout-minutes: 75
+        continue-on-error: true
+        run: bash scripts/overpass-local.sh "$ZONE"
+      - name: Carrefours
+        timeout-minutes: 60
+        run: node --max-old-space-size=6000 scripts/carrefours.mjs "$ZONE"
+      - name: Enregistrer
+        if: env.ESSAI != '1'
+        run: |
+          git config user.name "Airseg"
+          git config user.email "98907123+Airseg@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            # Calcul refait sur la dernière version de la zone (photos, tri… ont pu la changer entre-temps)
+            node --max-old-space-size=6000 scripts/carrefours.mjs "$ZONE"
+            node scripts/version.mjs "$ZONE"
+            git add -A data
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Carrefours : $ZONE"
+            git push && exit 0
+            sleep $((i * 20))
+          done
+          exit 1

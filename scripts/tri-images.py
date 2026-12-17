@@ -29,8 +29,8 @@ GALERIE_MAX = int(os.environ.get("GALERIE_GARDER", "10"))
 FIN = time.time() + float(os.environ.get("TRI_MAX_MIN", "12" if ESSAI else "75")) * 60
 VERSION = 3  # 3 : photos panoramiques écartées
 # Deux photos d'une même rando sont des doublons si leurs empreintes CLIP diffèrent de moins de DOUBLON_MAX bits sur 256
-# (28 bits ≈ deux images à plus de 94 % semblables pour CLIP : même vue, cadrage à peine décalé).
-DOUBLON_MAX = int(os.environ.get("DOUBLON_MAX", "28"))
+# (26 bits ≈ deux images à plus de 94 % semblables pour CLIP : même vue, cadrage à peine décalé).
+DOUBLON_MAX = int(os.environ.get("DOUBLON_MAX", "26"))
 _PLANS = np.random.RandomState(7).standard_normal((768, 256)).astype(np.float32)
 ICI = os.path.dirname(os.path.abspath(__file__))
 

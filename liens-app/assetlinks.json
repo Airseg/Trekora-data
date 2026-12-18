@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.airseg.trekora",
-      "sha256_cert_fingerprints": ["EMPREINTE_SHA256_DU_CERTIFICAT"]
+      "sha256_cert_fingerprints": ["D8:F9:6F:99:95:7E:48:D8:CE:1C:1A:E3:D3:BF:ED:E9:84:34:3E:01:67:DA:8F:4B:B1:4E:D3:B3:7E:66:E9:DC"]
     }
   }
 ]

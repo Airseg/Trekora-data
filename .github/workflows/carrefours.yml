@@ -12,9 +12,16 @@ on:
       essai:
         description: Essai sans enregistrer (1) ou pour de vrai (0)
         default: '0'
+      voie:
+        description: Enchaîner toute la France - numéro de la voie (0, 1…)
+        default: '0'
+      voies:
+        description: Enchaîner toute la France - nombre de voies (0 = cette zone seulement)
+        default: '0'
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: carrefours-${{ inputs.zone }}
@@ -57,3 +64,19 @@ jobs:
             sleep $((i * 20))
           done
           exit 1
+      # Toute la France : chaque voie enchaîne ses zones (ordre de regions.json), même si une zone a planté.
+      - name: Lancer la zone suivante
+        if: always() && inputs.voies != '0' && env.ESSAI != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SUIVANTE=$(node -e '
+            const ids = Object.keys(require("./regions.json"));
+            const [zone, voie, voies] = process.argv.slice(1);
+            const i = ids.indexOf(zone);
+            const s = ids.find((_, j) => j > i && j % +voies === +voie);
+            process.stdout.write(s ?? "");
+          ' "$ZONE" "${{ inputs.voie }}" "${{ inputs.voies }}")
+          [ -z "$SUIVANTE" ] && { echo "Voie ${{ inputs.voie }} terminée"; exit 0; }
+          gh workflow run carrefours.yml --ref "${{ github.ref_name }}" -f zone="$SUIVANTE" -f essai=0 \
+            -f voie="${{ inputs.voie }}" -f voies="${{ inputs.voies }}"

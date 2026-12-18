@@ -175,6 +175,11 @@ jobs:
         timeout-minutes: 30
         continue-on-error: true
         run: node scripts/photos-commons.mjs "${{ steps.zone.outputs.id }}"
+      - name: Carrefours et panneaux
+        if: steps.etat.outputs.suite == 'non'
+        timeout-minutes: 60
+        continue-on-error: true
+        run: node --max-old-space-size=6000 scripts/carrefours.mjs "${{ steps.zone.outputs.id }}"
       - name: Enregistrer
         if: steps.zone.outputs.id != ''
         run: |

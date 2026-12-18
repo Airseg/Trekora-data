@@ -88,7 +88,7 @@ way["highway"~"${HW}"](${bb})->.w;
 .w out body qt;
 node(w.w)->.n;
 .n out skel qt;
-node["information"="guidepost"](${bb});out tags qt;
+node["information"="guidepost"](${bb});out body qt;
 relation["type"="destination_sign"](${bb});out body qt;`);
     let nouveaux = 0;
     for (const x of morceau) {
@@ -106,7 +106,7 @@ const poteaux = new Map(); // id -> tags
 const panneaux = []; // relations destination_sign
 for (const x of els) {
   if (x.type === 'node') {
-    noeuds.set(x.id, [x.lat, x.lon]);
+    if (x.lat != null) noeuds.set(x.id, [x.lat, x.lon]);
     if (x.tags?.information === 'guidepost') poteaux.set(x.id, x.tags);
   } else if (x.type === 'way') voies.push(x);
   else if (x.type === 'relation') panneaux.push(x);

@@ -1,54 +1,52 @@
-// Photos des fiches animaux de l'app : image principale des pages Wikipédia (fr et en),
-// avec auteur et licence lus sur Commons. Sortie : data/animaux-photos.json (candidats à choisir).
-import { writeFileSync } from 'node:fs';
+// Photos des fiches animaux de l'app TREKORA : une photo libre choisie par animal (Wikimedia Commons),
+// téléchargée en 960 px sans retouche, avec auteur et licence. Sortie : data/animaux/<id>.jpg + data/animaux/credits.json
+import { mkdirSync, writeFileSync } from 'node:fs';
 
 const UA = 'Trekora/1.0 (+https://github.com/Airseg/Trekora-data)';
-const ANIMAUX = {
-  marmotte: ['Marmotte_des_Alpes', 'Alpine_marmot'], bouquetin: ['Bouquetin_des_Alpes', 'Alpine_ibex'],
-  chamois: ['Chamois', 'Chamois'], isard: ['Isard', 'Pyrenean_chamois'], mouflon: ['Mouflon', 'Mouflon'],
-  cerf: ['Cerf_élaphe', 'Red_deer'], chevreuil: ['Chevreuil_européen', 'Roe_deer'], sanglier: ['Sanglier', 'Wild_boar'],
-  renard: ['Renard_roux', 'Red_fox'], ecureuil: ['Écureuil_roux', 'Red_squirrel'], lievre: ['Lièvre_variable', 'Mountain_hare'],
-  aigle: ['Aigle_royal', 'Golden_eagle'], gypaete: ['Gypaète_barbu', 'Bearded_vulture'], vautour: ['Vautour_fauve', 'Griffon_vulture'],
-  tetras: ['Tétras_lyre', 'Black_grouse'], lagopede: ['Lagopède_alpin', 'Rock_ptarmigan'], chocard: ['Chocard_à_bec_jaune', 'Alpine_chough'],
-  salamandre: ['Salamandre_tachetée', 'Fire_salamander'],
+const CHOIX = {
+  marmotte: '071 Wild marmot at Grand Muveran Nature Reserve Photo by Giles Laurent.jpg',
+  bouquetin: '002 Wild Alpine Ibex Swiss Alps and Creux du Van Photo by Giles Laurent.jpg',
+  chamois: '064 Wild Chamois Parc régional Chasseral Photo by Giles Laurent.jpg',
+  isard: 'Rupicapra pyrenaica.jpg',
+  mouflon: 'Troupeau mouflons Alpes.jpg',
+  cerf: '014 Wild Red Deer Switzerland Photo by Giles Laurent.jpg',
+  chevreuil: 'Chevreuil Capreolus capreolus (France).jpg',
+  sanglier: 'Bachyně.jpg',
+  renard: 'Portrait of a red fox in Rautas fjällurskog (4×3).jpg',
+  ecureuil: 'Eichhörnchen Düsseldorf Hofgarten edit.jpg',
+  lievre: 'Lepus timidus - Евгений Егорейченков - 96446302.jpeg',
+  aigle: '001 Wild Golden Eagle and Majinghorn Pfyn-Finges Photo by Giles Laurent.jpg',
+  gypaete: '023 Wild Bearded Vulture Switzerland Pfyn-Finges Photo by Giles Laurent.jpg',
+  vautour: 'Gyps fulvus 1 Luc Viatour.jpg',
+  tetras: 'Flickr - Rainbirder - Black Grouse (Tetrao tetrix) Male.jpg',
+  lagopede: 'Rock Ptarmigan (Lagopus Muta).jpg',
+  chocard: 'Chocard à bec jaune.jpg',
+  salamandre: 'Fire Salamander (Salamandra salamandra) (13532310553).jpg',
 };
 const LIBRES = /^(CC BY(-SA)? \d|CC0|Public domain|PD|Domaine public|Etalab)/i;
 const net = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const json = async (u) => { const r = await fetch(u, { headers: { 'User-Agent': UA } }); return r.ok ? r.json() : null; };
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Images de la page (toutes), pour avoir du choix si l'image principale ne convient pas
-async function imagesPage(lang, titre) {
-  const j = await json(`https://${lang}.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|images&piprop=original&imlimit=40&redirects=1&titles=${encodeURIComponent(titre)}`);
-  const p = Object.values(j?.query?.pages ?? {})[0] ?? {};
-  const tete = p.original?.source ? decodeURIComponent(p.original.source.split('/').pop()) : null;
-  const autres = (p.images ?? []).map((i) => i.title.replace(/^[^:]+:/, '')).filter((f) => /\.(jpe?g)$/i.test(f));
-  return { tete, autres };
-}
-
-async function infos(fichiers) {
-  const out = {};
-  for (let i = 0; i < fichiers.length; i += 40) {
-    const lot = fichiers.slice(i, i + 40).map((f) => 'File:' + f.replace(/_/g, ' ')).join('|');
-    const j = await json(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=960&titles=${encodeURIComponent(lot)}`);
-    for (const p of Object.values(j?.query?.pages ?? {})) {
-      const ii = p.imageinfo?.[0]; if (!ii) continue;
-      const m = ii.extmetadata ?? {};
-      out[p.title.replace(/^File:/, '')] = {
-        fichier: p.title.replace(/^File:/, ''), page: ii.descriptionurl, url: ii.thumburl, l: ii.width, h: ii.height,
-        auteur: net(m.Artist?.value), licence: net(m.LicenseShortName?.value), licenceUrl: m.LicenseUrl?.value ?? '',
-        desc: net(m.ImageDescription?.value).slice(0, 160),
-      };
-    }
+mkdirSync('data/animaux', { recursive: true });
+const credits = {};
+for (const [id, fichier] of Object.entries(CHOIX)) {
+  const r = await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=960&titles=${encodeURIComponent('File:' + fichier)}`, { headers: { 'User-Agent': UA } });
+  const p = Object.values((await r.json()).query.pages)[0];
+  const ii = p.imageinfo?.[0];
+  if (!ii) { console.log('ABSENT', id, fichier); continue; }
+  const m = ii.extmetadata ?? {};
+  const licence = net(m.LicenseShortName?.value);
+  if (!LIBRES.test(licence)) { console.log('LICENCE', id, licence); continue; }
+  const url = ii.width > 960 ? ii.thumburl.replace(/\?.*$/, '') : ii.url;
+  let img = null;
+  for (let i = 0; i < 5 && !img; i++) {
+    const x = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (x.ok) img = Buffer.from(await x.arrayBuffer()); else { console.log(id, x.status); await attendre(3000 * (i + 1)); }
   }
-  return out;
+  if (!img) continue;
+  writeFileSync(`data/animaux/${id}.jpg`, img);
+  credits[id] = { fichier: p.title.replace(/^File:/, ''), page: ii.descriptionurl, auteur: net(m.Artist?.value), licence, l: ii.thumbwidth ?? ii.width, h: ii.thumbheight ?? ii.height };
+  console.log(id, licence, credits[id].auteur, img.length);
+  await attendre(800);
 }
-
-const res = {};
-for (const [id, [fr, en]] of Object.entries(ANIMAUX)) {
-  const a = await imagesPage('fr', fr), b = await imagesPage('en', en);
-  const noms = [...new Set([a.tete, b.tete, ...a.autres, ...b.autres].filter(Boolean).map((f) => f.replace(/_/g, ' ')))].slice(0, 30);
-  const inf = await infos(noms);
-  res[id] = { tete: [a.tete, b.tete].map((f) => f?.replace(/_/g, ' ')), candidats: noms.map((n) => inf[n]).filter((x) => x && LIBRES.test(x.licence) && x.l > x.h) };
-  console.log(id, res[id].candidats.length);
-}
-writeFileSync('data/animaux-photos.json', JSON.stringify(res, null, 1));
+writeFileSync('data/animaux/credits.json', JSON.stringify(credits, null, 1));

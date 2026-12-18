@@ -1,0 +1,20 @@
+name: Sonde BRA sans clé
+on:
+  push:
+    branches: [claude/project-thread-yhmywv]
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          J=$(date -u +%Y%m%d)
+          for u in \
+            "https://donneespubliques.meteofrance.fr/donnees_libres/Pdf/BRA/bra.$J.json" \
+            "https://donneespubliques.meteofrance.fr/donnees_libres/Pdf/BRA/" \
+            "https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=265&id_rubrique=50" \
+            "https://meteofrance.com/meteo-montagne/alpes-du-nord/risques-avalanche" \
+            "https://www.data.gouv.fr/api/1/datasets/?q=bulletin%20risque%20avalanche" ; do
+            echo "=== $u"; curl -sSL -m 30 -A "Mozilla/5.0" -o /tmp/r -w "%{http_code} %{content_type} %{size_download}\n" "$u"; head -c 1500 /tmp/r; echo
+          done
+          L=$(curl -sSL -m 30 "https://donneespubliques.meteofrance.fr/donnees_libres/Pdf/BRA/bra.$J.json")
+          echo "$L" | head -c 600

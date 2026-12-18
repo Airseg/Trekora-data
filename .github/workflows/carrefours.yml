@@ -12,15 +12,12 @@ on:
       essai:
         description: Essai sans enregistrer (1) ou pour de vrai (0)
         default: '0'
-  push:
-    branches: [claude/project-thread-t1e2i7]
-    paths: [scripts/carrefours.mjs, .github/workflows/carrefours.yml]
 
 permissions:
   contents: write
 
 concurrency:
-  group: carrefours-${{ inputs.zone || 'essai' }}
+  group: carrefours-${{ inputs.zone }}
   cancel-in-progress: false
 
 jobs:
@@ -29,8 +26,8 @@ jobs:
     timeout-minutes: 150
     env:
       DOSSIER: data
-      ZONE: ${{ inputs.zone || 'grenoble' }}
-      ESSAI: ${{ inputs.essai || '1' }}
+      ZONE: ${{ inputs.zone }}
+      ESSAI: ${{ inputs.essai || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -30,13 +30,13 @@ const OVERPASS = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : [
 ];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function overpass(query) {
-  for (let essai = 0; essai < 20; essai++) {
+  for (let essai = 0; essai < (process.env.OVERPASS_URL ? 4 : 20); essai++) {
     const url = OVERPASS[essai % OVERPASS.length];
     try {
       const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(query) });
       const texte = await res.text();
       if (res.ok && texte.trimStart().startsWith('{')) return JSON.parse(texte).elements;
-      console.warn(`Overpass ${url} : HTTP ${res.status}`);
+      console.warn(`Overpass ${url} : HTTP ${res.status} ${texte.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 200)}`);
     } catch (err) {
       console.warn(`Overpass ${url} : ${err.message}`);
     }
@@ -72,14 +72,34 @@ function projSegment(p, a, b) {
 
 // --- 1. Réseau de chemins et de routes de la zone (avec les nœuds, pour trouver les vrais croisements) ---
 const HW = '^(path|footway|track|bridleway|steps|cycleway|pedestrian|living_street|residential|unclassified|tertiary|secondary|primary|trunk|service|road|via_ferrata)$';
-const els = await overpass(`[out:json][timeout:1800][maxsize:4000000000];
-way["highway"~"${HW}"](${BB})->.w;
+// Par tuiles (3 × 3) : une seule requête pour toute la zone dépasse la mémoire permise par le serveur (HTTP 504).
+// Les voies à cheval sur deux tuiles reviennent deux fois : on dédoublonne par identifiant.
+const els = [];
+const vusEls = new Set();
+const T = 3;
+const [bs, bo, bn, be] = BB.split(',').map(Number);
+for (let a = 0; a < T; a++) {
+  for (let b = 0; b < T; b++) {
+    const ts = bs + ((bn - bs) * a) / T, tn = bs + ((bn - bs) * (a + 1)) / T;
+    const to = bo + ((be - bo) * b) / T, te = bo + ((be - bo) * (b + 1)) / T;
+    const bb = `${ts},${to},${tn},${te}`;
+    const morceau = await overpass(`[out:json][timeout:900][maxsize:1073741824];
+way["highway"~"${HW}"](${bb})->.w;
 .w out body qt;
 node(w.w)->.n;
 .n out skel qt;
-node["information"="guidepost"](${BB});out tags qt;
-relation["type"="destination_sign"](${BB});out body qt;`);
-
+node["information"="guidepost"](${bb});out tags qt;
+relation["type"="destination_sign"](${bb});out body qt;`);
+    let nouveaux = 0;
+    for (const x of morceau) {
+      const k = `${x.type}${x.id}${x.tags ? 't' : ''}`;
+      if (vusEls.has(k)) continue;
+      vusEls.add(k); els.push(x); nouveaux++;
+    }
+    console.log(`Tuile ${a * T + b + 1}/${T * T} : ${nouveaux} éléments`);
+  }
+}
+vusEls.clear();
 const noeuds = new Map(); // id -> [lat, lon]
 const voies = [];
 const poteaux = new Map(); // id -> tags
